@@ -84,7 +84,8 @@ Hola, mi nombre es Karen Fuentes, soy estudiante de la clase de construcción de
 11. Si existiera una forma sencilla —por ejemplo, una aplicación móvil— para darle una segunda vida a  tu ropa, ¿la usarías?
 12. ¿Qué información o funciones te gustaría que tuviera esa herramienta?
 13. ¿Qué otras ideas crees que podrían ayudar a que la reutilización de ropa sea más común en Bogotá?
-
+</ol>
+</details>
 
 # Interview summary
 <details>
