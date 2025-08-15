@@ -22,7 +22,7 @@
     Did you ever have an experience where it was difficult to find a place, like missing a class or an exam?
     Could you tell me about any place that is difficult to find or is hidden?
 
-   <li><strong>Preferences and Recommendations<strong></li>
+   <li><strong>Preferences and Recommendations</strong></li>
     Do you have a favorite place to be, one you would recommend or not recommend to others?
 
    <li><strong>Feelings and Reactions</strong></li>
