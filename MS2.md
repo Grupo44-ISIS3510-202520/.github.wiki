@@ -148,6 +148,61 @@ Hello, my name is Karen Fuentes, and I am a student in the Mobile Applications D
 
 </details>
 
+<details>
+<summary>Karen Andrea Fuentes Barreto - Clothes in Bogota</summary>
+<h3>Summary</h3>
+<h3>Transcription</h3>
+<p><strong>Karen:</strong> Hello, my name is Karen Fuentes, I’m a student in the Mobile Applications Development class, and today I’m going to ask you some questions about fashion and the clothes you no longer use. For academic purposes, is it okay to record this interview? Alright, it’s recording now. So first, tell me about yourself and the clothes you wear in your daily life.</p>
+
+<p><strong>Mariana:</strong> Well, my name is Mariana Andrade, I’m 21 years old, I’m at Universidad de los Andes studying Psychology, eighth semester, and currently doing my academic internship. Regarding the clothes I wear on a daily basis, right now because of my internship I wear a uniform from Tuesday to Friday, and on Mondays and weekends I’d say my clothing is very basic or casual, without any very defined style.</p>
+
+<p><strong>Karen:</strong> And can you tell me how often you buy new clothes?</p>
+
+<p><strong>Mariana:</strong> I buy new clothes maybe once a semester. I like to get a new piece, literally wear something new, or if I have an event and need something I don’t already have in my closet, I’ll make a purchase.</p>
+
+<p><strong>Karen:</strong> And what most influences your purchasing decision — style, price, sustainability, trends, or something else?</p>
+
+<p><strong>Mariana:</strong> What influences me the most is feeling comfortable and liking the piece overall. Price also has some influence, and sustainability… well, not really at the moment, but I would like to buy clothes that aren’t from fast fashion stores. However, currently that’s not a factor that affects my decisions.</p>
+
+<p><strong>Karen:</strong> Could you tell me when was the last time you got rid of a garment and why?</p>
+
+<p><strong>Mariana:</strong> The last time I got rid of a garment was maybe 5 or 6 months ago. I was organizing my closet and realized there were pieces I didn’t use anymore—either because I didn’t like them anymore or they weren’t in good condition. So, I decided to take them out. Those in good condition I took to H&M, if I’m not mistaken, since they receive clothes and for a certain number of items they gave me a voucher worth around 20,000 pesos. The ones not in good condition, I threw away.</p>
+
+<p><strong>Karen:</strong> And how do you usually decide what to do with clothes you no longer want?</p>
+
+<p><strong>Mariana:</strong> Usually, when I see that I no longer want a piece of clothing, I check its condition. If it’s in good condition, I might return it to stores like H&M or give it to my little cousin if she likes it or could use it. If it’s in bad condition, I just throw it away.</p>
+
+<p><strong>Karen:</strong> Perfect. Do you know any places or organizations in Bogotá that collect clothes for reuse or transformation?</p>
+
+<p><strong>Mariana:</strong> Like you said, I’m only aware of stores — I know H&M and some others do this collection process, but I’m not familiar with more formal organizations that do it.</p>
+
+<p><strong>Karen:</strong> And have you ever donated clothes to a foundation or clothing bank? If yes, how was your experience? If not, why not?</p>
+
+<p><strong>Mariana:</strong> I haven’t donated clothes, probably because I don’t know places that do it, and I haven’t really looked into it. So, I usually prefer to throw away clothes that aren’t in good condition, give them to a family member, or return them to stores.</p>
+
+<p><strong>Karen:</strong> What would motivate you to donate or reuse your clothes instead of throwing them away?</p>
+
+<p><strong>Mariana:</strong> The positive impact of donating clothes — I can imagine the benefits, but if I were more aware of them, I’d be more motivated to take them to these places. Also, knowing I’d be helping people and the environment. It’s just that I don’t think about it much.</p>
+
+<p><strong>Karen:</strong> And what obstacles do you think might prevent clothes from having a second life?</p>
+
+<p><strong>Mariana:</strong> First, the condition of the garment — if it’s not in good shape, I don’t think it would qualify to continue the cycle. Also, maybe the origin of the garment — some people might care whether it’s branded or not. The style and trends could also play a role. Lately, I’ve heard that buying second-hand is more in style, so I think it depends on the cultural moment — whether people are into it or not.</p>
+
+<p><strong>Karen:</strong> If there were an easy way — for example, a mobile app — to give your clothes a second life, would you use it?</p>
+
+<p><strong>Mariana:</strong> Absolutely, I’d use it. I think the main reason I don’t do it now is lack of information. Having it all in one place would make it easier to learn about the process and actually do it.</p>
+
+<p><strong>Karen:</strong> And what information or features would you like this tool to have?</p>
+
+<p><strong>Mariana:</strong> I think it should have informative features — explaining the process the clothes would go through, the environmental and social impact, and listing places where you could drop off clothes or buy second-hand. Also, maybe — although I don’t know if it would be too difficult — showing the available garments or giving an idea of what’s in stock so I could see if I’m interested.</p>
+
+<p><strong>Karen:</strong> Finally, what other ideas do you think could help make clothing reuse more common in Bogotá?</p>
+
+<p><strong>Mariana:</strong> More information, so the topic is more present in people’s daily lives. I also think it depends on your social circle, but spreading more awareness and generating more impact would help.</p>
+
+<p><strong>Karen:</strong> That’s all. Thank you very much for your help.</p>
+</details>
+
 # 4 situations
 
 # 2 Journey Maps
