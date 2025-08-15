@@ -61,45 +61,44 @@
    </ul>
 </ol>
 </details>
-
 <details>
 <summary> Karen Andrea Fuentes - Clothes in Bogota </summary>
 <p>
-Hola, mi nombre es Karen Fuentes, soy estudiante de la clase de construcción de aplicaciones móviles. El día de hoy te haré unas preguntas acerca de moda y la ropa que dejas de usar. ¿Por motivos académicos es posible grabar esta entrevista? Estoy grabando.
+Hello, my name is Karen Fuentes, and I am a student in the Mobile Applications Development class. Today, I will ask you some questions about fashion and the clothes you no longer use. For academic purposes, is it possible to record this interview? I am now recording.
 </p>
 
 <ol>
-   <li><strong>Preguntas de apertura y hábitos de compra</strong></li>
+   <li><strong>Opening Questions and Shopping Habits</strong></li>
    <ul>
-      <li>¿Cuéntame acerca de ti y la ropa que usas en tu día a día?</li>
-      <li>¿Con qué frecuencia compras ropa nueva?</li>
-      <li>¿Qué influye más en tu decisión de compra: el estilo, el precio, la sostenibilidad, las tendencias u otra cosa?</li>
+      <li>Tell me about yourself and the clothes you wear on a daily basis.</li>
+      <li>How often do you buy new clothes?</li>
+      <li>What influences your purchasing decision the most: style, price, sustainability, trends, or something else?</li>
    </ul>
 
-   <li><strong>Preguntas al momento de deshacerse de la ropa</strong></li>
+   <li><strong>Questions About Disposing of Clothes</strong></li>
    <ul>
-      <li>¿Cuándo fue la última vez que te deshiciste de alguna prenda? ¿Por qué?</li>
-      <li>¿Qué hiciste con ella: la donaste, la vendiste, la regalaste a familiares/amigos o la botaste?</li>
-      <li>¿Cómo decides normalmente qué hacer con la ropa que ya no quieres?</li>
+      <li>When was the last time you got rid of a garment? Why?</li>
+      <li>What did you do with it: donate it, sell it, give it to family/friends, or throw it away?</li>
+      <li>How do you usually decide what to do with clothes you no longer want?</li>
    </ul>
 
-   <li><strong>Conocimientos de donación o reutilización</strong></li>
+   <li><strong>Knowledge of Donation or Reuse</strong></li>
    <ul>
-      <li>¿Conoces lugares u organizaciones en Bogotá que recojan ropa para reutilizar o transformar?</li>
-      <li>¿Alguna vez has donado ropa a una fundación o banco de ropa? Si sí, ¿cómo fue la experiencia? Si no, ¿por qué no lo has hecho?</li>
+      <li>Do you know of any places or organizations in Bogotá that collect clothes for reuse or transformation?</li>
+      <li>Have you ever donated clothes to a foundation or clothing bank? If yes, how was the experience? If not, why haven’t you done it?</li>
    </ul>
 
-   <li><strong>Motivaciones y barreras</strong></li>
+   <li><strong>Motivations and Barriers</strong></li>
    <ul>
-      <li>¿Qué te motivaría a donar o reutilizar tu ropa en lugar de botarla?</li>
-      <li>¿Qué obstáculos crees que podrían impedir que la ropa tenga una segunda vida?</li>
+      <li>What would motivate you to donate or reuse your clothes instead of throwing them away?</li>
+      <li>What obstacles do you think might prevent clothes from having a second life?</li>
    </ul>
 
-   <li><strong>Soluciones / ideas</strong></li>
+   <li><strong>Solutions / Ideas</strong></li>
    <ul>
-      <li>Si existiera una forma sencilla —por ejemplo, una aplicación móvil— para darle una segunda vida a tu ropa, ¿la usarías?</li>
-      <li>¿Qué información o funciones te gustaría que tuviera esa herramienta?</li>
-      <li>¿Qué otras ideas crees que podrían ayudar a que la reutilización de ropa sea más común en Bogotá?</li>
+      <li>If there were an easy way — for example, a mobile application — to give your clothes a second life, would you use it?</li>
+      <li>What information or features would you like this tool to have?</li>
+      <li>What other ideas do you think could help make clothing reuse more common in Bogotá?</li>
    </ul>
 </ol>
 </details>
