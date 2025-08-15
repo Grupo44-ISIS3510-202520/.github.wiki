@@ -8,7 +8,7 @@
 <details>
 <summary> Juan David Cepeda </summary>
 <ol>
-   <li>General / Introductory Questions</li>
+   <li>__General/Introductory Questions__</li>
     How has your day been?
     How long have you been on this campus, at this university?
     Since you're in your sixth semester, can you still remember your first day at the university?
