@@ -62,6 +62,30 @@
 </ol>
 </details>
 
+<details>
+<summary> Karen Andrea Fuentes - Clothes in Bogota </summary>
+<ol>
+Hola, mi nombre es Karen Fuentes, soy estudiante de la clase de construcción de aplicaciones móviles. El día de hoy te haré unas preguntas acerca de moda y la ropa que dejas de usar. ¿Por motivos académicos es posible grabar esta entrevista? Estoy grabando
+**Preguntas de apertura y habitos de compra**
+1. ¿Cuéntame acerca de ti y la ropa que usas en tu dia a dia?
+2. ¿Con qué frecuencia compras ropa nueva?
+3. ¿Qué influye más en tu decisión de compra: el estilo, el precio, la sostenibilidad, las tendencias u otra cosa?
+**Preguntas al momento de deshacerse de la ropa**
+4. ¿Cuándo fue la última vez que te deshiciste de alguna prenda? ¿Por qué?
+5. ¿Qué hiciste con ella: la donaste, la vendiste, la regalaste a familiares/amigos o la botaste?
+6. ¿Cómo decides normalmente qué hacer con la ropa que ya no quieres?
+**Conocimientos de donacion o reutilización**
+7. ¿Conoces lugares u organizaciones en Bogotá que recojan ropa para reutilizar o transformar?
+8. ¿Alguna vez has donado ropa a una fundación o banco de ropa? Si sí, ¿cómo fue la experiencia? Si no, ¿por qué no lo has hecho?
+**Motivaciones y Barreras**
+9. ¿Qué te motivaría a donar o reutilizar tu ropa en lugar de botarla?
+10. ¿Qué obstáculos crees que podrían impedir que la ropa tenga una segunda vida? 
+**Soluciones/ideas**
+11. Si existiera una forma sencilla —por ejemplo, una aplicación móvil— para darle una segunda vida a  tu ropa, ¿la usarías?
+12. ¿Qué información o funciones te gustaría que tuviera esa herramienta?
+13. ¿Qué otras ideas crees que podrían ayudar a que la reutilización de ropa sea más común en Bogotá?
+
+
 # Interview summary
 <details>
 <summary>Juan David Cepeda - Campus Interactive Mapp App</summary>
