@@ -7,12 +7,11 @@
 # Structured Interviews
 <details>
 <summary> Juan David Cepeda </summary>
-1. General / Introductory Questions
-How has your day been?
-
-How long have you been on this campus, at this university?
-
-Since you're in your sixth semester, can you still remember your first day at the university?
+<ol>
+    <li>General / Introductory Questions</li>
+    How has your day been?
+    How long have you been on this campus, at this university?
+    Since you're in your sixth semester, can you still remember your first day at the university?
 
 2. Social and Communication
 Your friends were a fundamental part of finding buildings, classrooms, or places, right? Did you have any way of communicating frequently about those places?
