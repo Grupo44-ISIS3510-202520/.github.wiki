@@ -490,8 +490,13 @@ In this interview, the student described the main difficulties of moving around 
 <details>
 <summary> Juan David Cepeda - Campus Interactive Mapp App </summary>
 
-| Situation | What? | How? | Why? | Who? |
-|-----------|-------|------|------|------|
+| Situation| What | Why | How | When | Who |
+|----------|------|-----|-----|------|-----|
+| 1. First day navigating campus  | Julián had trouble finding buildings and classrooms as a new student | Buildings clustered; map was hard to visualize       | Relied on a confusing bird’s-eye map and asking friends | On his first day                   | Julián and new students |
+| 2. Feeling lost before class    | Julián got lost trying to find the Mathematics building              | Some buildings are hidden or located off main paths  | Asked friends via WhatsApp to find the location         | Before a complementary class       | Julián and his friends  |
+| 3. Anxiety about being late      | Fear of entering wrong class or arriving late                        | Concern about embarrassment and missing important info | Planned routes carefully and asked for help             | Especially during first classes    | Julián and professors    |
+| 4. Suggestion for improvement    | Need for an app with building and points of interest maps            | To reduce confusion and anxiety over campus navigation | Integrated digital map including bathrooms, cafeterias, classrooms | Mainly at start of semesters, occasionally later | New and current students  |
+
 
 
 </details>
