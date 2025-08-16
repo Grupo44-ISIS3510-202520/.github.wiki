@@ -651,9 +651,10 @@ This image shows a team brainstorming exercise on a Brigade App, carried out in 
 
 [Canva Link](https://www.canva.com/design/DAGwM0fhuWw/mVz3ZWnQ1T5LNTBWhGAyqg/edit)
 
-<img width="900" height="450" alt="Topic App Brigada" src="https://github.com/user-attachments/assets/3e56e684-60bd-4673-8121-449177873f12" />
+<img width="900" height="450" alt="Topic App Brigada 1" src="https://github.com/user-attachments/assets/6320b41c-779d-4f3b-aef8-001a44ce1dad" />
 
-<img width="900" height="550" alt="Topic App Brigada 2" src="https://github.com/user-attachments/assets/1cc9c2af-d249-481b-b064-ed5b25ed02a4" />
+
+<img width="900" height="530" alt="Topic App Brigada 2" src="https://github.com/user-attachments/assets/1cc9c2af-d249-481b-b064-ed5b25ed02a4" />
 
 
 # Video of Solution Prototype
