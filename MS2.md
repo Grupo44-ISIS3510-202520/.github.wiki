@@ -659,3 +659,5 @@ This image shows a team brainstorming exercise on a Brigade App, carried out in 
 
 # Video of Solution Prototype
 
+Youtube video: https://youtu.be/ymD8Xu6TGh8
+
