@@ -487,7 +487,14 @@ In this interview, the student described the main difficulties of moving around 
 
 </details>
 
+<details>
+<summary> Juan David Cepeda - Campus Interactive Mapp App </summary>
 
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+
+
+</details>
 
 
 # 2 Journey Maps
