@@ -149,7 +149,7 @@ Hello, my name is Karen Fuentes, and I am a student in the Mobile Applications D
 </details>
 
 <details>
-<summary>Karen Andrea Fuentes Barreto - Clothes in Bogota</summary>
+<summary>Karen Andrea Fuentes - Clothes in Bogota</summary>
 <h3>Summary</h3>
 
 [Karen-audio-summary.mp3](https://github.com/user-attachments/files/21804739/Karen-audio-summary.mp3)
@@ -257,7 +257,7 @@ In this interview, the student described the main difficulties of moving around 
 # 4 situations
 
 <details>
-<summary>Karen Fuentes</summary>
+<summary>Karen Fuentes - Clothes in Bogota </summary>
 
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
