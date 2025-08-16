@@ -151,7 +151,8 @@ Hello, my name is Karen Fuentes, and I am a student in the Mobile Applications D
 <details>
 <summary>Karen Andrea Fuentes Barreto - Clothes in Bogota</summary>
 <h3>Summary</h3>
-[Karen-audio-summary.mp3](https://github.com/user-attachments/files/21804729/Karen-audio-summary.mp3)
+
+[Karen-audio-summary.mp3](https://github.com/user-attachments/files/21804739/Karen-audio-summary.mp3)
 
 
 <h3>Transcription</h3>
