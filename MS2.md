@@ -667,5 +667,6 @@ https://github.com/orgs/Grupo44-ISIS3510-202520/projects/1/views/4?filterQuery=m
 
 <img width="1919" height="1026" alt="image" src="https://github.com/user-attachments/assets/048d9295-0c70-4aab-aa81-4831b9c8c963" />
 
+---
 
 
