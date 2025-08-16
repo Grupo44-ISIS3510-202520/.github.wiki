@@ -151,6 +151,8 @@ Hello, my name is Karen Fuentes, and I am a student in the Mobile Applications D
 <details>
 <summary>Karen Andrea Fuentes Barreto - Clothes in Bogota</summary>
 <h3>Summary</h3>
+
+[text](url)
 <h3>Transcription</h3>
 <p><strong>Karen:</strong> Hello, my name is Karen Fuentes, I’m a student in the Mobile Applications Development class, and today I’m going to ask you some questions about fashion and the clothes you no longer use. For academic purposes, is it okay to record this interview? Alright, it’s recording now. So first, tell me about yourself and the clothes you wear in your daily life.</p>
 
