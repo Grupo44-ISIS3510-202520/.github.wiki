@@ -738,6 +738,19 @@ When I asked her about booking spots, she seemed to believe it wasn’t a good i
 | 6 | He identifies obstacles such as lack of information and effort required to reach donation points. | States them directly, without overcomplicating the explanation. | These barriers explain why his current habits remain limited to giving away clothes informally. | César. |
 </details>
 
+
+<details>
+<summary> Maria Luisa Rodríguez - Los Andes Parking App </summary>
+
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 | There is a line of multiple cars that stretches down the road | Drivers are impatient, they glance at the line, shift in their seats, play music to pass the time or scroll through their phones and are anxious about missing their classes. | They desperately want to snag a spot before the parking lot is filled up | Early commuting students like Sara coming from Chía, and other faculty and staff members racing to get to class. |
+| 2 | Sara’s alarm buzzes at 4 AM, and she gets out of bed to get ready for the day | She drags herself through her morning routine, despite how tired and sleepy she feels. At the end, she gets into her car and gets ready for a long ride. | She needs to get to the University early, not only to make it to her classes on time, but also to snag a decent parking spot which tend to get filled up very quickly | Long-commute students like Sara who live far away. |
+| 3 | A cluster of cars is accumulating on the road, unable to move forward or go back | Explains the process factually, noting that H&M gave a voucher for donations. | She wanted to clear unused items and take advantage of H&M’s recycling program. | Mariana. |
+| 4 | She reacts positively to the idea of a mobile app for clothing reuse, suggesting it should include information on processes, environmental impact, and donation points. | Expresses enthusiasm and provides specific feature ideas for the tool. | She believes lack of accessible information is why she hasn’t reused more clothes; an app could make it easier. | Mariana  |
+</details>
+
+
 # 2 Journey Maps
 ![Costumer Journey Map 1](https://github.com/user-attachments/assets/ecdbb681-0f44-4463-8d21-4c9052e85fe3)
 
