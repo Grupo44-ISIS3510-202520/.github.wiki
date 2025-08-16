@@ -586,7 +586,44 @@ Entry to the lot requires waiting in line behind other vehicles, a process Sara 
 <strong> Opinion on the Suggested App Idea </strong> 
 When I asked her about booking spots, she seemed to believe it wasn’t a good idea since people could book it and not show up, or show up late, effectively taking the spot from someone else. She said she would appreciate being able to know the amount of available spots in real time, but doesn’t believe it would be properly maintained, and would present similar issue to the parking lot device. 
 
-<h3>Transcription</h3>
+<h3>Transcription (English Translation)</h3>
+(This interview was originally done in Spanish since the interviewee preferred doing it in her native language, I have translated the transcript from the original interview)
+<strong> Maria Luisa </strong>: Hello <strong> Sara </strong>, how are you?
+<strong> Sara </strong>: …Fine, thank you
+<strong> Maria Luisa </strong>: That's great, <strong> Sara </strong>. I wanted to interview you today about the university parking. First of all, I wanted to ask for your permission to record this interview.
+<strong> Sara </strong>: Yeah, no problem.
+<strong> Maria Luisa </strong>: Thanks, <strong> Sara </strong>… Um… I understand you use a private car to get to the university.
+<strong> Sara </strong>: Yes, I use a car because I live in Chía.
+<strong> Maria Luisa </strong>: Where exactly in Chía do you live?
+<strong> Sara </strong>: In the complexes next to Fontanar.
+<strong> Maria Luisa </strong>: Perfect… Um… Which parking lot do you normally use?
+<strong> Sara </strong>: The one at the SD. If that's full, I'll park it in Aparcar.
+<strong> Maria Luisa </strong>: I understand. Why did you choose those parking spots?
+<strong> Sara </strong>: The university parking lot… I try to arrive early, and it was easy to find a spot, but it depends a lot on the semester schedule because it fills up very quickly. Also, because I think it's safer, and it's easier to get out of classes at SD. Aparcar… is also right next to the SD.
+<strong> Maria Luisa </strong>: Okay, how often do you use the university parking lot?
+<strong> Sara </strong>: Every day, or rather, when I can and there's space.
+<strong> Maria Luisa </strong>: I understand. Tell me a little about the journey from your house to the moment you park in the lot.
+<strong> Sara </strong>: Well… I leave my house around 5:00, 5:30, take the highway, if there aren't any protests or anything like that, I arrive around 6:30, I get to the parking lot, and usually there are still spaces… and yes.
+<strong> Maria Luisa </strong> Rodríguez: What happens on days when there are protests?
+<strong> Sara </strong>: Well... bad, it can take me twice as long to get there, I still get to class, but sometimes I have to park somewhere else.
+<strong> Maria Luisa </strong> Rodríguez: Okay... How do you find free spaces once you're inside?
+<strong> Sara </strong>: I prefer to park downstairs, but if there's nothing, I go up to the parking decks... in the middle of the building.
+<strong> Maria Luisa </strong>: What happens if you don't find any free spaces?
+<strong> Sara </strong>: I don't think they even let you in. There's like a little thing... outside. I don't think it was working, but in theory it shows whether there are spaces or not.
+<strong> Maria Luisa </strong>: Yeah... What emotions does this whole process produce in you?
+<strong> Sara </strong>: STRESS... and tiredness. Yes.
+<strong> Maria Luisa </strong>: Okay... I understand you have to wait in line to get into the parking lot. How long are you willing to wait to get in?
+<strong> Sara </strong>: About 10 minutes, then I leave because there are days when they really take a long time. Plus, there are people who cut in line… All wrong. 
+<strong> Maria Luisa </strong>: And what do you do while you wait?
+<strong> Sara </strong>: Well... I wait, listen to music, and use my phone on occasion
+<strong> Maria Luisa </strong>: What do you think about the possibility of reserving a spot in advance?
+<strong> Sara </strong>: Well... it's complicated… because if someone reserves it and doesn't use it, they take someone else's spot, or they take a long time to get there, but it would still work.
+<strong> Maria Luisa </strong>: And what do you think about being able to see the current free parking spaces in real time?
+<strong> Sara </strong>: That would be better. I'd save myself the line, but the thing at the entrance, I don't think it's working, so it's practically the same.
+<strong> Maria Luisa </strong>: I understand. Thank you very much for your help!
+<strong> Sara </strong>: Thank you.
+
+
 </details>
 
 
