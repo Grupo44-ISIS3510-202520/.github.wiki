@@ -601,6 +601,7 @@ Tell me about yourself and the clothes you wear on a daily basis.
 # 2 Journey Maps
 ![Costumer Journey Map 1](https://github.com/user-attachments/assets/ecdbb681-0f44-4463-8d21-4c9052e85fe3)
 
+![Customer Journey Map 2](https://github.com/user-attachments/assets/4c86fa24-f8a6-4627-aa50-4104142ed473)
 
 
 # Description of brainstorming processes
@@ -609,7 +610,7 @@ This image shows a team brainstorming exercise on a Brigade App, carried out in 
 
 [Canva Link](https://www.canva.com/design/DAGwM0fhuWw/mVz3ZWnQ1T5LNTBWhGAyqg/edit)
 
-<img width="1080" height="630" alt="Topic App Brigada" src="https://github.com/user-attachments/assets/3e56e684-60bd-4673-8121-449177873f12" />
+<img width="900" height="630" alt="Topic App Brigada" src="https://github.com/user-attachments/assets/3e56e684-60bd-4673-8121-449177873f12" />
 
 # Video of Solution Prototype
 
