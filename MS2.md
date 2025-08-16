@@ -567,28 +567,40 @@ Tell me about yourself and the clothes you wear on a daily basis.
 <summary> Maria Luisa Rodríguez - Los Andes Parking App </summary>
 
 <h3>Summary</h3>
+
+
 [Interview Summary.mp3](https://github.com/user-attachments/files/21808760/Interview.Summary.mp3)
 
+
+
 <strong> General Context </strong> 
+
 Sara explains that she lives in Chía, near the Fontanar mall, and takes her car to the University everyday because of the lack of convenient alternatives she has available, especially because she likes to make the morning classes. 
 
 <strong> Selection of Parking Lot </strong> 
+
 Sara’s favorite parking spot is the University’s parking spot, located in the SD building. She likes it because its secure and she likes that she gets to access it directly from the building. When SD reaches capacity, she opts for the nearby private lot known as Aparcar, which she appreciates for its proximity. She emphasizes how important it is for her to arrive early to secure spots in SD before the rush. 
 
 <strong> Daily Commute  </strong> 
+
 Sara tries to leave her home by 5:00 or 5:30, crossing the highway before the traffic hits. Usually, she arrives at 6:30 am and is able to get a spot in the parking lot. The days in which there are manifestations or floods, her commute can be twice as long, forcing her to choose different alternatives for parking. 
 
 <strong> On-Site Considerations </strong> 
+
 Once she reaches the parking lot, she prefers parking at the ground level, but she will compromise and use the upper levels if there are no spots left. She notes that there is a device outside of the parking lot that has the purpose of displaying the available spots, but she says that it is either currently broken or that it broke at some point and she doesn’t really trust it. 
 
 <strong> Tolerance for Discomfort </strong> 
+
 Entry to the lot requires waiting in line behind other vehicles, a process Sara tolerates for up to ten minutes before abandoning the line. She expresses frustration at people who try to cut in line. The whole process stresses her out. While queued, Sara typically listens to music and intermittently checks her phone. 
 
 <strong> Opinion on the Suggested App Idea </strong> 
+
 When I asked her about booking spots, she seemed to believe it wasn’t a good idea since people could book it and not show up, or show up late, effectively taking the spot from someone else. She said she would appreciate being able to know the amount of available spots in real time, but doesn’t believe it would be properly maintained, and would present similar issue to the parking lot device. 
 
 <h3>Transcription (English Translation)</h3>
+
 (This interview was originally done in Spanish since the interviewee preferred doing it in her native language, I have translated the transcript from the original interview)
+
 
 <strong> Maria Luisa </strong>: Hello Sara, how are you?
 
