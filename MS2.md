@@ -1,8 +1,23 @@
 # 4 selected problems:
-* Los Andes Parking App
-* Campus Interactive Mapp App
-* Student Brigade
-* Clothes in Bogotá
+# 4 selected problems:
+(The descriptions were taken from the course padlet and were written by Professor Vivian.)
+
+* Los Andes Parking App:
+It's well known that Los Andes University's parking lots are limited, all potential users (specially students), have to make long lines and wait tens of minutes for being able to park inside the only parking lot that this institution has. One of the biggest problems is not knowing when a parking lot is free, if are they full or what's the approximate time in line for getting a place to park. 
+Knowing the actual situation, if the potential users of the parking lot could get real time information about the parking lot state, statistics about it or even make a reservation, lots of problems related with it could be solved
+
+* Campus Interactive Mapp App:
+Newcomers to the campus usually have difficulties getting around it and knowing where to go to have lunch/coffee or finding nice places to study. 
+An interactive map that includes these features, as well as being able to locate a building and/or showing the best way to get to it from the current location could really be helpful for them. 
+
+* Student Brigade:
+The university has a group of students who get training to respond to different situations across campus, generally emergency situations where someone in the community might be at risk. There are already some communication protocols via phones in campus to communicate emergencies to this group. 
+However, this communication could be done faster and more directly with an app available for the uniandes community, where the brigade could recieve alerts of situations reported by people in campus.
+
+* Clothes in Bogotá:
+The fashion industry is one of the most polluting industries in the world, most of the clothes people use end up in landfills which can be really contaminating. Many times, the disposed items are still in good conditions, and can be used more times. Giving them to the right people or institutions to be reused can help reduce the contamination problem. 
+
+This issue could be solved by connecting people who want to get rid of clothes with charities who can reuse or repurpose them. By knowing the right places and information more people can participate in helping alleviate the problem.
 
 # Structured Interviews
 <details>
