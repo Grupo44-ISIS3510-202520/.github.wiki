@@ -301,7 +301,17 @@ In this interview, the student described the main difficulties of moving around 
 | 4 | She reacts positively to the idea of a mobile app for clothing reuse, suggesting it should include information on processes, environmental impact, and donation points. | Expresses enthusiasm and provides specific feature ideas for the tool. | She believes lack of accessible information is why she hasn’t reused more clothes; an app could make it easier. | Mariana  |
 
 </details>
+<details>
+<summary> Ivan Arturo Avila - Campus Interactive Mapp App </summary>
 
+| # | What? | How? | Why? | Who? |
+|---|-------|------|------|------|
+| 1 | Ana is walking around campus during her first days, trying to find her classroom. | She looks nervous and distracted, constantly checking signs and asking others. She seems worried about being late and anxious not to make a mistake. | She is doing this because the buildings are poorly labeled, the campus is big, and she doesn’t want to get lost or miss class. | A first-semester student, new to the university, shy but responsible, trying to adapt. |
+| 2 | Ana is searching for Building J to attend her first science lab. | She walks confused, and frustrated because there is no clear sign. She looks impatient. | She is doing this because Building J is hidden and lacks proper signage. She doesn’t want to miss her first lab session. | A young science student, eager to do well in labs, but inexperienced with the campus layout. |
+| 3 | Ana is rushing between classes with only 10 minutes to get from one building to another. | She walks fast, a bit stressed, trying to calculate the quickest route. | She does this because the schedule leaves her little time between classes and she doesn’t want to arrive late. | A committed student, punctual, highly focused on time management. |
+| 4 | Ana is rejecting the idea of sharing her real-time location in a mobile app. | She answers firmly, showing skepticism and concern about privacy. | She refuses because she values her personal privacy and doesn’t trust constant tracking inside the campus. | A cautious student, aware of technology, possibly concerned about data use, prefers autonomy. |
+
+</details>
 
 
 # 2 Journey Maps
