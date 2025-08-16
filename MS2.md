@@ -594,8 +594,7 @@ This image shows a team brainstorming exercise on a Brigade App, carried out in 
 
 [Canva Link](https://www.canva.com/design/DAGwM0fhuWw/mVz3ZWnQ1T5LNTBWhGAyqg/edit)
 
-<img width="943" height="631" alt="image" src="https://github.com/user-attachments/assets/8fa43de9-2c8f-4f61-94f9-a4d2aa45f462" />
-
+<img width="1920" height="1080" alt="Topic App Brigada" src="https://github.com/user-attachments/assets/3e56e684-60bd-4673-8121-449177873f12" />
 
 # Video of Solution Prototype
 
