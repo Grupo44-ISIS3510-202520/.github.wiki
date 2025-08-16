@@ -215,6 +215,7 @@ Hello, my name is Karen Fuentes, and I am a student in the Mobile Applications D
 <h3>Summary</h3>
 
 [Interview Audio](https://github.com/Grupo44-ISIS3510-202520/.github/blob/main/audio1325453598.m4a)
+[Karen-audio-summary.mp3](https://github.com/user-attachments/files/21804739/Karen-audio-summary.mp3)
 
 <p><strong>Synthesis of findings.</strong> A recent modification in emergency response protocols was confirmed: routine patrols were discontinued and direct communication with the Emergency Center was paused. Consequently, the Student Brigade responds only to incidents directly witnessed by brigade members or students, while institution-wide emergencies are handled under the orders of the administrative brigade (evacuation, control of designated areas, organization of assembly points, and participation in the incident command structure).</p>
 
