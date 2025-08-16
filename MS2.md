@@ -177,6 +177,36 @@ Hello, my name is Karen Fuentes / Jenifer Arce, and I am a student in the Mobile
 
 </details>
 
+<details>
+<summary> Maria Luisa Rodríguez - Los Andes Parking App </summary>
+<ol>
+   <li><strong>General Curiosity</strong></li>
+   <ul>
+      <li>How was your first experience trying to get around campus?</li>
+      <li> Which parking lot do you use to park your car? </li>
+      <li> How often do you use that parking lot?  </li>
+      <li> What is the route from your house to the university parking lot? </li>
+      <li> How do you search for spaces in that parking lot? </li>
+      <li> What do you do if you can't find one? </li>
+      <li> What emotions does the process of parking your car at the university evoke in you? </li>
+   </ul>
+
+   <li><strong>Focused Curiosity</strong></li>
+   <ul>
+      <li> How long do you usually wait for a parking space? </li>
+      <li> What do you do while you wait? </li>
+      <li> What is your opinion about reserving a parking space in advance? </li>
+   </ul>
+
+ <li><strong> Closed Questions - App Proposal </strong></li>
+   <ul>
+      <li> Would you find it useful to know the estimated wait time before you arrive at the lot? </li>
+      <li> Would you find it useful to know the available spaces before you arrive at the lot? </li>
+   </ul>
+</ol>
+</details>
+
+
 # Interview summary
 <details>
 <summary>Juan David Cepeda - Campus Interactive Mapp App</summary>
