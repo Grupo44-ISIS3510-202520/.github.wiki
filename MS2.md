@@ -205,6 +205,53 @@ Hello, my name is Karen Fuentes, and I am a student in the Mobile Applications D
 <p><strong>Karen:</strong> That’s all. Thank you very much for your help.</p>
 </details>
 
+
+<details>
+<summary>Iván Arturo Ávila - Campus Interactive Mapp App</summary>
+<h3>Summary</h3>
+
+In this interview, the student described the main difficulties of moving around campus during the first semesters: lack of signage, hidden buildings such as B, J, and Z, and time between classes. The interviewee, Ana, mentioned that the library study rooms are favorite places for studying, while cafeterias and Building Z are common for eating. Although an interactive map app would be useful for finding classrooms and checking availability, she stressed that after a while, students get used to the campus and don’t rely on such tools. Ana prefers a simple app focused only on maps, without recommendations, and would not feel comfortable sharing her real-time location.
+
+<h3>Transcription</h3>
+
+**Interviewer (Iván):** Good afternoon, my name is Iván! Thank you for taking the time to talk with me today. This interview is part of my *Mobile Application Development* course. The purpose is to make you feel comfortable and to share your real experiences about moving around campus. To start off, how was your first experience walking around the university?  
+
+**Ana:** It was a bit confusing. Not all the buildings are labeled, the campus is really big, and there were a lot of people. During those first days, I used to get delayed because I had to carefully look for the classroom and the right building so I wouldn’t make a mistake.  
+
+**Iván:** I see, that makes sense. Which buildings in particular did you find hardest to locate?  
+**Ana:** The B, the J, and the Z.  
+
+**Iván:** And where do you usually go to have lunch or grab something to eat now?  
+**Ana:** Mostly in Building Z or at the cafeteria.  
+
+**Iván:** That’s great. Do you have any favorite spots to study?  
+**Ana:** Yes, definitely the library’s study rooms. They’re quiet, and they have whiteboards to write on, which helps a lot.  
+
+**Iván:** Earlier you mentioned that Building J was especially difficult to find. Could you tell me more about that? You’re studying a science program, right?  
+**Ana:** Yes, that was during my first lab session. The problem is that there’s no clear sign saying “this is J,” and it’s really hidden. That confused me a lot at the beginning.  
+
+**Iván:** I can imagine. How important is it for you to know exactly how long it takes to move from one place to another on campus?  
+**Ana:** Very important, especially when changing classes. Sometimes I only have around ten minutes to get to another classroom, so timing is essential.  
+
+**Iván:** And when you’re trying to find a place on campus, how do you usually do it?  
+**Ana:** Most of the time, I just ask anyone nearby or check with my friends.  
+
+**Iván:** If there were an app to help students move around the university, what would you like it to include?  
+**Ana:** It would be very useful if it showed class schedules, for example, to know if classrooms are free.  
+
+**Iván:** Interesting. And if the app showed you the fastest route from your current location to a building, do you think you would use it often?  
+**Ana:** Honestly, no. After some time, you get used to the campus and know how to move around. Besides, sometimes the main routes are too crowded.  
+
+**Iván:** Understood. Would you prefer the app to only have the map or also include recommendations for places to eat or study?  
+**Ana:** Just the map. That would be the most useful.  
+
+**Iván:** And one last question: would you feel comfortable sharing your real-time location inside campus in order to get directions?  
+**Ana:** No, I wouldn’t.  
+
+**Iván:** Perfect, thank you very much for your time and for sharing your experiences. This has been very helpful for my course project.  
+</details>
+
+
 # 4 situations
 
 # 2 Journey Maps
