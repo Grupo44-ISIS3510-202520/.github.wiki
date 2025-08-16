@@ -15,7 +15,6 @@ However, this communication could be done faster and more directly with an app a
 
 * Clothes in Bogotá:
 The fashion industry is one of the most polluting industries in the world, most of the clothes people use end up in landfills which can be really contaminating. Many times, the disposed items are still in good conditions, and can be used more times. Giving them to the right people or institutions to be reused can help reduce the contamination problem. 
-
 This issue could be solved by connecting people who want to get rid of clothes with charities who can reuse or repurpose them. By knowing the right places and information more people can participate in helping alleviate the problem.
 
 # Structured Interviews
