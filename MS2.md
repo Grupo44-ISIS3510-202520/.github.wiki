@@ -567,6 +567,7 @@ Tell me about yourself and the clothes you wear on a daily basis.
 <summary> Maria Luisa Rodríguez - Los Andes Parking App </summary>
 
 <h3>Summary</h3>
+[Interview Summary.mp3](https://github.com/user-attachments/files/21808760/Interview.Summary.mp3)
 
 <strong> General Context </strong> 
 Sara explains that she lives in Chía, near the Fontanar mall, and takes her car to the University everyday because of the lack of convenient alternatives she has available, especially because she likes to make the morning classes. 
@@ -589,15 +590,15 @@ When I asked her about booking spots, she seemed to believe it wasn’t a good i
 <h3>Transcription (English Translation)</h3>
 (This interview was originally done in Spanish since the interviewee preferred doing it in her native language, I have translated the transcript from the original interview)
 
-<strong> Maria Luisa </strong>: Hello <strong> Sara </strong>, how are you?
+<strong> Maria Luisa </strong>: Hello Sara, how are you?
 
 <strong> Sara </strong>: …Fine, thank you
 
-<strong> Maria Luisa </strong>: That's great, <strong> Sara </strong>. I wanted to interview you today about the university parking. First of all, I wanted to ask for your permission to record this interview.
+<strong> Maria Luisa </strong>: That's great, Sara. I wanted to interview you today about the university parking. First of all, I wanted to ask for your permission to record this interview.
 
 <strong> Sara </strong>: Yeah, no problem.
 
-<strong> Maria Luisa </strong>: Thanks, <strong> Sara </strong>… Um… I understand you use a private car to get to the university.
+<strong> Maria Luisa </strong>: Thanks, Sara… Um… I understand you use a private car to get to the university.
 
 <strong> Sara </strong>: Yes, I use a car because I live in Chía.
 
