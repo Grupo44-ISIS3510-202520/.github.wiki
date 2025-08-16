@@ -256,6 +256,19 @@ In this interview, the student described the main difficulties of moving around 
 
 # 4 situations
 
+<details>
+<summary>Karen Fuentes</summary>
+
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 | Mariana is taking clothes out of her closet and placing them in small piles on the bed. | She moves slowly but decisively, inspecting each garment, sometimes pausing as if remembering something. | She wants to keep only clothes she likes or uses; some are worn out and others no longer fit her style. | 21-year-old psychology student, neat and practical, with slight sentimental attachment to old clothes. |
+| 2 | She arrives at H&M carrying a shopping bag full of folded clothes. | Hands them to the cashier politely, smiles slightly when receiving a voucher. | Motivated by the store’s recycling program and the small monetary reward. | Mariana and a store employee, short and friendly interaction. |
+| 3 | At home, thinking about where to take unused clothes, she ends up putting them aside. | Appears hesitant and passive, avoids searching for donation places. | Doesn’t know local donation options; store recycling feels easier. | Mariana alone, making decisions based on convenience and familiarity. |
+| 4 | Talking with the interviewer, imagining an app that shows donation points and second-hand clothes. | Gestures with her hands, speaks quickly, looking enthusiastic. | Excited by the idea of having all information in one place, which would remove current barriers. | Mariana and Karen (interviewer), brainstorming possible solutions. |
+
+</details>
+
+
 # 2 Journey Maps
 
 # Description of brainstorming processes
