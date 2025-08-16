@@ -606,6 +606,50 @@ Tell me about yourself and the clothes you wear on a daily basis.
 
 # Description of brainstorming processes
 
+Brainstorming Process
+
+The team carried out the brainstorming in two main stages: divergent and convergent.
+
+Divergent Stage
+
+We started with an open divergent brainstorming session, where the goal was to generate as many ideas as possible without judging or filtering them. Using digital notes, every team member contributed freely, building on each other’s suggestions. This resulted in a wide variety of potential features and functions for the Student Brigade app, such as:
+
+One-tap emergency button.
+
+Real-time notifications and alerts.
+
+Campus maps with quickest routes to the medical center.
+
+First aid module/course.
+
+Expiration alerts for equipment.
+
+Interactive tutorials and quizzes.
+
+Anonymous reports, chat/voice line, and more.
+
+This stage allowed us to expand the problem space and ensure that every perspective from interviews, journey maps, and personal experiences was included.
+
+Convergent Stage
+
+After the pool of ideas was created, we moved into a convergent thinking phase. As a group, we reviewed all the ideas, discussed their feasibility, and clustered them into categories (communication, geolocation, prevention/education, reliability). Then, we prioritized the ones that best addressed the pain points found in interviews and journey maps.
+
+The convergent process led us to highlight:
+
+Immediate communication features (emergency button, persistent chat/voice channel).
+
+Geolocation support (nearest emergency phones, routes to medical center).
+
+Educational content (first aid guides, simple checklists).
+
+Community extension (notifications, awareness, and training).
+
+These selected features became the foundation for the prototype of the Student Brigade App.
+
+Team Collaboration
+
+All members of the team participated actively in both stages. During divergence, everyone contributed notes and creative input. During convergence, the group discussed, compared, and voted collectively, ensuring the final solution reflected a shared decision-making process.
+
 This image shows a team brainstorming exercise on a Brigade App, carried out in Canva, where various features and modules are proposed, such as alerts, maps, courses, and interactive resources for emergencies.
 
 [Canva Link](https://www.canva.com/design/DAGwM0fhuWw/mVz3ZWnQ1T5LNTBWhGAyqg/edit)
