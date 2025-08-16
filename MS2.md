@@ -89,9 +89,9 @@
 </ol>
 </details>
 <details>
-<summary> Karen Andrea Fuentes - Clothes in Bogota </summary>
+<summary> Karen Andrea Fuentes and Jenifer Arce - Clothes in Bogota </summary>
 <p>
-Hello, my name is Karen Fuentes, and I am a student in the Mobile Applications Development class. Today, I will ask you some questions about fashion and the clothes you no longer use. For academic purposes, is it possible to record this interview? I am now recording.
+Hello, my name is Karen Fuentes / Jenifer Arce, and I am a student in the Mobile Applications Development class. Today, I will ask you some questions about fashion and the clothes you no longer use. For academic purposes, is it possible to record this interview? I am now recording.
 </p>
 
 <ol>
@@ -450,6 +450,76 @@ In this interview, the student described the main difficulties of moving around 
 **Iván:** Perfect, thank you very much for your time and for sharing your experiences. This has been very helpful for my course project.  
 </details>
 
+<details>
+<summary>Jenifer Arce - Clothes in Bogotá</summary>
+<h3>Summary</h3>
+
+Sharepoint link (you need a uniandes account): https://uniandes-my.sharepoint.com/:u:/g/personal/j_arce_uniandes_edu_co/EW6j7SAF_xtBh8k6wXSVn6cBus7Oq6Rnb5kUkfkDGAp7xw?e=npEbOy
+
+**Jenifer:** Hello, my name is Jenifer, I am a student in the mobile applications development class. Today I will ask you some questions about fashion and the clothes you stop using. For academic purposes, is it okay if I record this interview?
+
+**César:** Yes, no problem.
+
+**Jenifer:** Perfect, thank you. Let’s begin.
+
+Tell me about yourself and the clothes you wear on a daily basis.
+
+**César:** Well, I usually wear comfortable and simple clothes, jeans, t-shirts, and sneakers. For work, I try to dress a bit more formal, with shirts, but in general I prioritize comfort.
+
+**Jenifer:** How often do you buy new clothes?
+
+**César:** About every three or four months, not that often.
+
+**Jenifer:** What influences your purchase decision the most: style, price, sustainability, trends, or something else?0
+
+**César:** Mainly the price and whether I like how it looks. I don’t really follow trends, I prefer classic clothes that last.
+
+**Jenifer:** When was the last time you got rid of a garment? Why?
+
+**César:** A few months ago, because it was very worn out and wasn’t useful anymore.
+
+**Jenifer:** What did you do with it: did you donate it, sell it, give it to family or friends, or throw it away?
+
+**César:** I usually give it to family or friends, I don’t usually sell it.
+
+**Jenifer:** How do you usually decide what to do with clothes you no longer want?
+
+**César:** If they’re in good condition, I pass them on to someone I know. If they’re very damaged, I throw them away.
+
+**Jenifer:** Do you know any places or organizations in Bogotá that collect clothes for reuse or transformation?
+
+**César:** Not really, I haven’t looked for that kind of option.
+
+**Jenifer:** Have you ever donated clothes to a foundation or clothing bank?
+
+**César:** No, never. Only to family or friends.
+
+**Jenifer:** What would motivate you to donate or reuse your clothes instead of throwing them away?
+
+**César:** That it’s easy and safe, and knowing that it will actually help someone in need.
+
+**Jenifer:** What obstacles do you think could prevent clothes from having a second life?
+
+**César:** Maybe the lack of information about where to take them.
+
+**Jenifer:** If there were a simple way, for example, a mobile app,  to give your clothes a second life, would you use it?
+
+**César:** Yes, I think it’s a good idea, if it were easy to use.
+
+**Jenifer:** What information or functions would you like that tool to have?
+
+**César:** That it shows the closest drop-off points, allows you to easily schedule a delivery, and shows how the donated clothes are being used.
+
+**Jenifer:** What other ideas do you think could help make clothing reuse more common in Bogotá?
+
+**César:** I think awareness campaigns and providing incentives for people to donate more.
+
+**Jenifer:** Perfect, César, thank you very much for your time and answers.
+
+**César:** You’re welcome.
+</details>
+
+
 
 # 4 situations
 
@@ -462,8 +532,8 @@ In this interview, the student described the main difficulties of moving around 
 | 2 | She describes her shopping habits, saying she buys clothes about once per semester or for special events. | Responds clearly, listing comfort, liking the garment, and price as key factors; sustainability is a future interest but not yet a priority. | She buys based on need, comfort, and preference, sometimes influenced by specific occasions. | Mariana. |
 | 3 | She recalls last time she discarded clothes, about 5–6 months ago, by separating those in good condition to take to H&M and discarding the rest. | Explains the process factually, noting that H&M gave a voucher for donations. | She wanted to clear unused items and take advantage of H&M’s recycling program. | Mariana. |
 | 4 | She reacts positively to the idea of a mobile app for clothing reuse, suggesting it should include information on processes, environmental impact, and donation points. | Expresses enthusiasm and provides specific feature ideas for the tool. | She believes lack of accessible information is why she hasn’t reused more clothes; an app could make it easier. | Mariana  |
-
 </details>
+
 <details>
 <summary> Ivan Arturo Avila - Campus Interactive Mapp App </summary>
 
@@ -498,9 +568,20 @@ In this interview, the student described the main difficulties of moving around 
 | 4. Suggestion for improvement    | Need for an app with building and points of interest maps            | To reduce confusion and anxiety over campus navigation | Integrated digital map including bathrooms, cafeterias, classrooms | New and current students  |
 
 
-
 </details>
 
+<details>
+<summary>Jenifer Arce - Clothes in Bogota </summary>
+
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 | César explains his daily clothing habits, saying he usually wears jeans, t-shirts, and sneakers, and dresses more formally with shirts for work. | Speaks in a practical and straightforward way, highlighting comfort as the main factor. | He values practicality and prefers simple clothing that adapts to both casual and work settings. | César, adult interviewee in Bogotá. |
+| 2 | He describes his shopping habits, saying he buys clothes every 3–4 months. | Responds concisely, mentioning price and personal taste as his main decision factors. | He prioritizes affordability and timeless styles over trends or sustainability. | César. |
+| 3 | He recalls the last time he discarded clothes a few months ago, either giving them to family/friends if in good condition, or throwing them away if worn out. | Explains in a matter-of-fact way, with no mention of resale or formal donation channels. | He chooses the easiest and most familiar option, relying on close circles rather than institutions. | César. |
+| 4 | He admits he doesn’t know organizations in Bogotá that collect clothes and has never donated to a clothing bank. | Speaks openly and without hesitation, acknowledging lack of information. | He simply hasn’t explored alternatives beyond giving clothes to people he knows. | César. |
+| 5 | He reacts positively to the idea of donating or reusing clothes through a simple method, like a mobile app, and suggests features such as drop-off points, scheduling, and tracking impact. | Shows openness and interest, offering clear suggestions for usability. | He believes ease, trust, and accessible information would motivate him to donate more. | César. |
+| 6 | He identifies obstacles such as lack of information and effort required to reach donation points. | States them directly, without overcomplicating the explanation. | These barriers explain why his current habits remain limited to giving away clothes informally. | César. |
+</details>
 
 # 2 Journey Maps
 ![Costumer Journey Map 1](https://github.com/user-attachments/assets/ecdbb681-0f44-4463-8d21-4c9052e85fe3)
