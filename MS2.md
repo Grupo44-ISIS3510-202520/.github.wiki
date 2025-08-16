@@ -305,6 +305,9 @@ In this interview, the student described the main difficulties of moving around 
 
 
 # 2 Journey Maps
+![Costumer Journey Map 1](https://github.com/user-attachments/assets/ecdbb681-0f44-4463-8d21-4c9052e85fe3)
+
+
 
 # Description of brainstorming processes
 
