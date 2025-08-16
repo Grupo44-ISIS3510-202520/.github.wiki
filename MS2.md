@@ -62,6 +62,33 @@
 </ol>
 </details>
 <details>
+<summary> Mario Velásquez - Student Brigade </summary>
+<ol>
+  <li><strong>0:00–1:00 Introduction & Rapport</strong></li>
+  <ul>
+    <li>Introduce the team and state the purpose of the interview.</li>
+    <li>Request permission to record and clarify academic confidentiality.</li>
+  </ul>
+
+  <li><strong>1:00–5:00 Current Protocols</strong></li>
+  <ul>
+    <li>What is the general protocol of an emergency?.</li>
+    <li>How does your communication system work?.</li>
+  </ul>
+
+  <li><strong>5:00–8:00 Difficulties / Pain Points</strong></li>
+  <ul>
+    <li>What problems have you had while trying to communicate during an emergency?.</li>
+    <li>Would you like to have a more accessible way of communicating during emergencies?.</li>
+  </ul>
+
+  <li><strong>8:00–10:00 Closing</strong></li>
+  <ul>
+    <li>Verify omissions and any misunderstandings from the interview.</li>
+  </ul>
+</ol>
+</details>
+<details>
 <summary> Karen Andrea Fuentes - Clothes in Bogota </summary>
 <p>
 Hello, my name is Karen Fuentes, and I am a student in the Mobile Applications Development class. Today, I will ask you some questions about fashion and the clothes you no longer use. For academic purposes, is it possible to record this interview? I am now recording.
@@ -181,6 +208,112 @@ Hello, my name is Karen Fuentes, and I am a student in the Mobile Applications D
 
 
 </details>
+
+<details>
+<summary> Mario Velásquez - Student Brigade</summary>
+
+<h3>Summary</h3>
+
+[Interview Audio](https://github.com/user-attachments/files/21804739/Karen-audio-summary.mp3)
+
+<p><strong>Synthesis of findings.</strong> A recent modification in emergency response protocols was confirmed: routine patrols were discontinued and direct communication with the Emergency Center was paused. Consequently, the Student Brigade responds only to incidents directly witnessed by brigade members or students, while institution-wide emergencies are handled under the orders of the administrative brigade (evacuation, control of designated areas, organization of assembly points, and participation in the incident command structure).</p>
+
+<p><strong>Communication needs.</strong> The principal gap lies in mobile-based communication. The on-site location of black phones and red intercoms is not always known, and dialing the institutional extension remains the only stable channel. Maintaining an open line during an incident was deemed desirable (analogous to police calls), preferably without forcing the responder to abandon the patient to reach a fixed terminal.</p>
+
+<p><strong>Implications for a platform/app.</strong> A prioritized solution should: (i) enable rapid activation of communication with the university from a mobile device; (ii) guide the localization of physical contact points with visual references; (iii) maintain a persistent channel (voice/chat) associated with a case number; and (iv) extend to the broader campus community with guides and checklists for frequent incidents. Privacy, security, and audit constraints should be assumed.</p>
+
+<p><strong>Suggested clips for ≤5-minute audio summary.</strong> 1:11–2:10 (protocol change); 3:55–4:40 (existing channels & mobile gap); 6:21–7:05 (unclear inbound channel & insurance); 9:43–10:20 (persistent communication); 11:48–12:20 (community app & guidance).</p>
+
+<h3>Transcription</h3>
+
+**Mario (0:04):**  
+Alright, we’re ready. Okay, okay. So, we’re recording. Yes, perfect. How are you? First, let me introduce myself. I’m Mario. I’m in my seventh semester of Systems Engineering, and we’re in a class called Mobile Application Development.  
+As I mentioned, back in my second semester, I was part of the brigade, and we thought that for our class, we could work with the brigade. We’re looking at possibilities for what kind of problem to solve with a mobile app.  
+So, the goal of this interview is to understand the problems the brigade faces and see if we could develop a mobile app to help solve some of them.
+
+**Juan (0:52):**  
+Okay, okay.
+
+**Mario (0:59):**  
+So, first question: how do the brigade’s protocols work when there’s an emergency in general?
+
+**Juan (1:11):**  
+Alright. Recently, there was a change in emergency response protocols. We no longer do patrols, meaning we won’t have direct communication with the Emergency Center until further notice. We won’t be doing patrols with radios or managing the emergency group.  
+Right now, the brigade can only respond to emergencies that the brigade members or students witness firsthand.  
+If you or I see someone faint in class, based on good faith and acting as first responders, we can help by activating emergency lines, securing the area, and minimizing risks.  
+For example, if the person is having a seizure, we assist until the medical center arrives. Same for fractures, psychological first aid, or physiological emergencies.  
+We won’t actively look for incidents or take on roles meant for the administrative brigade, but we will support emergencies we witness.  
+In a second scenario, if the university declares an emergency and activates the incident command system or fire alarms, student brigade members can assist—under orders from the administrative brigade—as building evacuators, controlling designated areas, assisting in evacuation, organizing victim assembly points, or helping in the incident command center. That’s the current protocol.
+
+**Mario (3:33):**  
+So, you need communication when you witness an emergency to activate the lines, or when there’s an event like a fire and the administrative brigade calls you to act as evacuators. Is that correct?
+
+**Juan (3:55):**  
+Correct. Those are the two needs: creating direct communication channels with the university.  
+The university already has channels: black phones, red intercoms, or any staff with radios (security, gates, etc.).  
+The main problem I see is with cell phones. Sometimes you don’t know where the nearest black phone or red intercom is.  
+So, one need is something to locate them quickly. Another is something to contact the university directly from our phones.  
+Currently, the only way is to call the university’s number and then dial the four-zero extension.
+
+**Mario (5:12):**  
+Okay, I see. So, a mobile app that directly connects to the four-zero extension or shows the nearest black phone would be helpful.
+
+**Juan (5:31):**  
+Correct. Black phone or red intercom. It would also help to have photos showing what they look like or how to get to them.
+
+**Mario (6:06):**  
+Got it. On the other hand, what’s the difficulty when the administrative brigade tries to contact you?
+
+**Juan (6:21):**  
+We used to have a central risk WhatsApp group where the commander or operations officer would ask for support.  
+Now, the university doesn’t reach out directly. We could help, but there’s no clear channel. Also, it’s not defined how much we can help due to insurance issues. That’s still being discussed with occupational safety.
+
+**Mario (7:43):**  
+Okay. So, you’d prefer to first solve your direct communication with the university?
+
+**Juan (7:59):**  
+Correct. We need fast channels to report and maintain constant communication. Many times, you report from a red phone, but the emergency is elsewhere, risking leaving the patient. Plus, some students can’t navigate the campus well, which makes reporting harder.
+
+**Mario (9:29):**  
+So it would be better to communicate directly from the cell phone.
+
+**Juan (9:43):**  
+Correct. And keep it constant, like when you call the police—you report and stay on the line, or leave a number for updates.
+
+**Mario (10:50):**  
+Okay, so maybe create a case number to centralize communication.
+
+**Juan (11:11):**  
+Correct. A constant channel—chat, voice, or phone—until the administrative brigade arrives or the emergency is resolved.
+
+**Mario (11:40):**  
+Anything else you’d like to add?
+
+**Juan (11:48):**  
+In terms of communication, that’s the only gap. But it would also be useful to have an app for the whole community with tips or instructions on how to act in common emergencies.
+
+**Mario (13:01):**  
+And in that app for the whole university, would you include direct communication with the university?
+
+**Juan (13:43):**  
+Yes, for the entire community. Anyone can report an emergency, and not everyone knows how.
+
+**Mario (14:00):**  
+Alright, Juan, thank you for your time. I’ll talk to my team and let you know.
+
+**Juan (14:16):**  
+Alright, perfect, thank you.
+
+**Mario (14:18):**  
+No, thank you, Juan. Goodbye.
+
+**Juan (14:20):**  
+Goodbye, bye-bye.
+
+**Mario (14:22):**  
+Alright, bye.
+</details>
+
 
 <details>
 <summary>Karen Andrea Fuentes - Clothes in Bogota</summary>
@@ -312,6 +445,19 @@ In this interview, the student described the main difficulties of moving around 
 | 4 | Ana is rejecting the idea of sharing her real-time location in a mobile app. | She answers firmly, showing skepticism and concern about privacy. | She refuses because she values her personal privacy and doesn’t trust constant tracking inside the campus. | A cautious student, aware of technology, possibly concerned about data use, prefers autonomy. |
 
 </details>
+<details>
+<summary> Mario Velásquez - Student Brigade </summary>
+
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 | Protocol change limits student brigade actions to witnessed incidents and tasks under administrative orders during campus-wide emergencies (1:11–2:10). | Responds only as first responders; assists evacuations under administrative command (areas, assembly points, ICS). | Responsibilities were narrowed and direct Emergency Center contact paused to channel response through formal incident command. | Juan, student brigadista at Universidad de los Andes. |
+| 2 | Difficulty locating black phones/red intercoms on site (3:55–4:40). | Reporting is delayed or requires leaving the patient to reach a fixed terminal. | Physical contact points are not visible/known; a mobile-first channel is missing. | Juan. |
+| 3 | Need for a persistent two-way mobile channel with a case number (9:43–10:20; 11:11). | Keeps chat/voice line open until the administrative brigade arrives or the incident is controlled. | Continuity reduces response times and information loss; improves coordination. | Juan. |
+| 4 | Proposal to extend a safety app to the whole community with guidance and direct reporting (11:48–12:20; 13:43). | Provides guides, checklists, geolocation to phones/intercoms, and direct connection to the institutional line. | Emergency literacy and easy reporting increase campus response capacity. | Campus community (students, staff); championed by Juan. |
+
+</details>
+
+
 
 
 # 2 Journey Maps
