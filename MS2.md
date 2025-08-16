@@ -103,6 +103,40 @@ Hello, my name is Karen Fuentes, and I am a student in the Mobile Applications D
 </ol>
 </details>
 
+<details>
+<summary> Ivan Arturo Avila - Campus Interactive Mapp App </summary>
+<ol>
+   <li><strong>General Curiosity</strong></li>
+   <ul>
+      <li>How was your first experience trying to get around campus?</li>
+      <li>Which places were the hardest for you to find?</li>
+      <li>Where do you usually go for lunch or coffee on campus?</li>
+      <li>Do you have favorite spots for studying? Why those places?</li>
+   </ul>
+
+   <li><strong>Focused Curiosity</strong></li>
+   <ul>
+      <li>You mentioned it was difficult to find ___, could you tell me more about that experience?</li>
+      <li>How important is it for you to know how long it takes to get from one place to another on campus?</li>
+      <li>What additional information would you like a campus map app to include (opening hours, events, reviews, etc.)?</li>
+   </ul>
+
+   <li><strong>Confrontational Curiosity</strong></li>
+   <ul>
+      <li>If there was an app showing you the best route from your current location to a campus building, would you use it regularly?</li>
+      <li>Would you prefer an app that only shows the map, or one that also recommends places to eat and study?</li>
+      <li>Would you feel comfortable sharing your real-time location within the campus to get directions?</li>
+   </ul>
+
+   <li><strong>Supporting Question Types</strong></li>
+   <ul>
+      <li>When you said finding a building was difficult, what exactly made it complicated?</li>
+   </ul>
+</ol>
+
+
+</details>
+
 # Interview summary
 <details>
 <summary>Juan David Cepeda - Campus Interactive Mapp App</summary>
