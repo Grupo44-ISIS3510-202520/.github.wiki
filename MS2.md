@@ -261,12 +261,13 @@ In this interview, the student described the main difficulties of moving around 
 
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 | Mariana is taking clothes out of her closet and placing them in small piles on the bed. | She moves slowly but decisively, inspecting each garment, sometimes pausing as if remembering something. | She wants to keep only clothes she likes or uses; some are worn out and others no longer fit her style. | 21-year-old psychology student, neat and practical, with slight sentimental attachment to old clothes. |
-| 2 | She arrives at H&M carrying a shopping bag full of folded clothes. | Hands them to the cashier politely, smiles slightly when receiving a voucher. | Motivated by the store’s recycling program and the small monetary reward. | Mariana and a store employee, short and friendly interaction. |
-| 3 | At home, thinking about where to take unused clothes, she ends up putting them aside. | Appears hesitant and passive, avoids searching for donation places. | Doesn’t know local donation options; store recycling feels easier. | Mariana alone, making decisions based on convenience and familiarity. |
-| 4 | Talking with the interviewer, imagining an app that shows donation points and second-hand clothes. | Gestures with her hands, speaks quickly, looking enthusiastic. | Excited by the idea of having all information in one place, which would remove current barriers. | Mariana and Karen (interviewer), brainstorming possible solutions. |
+| 1 | Mariana explains her current clothing habits, mentioning she wears a uniform for her academic practices and casual clothes on other days. | Speaks in a straightforward manner, describing her clothing style as basic and casual. | She chooses clothes mainly for comfort and practicality, without a marked style. | Mariana, 21-year-old psychology student at Universidad de los Andes. |
+| 2 | She describes her shopping habits, saying she buys clothes about once per semester or for special events. | Responds clearly, listing comfort, liking the garment, and price as key factors; sustainability is a future interest but not yet a priority. | She buys based on need, comfort, and preference, sometimes influenced by specific occasions. | Mariana. |
+| 3 | She recalls last time she discarded clothes, about 5–6 months ago, by separating those in good condition to take to H&M and discarding the rest. | Explains the process factually, noting that H&M gave a voucher for donations. | She wanted to clear unused items and take advantage of H&M’s recycling program. | Mariana. |
+| 4 | She reacts positively to the idea of a mobile app for clothing reuse, suggesting it should include information on processes, environmental impact, and donation points. | Expresses enthusiasm and provides specific feature ideas for the tool. | She believes lack of accessible information is why she hasn’t reused more clothes; an app could make it easier. | Mariana and Karen (interviewer). |
 
 </details>
+
 
 
 # 2 Journey Maps
