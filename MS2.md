@@ -169,7 +169,7 @@ Hello, my name is Karen Fuentes, and I am a student in the Mobile Applications D
 <summary>Juan David Cepeda - Campus Interactive Mapp App</summary>
 <h3>Summary</h3>
 
-[Interview_Summary.mp3](https://github.com/user-attachments/files/21806926/Interview_Summary.mp3)
+https://github.com/user-attachments/assets/18a0f8b4-ae38-4578-a3c1-b38b1072c3d0
 
 <h3>Transcription</h3>
 
