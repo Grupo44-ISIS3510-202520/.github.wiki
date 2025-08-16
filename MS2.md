@@ -176,9 +176,13 @@ https://github.com/user-attachments/assets/18a0f8b4-ae38-4578-a3c1-b38b1072c3d0
 **David:** Good day! My name is Juan David Cepeda.  
 **David:** Today, I am with Mr. Julián, whom I previously asked for permission to record this. As I told you before, the purpose of this recording is to make you feel comfortable, speak freely, and share your real experiences about finding places within the campus.  
 **David:** To start, how has your day been?  
+
 **Julián:** Good, I've already had my first classes, and now I'm having lunch here. Thanks for asking.  
+
 **David:** Okay. How long have you been on this campus, at this university?  
+
 **Julián:** I'm already in my sixth semester.  
+
 **David:** Since you're in your sixth semester, can you still remember your first day at the university?  
 **Julián:** Yes, I remember. I had a class, my first class was at six-thirty in the morning in the Aulas, and that's where I met my first friends in the program. Then the day went on.  
 **David:** Very interesting. You mentioned your friends; were they a fundamental part of finding buildings, classrooms, or places? Did you have any way of communicating frequently about those places?  
