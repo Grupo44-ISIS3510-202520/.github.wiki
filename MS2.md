@@ -665,6 +665,7 @@ Youtube video: https://youtu.be/ymD8Xu6TGh8
 
 https://github.com/orgs/Grupo44-ISIS3510-202520/projects/1/views/4?filterQuery=microsprint%3A%22Microsprint+2%22
 
-<img width="1918" height="926" alt="image" src="https://github.com/user-attachments/assets/598543c5-47d5-48fb-980b-fd93dc317ab1" />
+<img width="1919" height="1026" alt="image" src="https://github.com/user-attachments/assets/048d9295-0c70-4aab-aa81-4831b9c8c963" />
+
 
 
