@@ -424,11 +424,11 @@ Alright, bye.
 <summary>Iván Arturo Ávila - Campus Interactive Mapp App</summary>
 <h3>Summary</h3>
 
-In this interview, the student described the main difficulties of moving around campus during the first semesters: lack of signage, hidden buildings such as B, J, and Z, and time between classes. The interviewee, Ana, mentioned that the library study rooms are favorite places for studying, while cafeterias and Building Z are common for eating. Although an interactive map app would be useful for finding classrooms and checking availability, she stressed that after a while, students get used to the campus and don’t rely on such tools. Ana prefers a simple app focused only on maps, without recommendations, and would not feel comfortable sharing her real-time location.
+https://github.com/user-attachments/assets/6a469e2f-c2d8-4ddc-ad79-109b84208f67
 
 <h3>Transcription</h3>
 
-**Interviewer (Iván):** Good afternoon, my name is Iván! Thank you for taking the time to talk with me today. This interview is part of my *Mobile Application Development* course. The purpose is to make you feel comfortable and to share your real experiences about moving around campus. To start off, how was your first experience walking around the university?  
+**Interviewer (Iván):** Good afternoon, my name is Iván! Thank you for taking the time to talk with me today. This interview is part of my Mobile Application Development course. The purpose is to make you feel comfortable and to share your real experiences about moving around campus. To start off, how was your first experience walking around the university?  
 
 **Ana:** It was a bit confusing. Not all the buildings are labeled, the campus is really big, and there were a lot of people. During those first days, I used to get delayed because I had to carefully look for the classroom and the right building so I wouldn’t make a mistake.  
 
@@ -606,27 +606,25 @@ Tell me about yourself and the clothes you wear on a daily basis.
 
 # Description of brainstorming processes
 
-Brainstorming Process
-
 The team carried out the brainstorming in two main stages: divergent and convergent.
 
 Divergent Stage
 
 We started with an open divergent brainstorming session, where the goal was to generate as many ideas as possible without judging or filtering them. Using digital notes, every team member contributed freely, building on each other’s suggestions. This resulted in a wide variety of potential features and functions for the Student Brigade app, such as:
 
-One-tap emergency button.
+* One-tap emergency button.
 
-Real-time notifications and alerts.
+* Real-time notifications and alerts.
 
-Campus maps with quickest routes to the medical center.
+* Campus maps with quickest routes to the medical center.
 
-First aid module/course.
+* First aid module/course.
 
-Expiration alerts for equipment.
+* Expiration alerts for equipment.
 
-Interactive tutorials and quizzes.
+* Interactive tutorials and quizzes.
 
-Anonymous reports, chat/voice line, and more.
+* Anonymous reports, chat/voice line, and more.
 
 This stage allowed us to expand the problem space and ensure that every perspective from interviews, journey maps, and personal experiences was included.
 
@@ -636,13 +634,13 @@ After the pool of ideas was created, we moved into a convergent thinking phase. 
 
 The convergent process led us to highlight:
 
-Immediate communication features (emergency button, persistent chat/voice channel).
+* Immediate communication features (emergency button, persistent chat/voice channel).
 
-Geolocation support (nearest emergency phones, routes to medical center).
+* Geolocation support (nearest emergency phones, routes to medical center).
 
-Educational content (first aid guides, simple checklists).
+* Educational content (first aid guides, simple checklists).
 
-Community extension (notifications, awareness, and training).
+* Community extension (notifications, awareness, and training).
 
 These selected features became the foundation for the prototype of the Student Brigade App.
 
