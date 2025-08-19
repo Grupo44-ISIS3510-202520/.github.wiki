@@ -22,5 +22,11 @@ We also developed empathy maps to go deeper into each user persona. These maps h
 
 To better understand the needs of our users, we created five user personas. Each persona represents a different type of user with unique goals, challenges, and expectations during emergencies. These personas guided our design decisions and helped us focus on real user problems.
 
-## ** 1st persona:  User: Regular Student**
+## **1st persona:  User: Regular Student**
 <img width="1004" height="1068" alt="image" src="https://github.com/user-attachments/assets/0a9d3e61-cd1a-466d-bd58-732652a9db12" />
+
+# Planning:
+https://github.com/orgs/Grupo44-ISIS3510-202520/projects/1/views/1?filterQuery=microsprint%3A%22Microsprint+3%22
+
+<img width="1365" height="910" alt="image" src="https://github.com/user-attachments/assets/ecaa9a2a-e7b2-4a10-a701-ea665c783797" />
+
