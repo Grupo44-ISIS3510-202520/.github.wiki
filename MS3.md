@@ -1,5 +1,26 @@
 # Brainstorming process
+
+In this brainstorming process, our team first organize the ideas from the convergent session of MS2. In this step, we decided to organize and categorize the different features of the Brigade App. This helped us to see the ideas more clearly and to group them according to what we learned in class.
+
+<img width="1516" height="1072" alt="image" src="https://github.com/user-attachments/assets/119c4cc8-515d-4904-a109-e19b7d054617" />
+
+In the final brainstorming process, we used 4 cateogories to organize the ideas from the previous sessions. This method helped us to analyze each feature and place it in one of the categories: Most Wanted, Most Liked, Most Practical, and Long Shot. By doing this, we could compare ideas in a clear way and understand their importance for the app.
+
+In the end, we saw that some features appeared in more than one category, like the First aid module/course and the Real time notifications/alerts. This shows that the team found them very relevant for the users. The Long Shot ideas, like the university map or live chat, are more complex but can add value in the future. This process helped us focus on what is essential now.
+
 # Problem descriptions and the decision
 # Solution description
-# XY empathy maps
-# YX personas
+# 5 empathy maps
+We also developed empathy maps to go deeper into each user persona. These maps helped us capture what students think, feel, see, hear, and do during emergencies. By using this tool, we identified pain points and opportunities to design more effective solutions.
+
+## **1st empathy map:  User: Regular Student**
+
+<img width="1466" height="896" alt="image" src="https://github.com/user-attachments/assets/f22d9648-83af-433d-8805-8d214fe3ce4f" />
+
+
+# 5 personas
+
+To better understand the needs of our users, we created five user personas. Each persona represents a different type of user with unique goals, challenges, and expectations during emergencies. These personas guided our design decisions and helped us focus on real user problems.
+
+## ** 1st persona:  User: Regular Student**
+<img width="1004" height="1068" alt="image" src="https://github.com/user-attachments/assets/0a9d3e61-cd1a-466d-bd58-732652a9db12" />
