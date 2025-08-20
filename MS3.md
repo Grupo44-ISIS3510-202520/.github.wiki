@@ -15,7 +15,7 @@ We also developed empathy maps to go deeper into each user persona. These maps h
 
 ## **1st empathy map:  User: Regular Student**
 
-<img width="1466" height="896" alt="image" src="https://github.com/user-attachments/assets/f22d9648-83af-433d-8805-8d214fe3ce4f" />
+<img width="1024" height="720" alt="image" src="https://github.com/user-attachments/assets/f22d9648-83af-433d-8805-8d214fe3ce4f" />
 
 
 # 5 personas
