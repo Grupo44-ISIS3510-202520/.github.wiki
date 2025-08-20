@@ -29,6 +29,10 @@ To better understand the needs of our users, we created five user personas. Each
 ## **1st persona:  User: Regular Student**
 <img width="1024" height="820" alt="image" src="https://github.com/user-attachments/assets/0a9d3e61-cd1a-466d-bd58-732652a9db12" />
 
+## **2nd persona:  User: Brigade member**
+<img width="1024" height="820" alt="Topic App Brigada (2)" src="https://github.com/user-attachments/assets/e81dbc9c-95b4-471a-97d2-07e7186ef832" />
+
+
 # Planning:
 https://github.com/orgs/Grupo44-ISIS3510-202520/projects/1/views/1?filterQuery=microsprint%3A%22Microsprint+3%22
 
