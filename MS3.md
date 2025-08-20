@@ -2,7 +2,7 @@
 
 In this brainstorming process, our team first organize the ideas from the convergent session of MS2. In this step, we decided to organize and categorize the different features of the Brigade App. This helped us to see the ideas more clearly and to group them according to what we learned in class.
 
-<img width="1516" height="1072" alt="image" src="https://github.com/user-attachments/assets/119c4cc8-515d-4904-a109-e19b7d054617" />
+<img width="1024" height="720" alt="image" src="https://github.com/user-attachments/assets/119c4cc8-515d-4904-a109-e19b7d054617" />
 
 In the final brainstorming process, we used 4 cateogories to organize the ideas from the previous sessions. This method helped us to analyze each feature and place it in one of the categories: Most Wanted, Most Liked, Most Practical, and Long Shot. By doing this, we could compare ideas in a clear way and understand their importance for the app.
 
