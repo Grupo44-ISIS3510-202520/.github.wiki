@@ -21,6 +21,9 @@ We also developed empathy maps to go deeper into each user persona. These maps h
 
 <img width="1024" height="500" alt="Topic App Brigada (1)" src="https://github.com/user-attachments/assets/5d6aa1f5-8777-4eff-8e54-a2d0fab2e0af" />
 
+## **3rd empathy map: User: Professor**
+<img width="1774" height="976" alt="image" src="https://github.com/user-attachments/assets/884de600-12e8-40db-afb5-b3aa1722744b" />
+
 
 # 5 personas
 
@@ -31,6 +34,10 @@ To better understand the needs of our users, we created five user personas. Each
 
 ## **2nd persona:  User: Brigade member**
 <img width="1024" height="820" alt="Topic App Brigada (2)" src="https://github.com/user-attachments/assets/e81dbc9c-95b4-471a-97d2-07e7186ef832" />
+
+## **3rd persona: User: Professor**
+<img width="820" height="879" alt="image" src="https://github.com/user-attachments/assets/70a0d3b4-f9f7-4021-b763-1eb410a1bb42" />
+
 
 
 # Planning:
