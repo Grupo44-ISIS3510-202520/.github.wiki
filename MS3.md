@@ -8,6 +8,17 @@ In the final brainstorming process, we used 4 cateogories to organize the ideas 
 
 In the end, we saw that some features appeared in more than one category, like the First aid module/course and the Real time notifications/alerts. This shows that the team found them very relevant for the users. The Long Shot ideas, like the university map or live chat, are more complex but can add value in the future. This process helped us focus on what is essential now.
 
+After having a conversation with our professor Mario, we received many useful ideas and insights for our project. He helped us to think in a more practical way about the real situations that students and professors may face during emergencies. His comments showed us the importance of adding more specific and advanced features to our app.
+
+In particular, he recommended including guides for CPR (counting and ventilation), voice assistance to give directions, and protocols for special cases. These cases included suicide prevention, hemorrhages, chemical accidents, and situations like syncope or hyperventilation. These suggestions were added to the brainstorming:
+
+<img width="877" height="296" alt="image" src="https://github.com/user-attachments/assets/7d1c36ce-3208-4b73-bd3a-42a326200a3a" />
+
+## Final brainstorming:
+
+<img width="1637" height="1048" alt="image" src="https://github.com/user-attachments/assets/9d6f4a5a-dbef-4659-af6a-2dcdedb37fac" />
+
+
 # Problem descriptions and the decision
 # Solution description
 # 5 empathy maps
