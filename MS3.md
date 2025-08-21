@@ -1,3 +1,4 @@
+
 # Brainstorming process
 
 In this brainstorming process, our team first organize the ideas from the convergent session of MS2. In this step, we decided to organize and categorize the different features of the Brigade App. This helped us to see the ideas more clearly and to group them according to what we learned in class.
@@ -14,13 +15,10 @@ In particular, he recommended including guides for CPR (counting and ventilation
 
 <img width="877" height="296" alt="image" src="https://github.com/user-attachments/assets/7d1c36ce-3208-4b73-bd3a-42a326200a3a" />
 
-## Final brainstorming:
+The final brainstorming:
 
 <img width="1637" height="1048" alt="image" src="https://github.com/user-attachments/assets/9d6f4a5a-dbef-4659-af6a-2dcdedb37fac" />
 
-
-# Problem descriptions and the decision
-# Solution description
 # 5 empathy maps
 We also developed empathy maps to go deeper into each user persona. These maps helped us capture what students think, feel, see, hear, and do during emergencies. By using this tool, we identified pain points and opportunities to design more effective solutions.
 
@@ -50,6 +48,13 @@ To better understand the needs of our users, we created five user personas. Each
 <img width="820" height="879" alt="image" src="https://github.com/user-attachments/assets/70a0d3b4-f9f7-4021-b763-1eb410a1bb42" />
 
 
+# Problem descriptions and the decision
+
+After completing our brainstorming sessions and building the empathy maps, we identified several problems related to safety and emergency response on campus. Students and professors expressed frustration with the lack of clear protocols, limited knowledge of first aid, and slow communication during critical situations. Based on these insights, we decided to continue with the idea of creating the Brigade App, as it directly addresses these issues and provides practical solutions for the university community.
+
+# Solution description
+
+Our solution to the problem of emergency preparedness at the university is the development of a Brigade App that provides fast access to key tools during critical situations. The app will include a first aid module with specific guides for CPR, hemorrhages, chemical accidents, and other urgent cases, as well as real-time notifications and voice assistance to guide users step by step. It will also store protocols and contacts offline to ensure accessibility at all times, and offer practical features such as a one-tap emergency button. With these elements, the app aims to improve response, reduce panic, and keep the university community safe.
 
 # Planning:
 https://github.com/orgs/Grupo44-ISIS3510-202520/projects/1/views/1?filterQuery=microsprint%3A%22Microsprint+3%22
