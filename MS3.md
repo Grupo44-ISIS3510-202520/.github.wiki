@@ -40,6 +40,7 @@ We also developed empathy maps to go deeper into each user persona. These maps h
 
 ## **5th empathy map: User: Security Personnel**
 
+<img width="801" height="508" alt="Screenshot 2025-08-22 at 4 25 37 PM" src="https://github.com/user-attachments/assets/cc43f69c-f184-405b-83db-86d894afbced" />
 
 
 
