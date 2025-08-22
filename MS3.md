@@ -34,6 +34,14 @@ We also developed empathy maps to go deeper into each user persona. These maps h
 ## **3rd empathy map: User: Professor**
 <img width="1024" height="500" alt="image" src="https://github.com/user-attachments/assets/884de600-12e8-40db-afb5-b3aa1722744b" />
 
+## **4th empathy map: User: Administrative Personnel Brigade**
+
+<img width="803" height="516" alt="Screenshot 2025-08-22 at 4 20 35 PM" src="https://github.com/user-attachments/assets/f9d64888-af6d-4953-a4d9-dfe9a37970aa" />
+
+## **5th empathy map: User: Security Personnel**
+
+
+
 
 # 5 personas
 
