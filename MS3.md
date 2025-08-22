@@ -17,7 +17,7 @@ In particular, he recommended including guides for CPR (counting and ventilation
 
 The final brainstorming:
 
-<img width="1024" height="400" alt="image" src="https://github.com/user-attachments/assets/9d6f4a5a-dbef-4659-af6a-2dcdedb37fac" />
+<img width="1024" height="450" alt="image" src="https://github.com/user-attachments/assets/9d6f4a5a-dbef-4659-af6a-2dcdedb37fac" />
 
 
 # 5 empathy maps
