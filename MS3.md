@@ -17,7 +17,8 @@ In particular, he recommended including guides for CPR (counting and ventilation
 
 The final brainstorming:
 
-<img width="1637" height="1048" alt="image" src="https://github.com/user-attachments/assets/9d6f4a5a-dbef-4659-af6a-2dcdedb37fac" />
+<img width="1024" height="500" alt="image" src="https://github.com/user-attachments/assets/9d6f4a5a-dbef-4659-af6a-2dcdedb37fac" />
+
 
 # 5 empathy maps
 We also developed empathy maps to go deeper into each user persona. These maps helped us capture what students think, feel, see, hear, and do during emergencies. By using this tool, we identified pain points and opportunities to design more effective solutions.
