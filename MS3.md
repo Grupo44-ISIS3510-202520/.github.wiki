@@ -21,7 +21,7 @@ And including this ideas to the categorized brainstoming diagram, it looks like:
 
 It is important to mention that once we created the diagram with the classified ideas, we began evaluating which of them could become our target. To make this decision, we considered factors such as feasibility and the potential value each idea could add to the final concept that would guide the design of our solution’s hypothesis. During this process, we also identified ideas that, while not entirely feasible, could still provide useful functions for prospective users. Those ideas are:
 
-<img width="2035" height="2678" alt="Topic App Brigada (4)" src="https://github.com/user-attachments/assets/8f3eaf33-5fdc-4241-9c99-1e85b36551e0" />
+<img width="1024" height="1536" alt="Topic App Brigada (4)" src="https://github.com/user-attachments/assets/8f3eaf33-5fdc-4241-9c99-1e85b36551e0" />
 
 
 # 5 empathy maps
