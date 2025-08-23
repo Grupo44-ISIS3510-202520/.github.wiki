@@ -15,9 +15,9 @@ In particular, he recommended including guides for CPR (counting and ventilation
 
 <img width="877" height="296" alt="image" src="https://github.com/user-attachments/assets/7d1c36ce-3208-4b73-bd3a-42a326200a3a" />
 
-The final brainstorming:
+And including this ideas to the categorized brainstoming diagram, it looks like:
 
-<img width="1024" height="470" alt="image" src="https://github.com/user-attachments/assets/9d6f4a5a-dbef-4659-af6a-2dcdedb37fac" />
+<img width="1024" height="550" alt="Topic App Brigada (3)" src="https://github.com/user-attachments/assets/1eb060d0-e2a9-41d4-a627-fb89c4db9225" />
 
 
 # 5 empathy maps
