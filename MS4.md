@@ -28,4 +28,4 @@ The Brigade App will provide quick and reliable support through features like a 
 
 https://github.com/orgs/Grupo44-ISIS3510-202520/projects/1/views/1?filterQuery=microsprint%3A%22Microsprint+4%22
 
-<img width="1919" height="1074" alt="image" src="https://github.com/user-attachments/assets/82a2504c-2151-4250-992c-6129717d6070" />
+<img width="1024" height="500" alt="image" src="https://github.com/user-attachments/assets/82a2504c-2151-4250-992c-6129717d6070" />
