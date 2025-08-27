@@ -3,4 +3,19 @@
 # PAS
 # Context Canvas
 # Business questions
+
+## Type 1: App’s telemetry – 2 question
+
+## Type 2: Direct user experience improvement – 4 questions
+
+## Type 3: New or deprecated/updated features – 3 questions
+
+## Type 4: Benefits from data – 1 question
+
+## Type: Combination of two or more types* – 2 question
 # VD Ma
+# Planning
+
+https://github.com/orgs/Grupo44-ISIS3510-202520/projects/1/views/1?filterQuery=microsprint%3A%22Microsprint+4%22
+
+<img width="1919" height="1074" alt="image" src="https://github.com/user-attachments/assets/82a2504c-2151-4250-992c-6129717d6070" />
