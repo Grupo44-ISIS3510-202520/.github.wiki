@@ -6,6 +6,9 @@
 
 ## Type 1: App’s telemetry – 2 question
 
+1. How many brigadists download the application per month?
+2. Where do most crashes or app errors occur?
+
 ## Type 2: Direct user experience improvement – 4 questions
 
 ## Type 3: New or deprecated/updated features – 3 questions
