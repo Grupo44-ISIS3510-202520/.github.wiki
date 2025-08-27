@@ -8,7 +8,6 @@ The Brigade App will provide quick and reliable support through features like a 
 
 # Personas
 # PAS
-|-----|-----|-----|
 | Problems | Alternatives | Solutions |
 |-----|-----|-----|
 
