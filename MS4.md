@@ -18,7 +18,7 @@ The Brigade App will provide quick and reliable support through features like a 
 1. How many brigadists download the application per month?  
 Uses telemetry of the app and helps to understand the general use.
 
-2. Where do most crashes or app errors occur?
+2. Where do most crashes or app errors occur?  
 Helps to identify technical errors but not improves directly the user experience.
 
 
