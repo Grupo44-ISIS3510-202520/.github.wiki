@@ -21,16 +21,16 @@ The Brigade App will provide quick and reliable support through features like a 
 
 ## Type 2: Direct user experience improvement – 4 questions
 
-1. What certificates I have not completed yet?
+1. What certificates I have not completed yet? 
 Improves the user experience while we are showing his progress and the next steps to do.
 
-2. What is the report of the last emergency which I participated?
+2. What is the report of the last emergency which I participated? 
 Customize the experience and allow the user to reflex about his impact.
 
-3. What have changed about the protocols since my last session?
+3. What have changed about the protocols since my last session? 
 Maintains the user updated and reduce the mistakes because of misinformation.
 
-4. What kind of tips the app gives to me in order of improve my response time?
+4. What kind of tips the app gives to me in order of improve my response time? 
 Gives to the brigadist feedback useful to improve his performance.
 
 ## Type 3: New or deprecated/updated features – 3 questions
