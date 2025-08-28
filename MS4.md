@@ -51,12 +51,12 @@ Analyze the interaction with a critical feature of the app.
 1. What are the most common times when emergencies occur?  
 Makes easiest the task of assign brigade members and resources in critical moments.
 
-2. What are the most common places where emergencies occur?
+2. What are the most common places where emergencies occur?  
 Helps to identify geographical patterns that are useful to planificate and prevent.
 
 
 ## Type: Combination of two or more types* – 2 question
-1. How many time it takes to call to the emergencies line?
+1. How many time it takes to call to the emergencies line?  
 It combines type 1 because will use telemetry and type 2 because is a critical feature and the user wants it to be as fast as possible or will affect his experience.
 
 
