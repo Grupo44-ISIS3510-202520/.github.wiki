@@ -15,12 +15,14 @@ The Brigade App will provide quick and reliable support through features like a 
 # Business questions
 
 ## Type 1: App’s telemetry – 2 question
+1. How many brigadists download the application per month?  
+Uses telemetry of the app and helps to understand the general use.
 
-1. How many brigadists download the application per month?
 2. Where do most crashes or app errors occur?
+Helps to identify technical errors but not improves directly the user experience.
+
 
 ## Type 2: Direct user experience improvement – 4 questions
-
 1. What certificates I have not completed yet?  
 Improves the user experience while we are showing his progress and the next steps to do.
 
@@ -33,11 +35,31 @@ Maintains the user updated and reduce the mistakes because of misinformation.
 4. What kind of tips the app gives to me in order of improve my response time?  
 Gives to the brigadist feedback useful to improve his performance.
 
+
 ## Type 3: New or deprecated/updated features – 3 questions
+1. How many people access to the guides?  
+Evaluates the use of the guides feature.
+
+2. How many people finish the courses?  
+Measure the performance and utility of one educational feature.
+
+3. How many brigade members review emergency notifications?  
+Analyze the interaction with a critical feature of the app.
+
 
 ## Type 4: Benefits from data – 1 question
+1. What are the most common times when emergencies occur?  
+Makes easiest the task of assign brigade members and resources in critical moments.
+
+2. What are the most common places where emergencies occur?
+Helps to identify geographical patterns that are useful to planificate and prevent.
+
 
 ## Type: Combination of two or more types* – 2 question
+1. How many time it takes to call to the emergencies line?
+It combines type 1 because will use telemetry and type 2 because is a critical feature and the user wants it to be as fast as possible or will affect his experience.
+
+
 # VD Ma
 # Planning
 
