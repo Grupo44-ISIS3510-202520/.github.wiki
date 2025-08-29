@@ -6,7 +6,8 @@ On campus, students and professors face difficulties during emergencies because 
 ## Solution Description
 The Brigade App will provide quick and reliable support through features like a one tap emergency button, real time alerts, offline protocols, and a first aid module with CPR and other guides. This solution improves preparedness, speeds up response, and builds a stronger safety culture in the university community.
 
-# Personas
+# Analytic Persona
+
 # PAS
 | Problems | Alternatives | Solutions |
 |-----|-----|-----|
