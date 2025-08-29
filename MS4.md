@@ -13,6 +13,9 @@ The Brigade App will provide quick and reliable support through features like a 
 |-----|-----|-----|
 | On campus, during an emergency, students and teachers don't know what to do because there are no clear protocols. This causes confusion, panic and loss of valuable time. | They seek help from institutional sources or ask others, but it is slow and unreliable in critical situations. | Maintain students and teachers updated about protocols and notify them when there are changes or updates. | 
 | Communication between brigade members and the campus personal is slow and disorganized during emergencies, it causes retard attention and coordination. | They use individual calls or WhatsApp groups, but there is no a official channel nor trazability about who was notified or who responded. | Use a mechanism like "one-tap button" that could be used when an emergency exists and notify campus personal and brigade members so they can be able to act opportunely. |
+| Durante una emergencia puede fallar la conectividad y los protocolos/ contactos no están disponibles, lo que retrasa la respuesta inicial. | Intentan recordar los pasos de memoria, buscar afiches físicos o números sueltos; si no están a la mano, se pierde tiempo crítico. | Habilitar acceso **offline** a protocolos y contactos críticos con caché que se sincroniza automáticamente, indicador de “última actualización” y acceso rápido desde el botón de pánico. |
+| Muchos usuarios no tienen formación actualizada en primeros auxilios/RCP y dudan sobre compresiones y ventilaciones. | Buscan videos o guías en internet o esperan a personal entrenado; no es inmediato ni estandarizado. | **Módulo de primeros auxilios** con curso y guías paso a paso (checklists), metrónomo de RCP y conteo de ventilaciones, más **insignias y recertificaciones gamificadas** con historial de progreso. |
+
 
 # Context Canvas
 # Business questions
