@@ -10,6 +10,7 @@ The Brigade App will provide quick and reliable support through features like a 
 # PAS
 | Problems | Alternatives | Solutions |
 |-----|-----|-----|
+| On campus, during an emergency, students and teachers don't know what to do because there are no clear protocols. This causes confusion, panic and loss of valuable time. | They seek help from institutional sources or ask others, but it is slow and unreliable in critical situations. | |
 
 # Context Canvas
 # Business questions
