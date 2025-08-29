@@ -70,6 +70,9 @@ It combines type 1 because will use telemetry and type 2 because is a critical f
 # VD Map
 https://lucid.app/lucidchart/e1725498-fbff-4b73-a5e0-81d39a6ec537/edit?viewport_loc=-159%2C-642%2C1477%2C982%2CqJij5NqFFD2k&invitationId=inv_9f1030d8-2820-4df5-aa36-f5d446cbe514
 
+<img width="1024" height="500" alt="Diagrams - Inversiones" src="https://github.com/user-attachments/assets/1cab3d94-d2d7-4db1-9597-5f833b84aa73" />
+
+
 # Planning
 
 https://github.com/orgs/Grupo44-ISIS3510-202520/projects/1/views/1?filterQuery=microsprint%3A%22Microsprint+4%22
