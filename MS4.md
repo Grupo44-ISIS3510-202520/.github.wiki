@@ -36,21 +36,21 @@ Helps to identify technical errors but not improves directly the user experience
 
 
 ## Type 2: Direct user experience improvement – 4 questions
-1. What certificates I have not completed yet?  
+1. What certificates have I not completed yet?  
 Improves the user experience while we are showing his progress and the next steps to do.
 
-2. What is the report of the last emergency which I participated?  
+2. What is the report of the last emergency I participated in?  
 Customize the experience and allow the user to reflex about his impact.
 
-3. What have changed about the protocols since my last session?  
+3. What has changed about the protocols since my last session?  
 Maintains the user updated and reduce the mistakes because of misinformation.
 
-4. What kind of tips the app gives to me in order of improve my response time?  
+4. What kinds of tips does the app give me in order to improve my response time?  
 Gives to the brigadist feedback useful to improve his performance.
 
 
 ## Type 3: New or deprecated/updated features – 3 questions
-1. How many people access to the guides?  
+1. How many people access the guides?  
 Evaluates the use of the guides feature.
 
 2. How many people finish the courses?  
@@ -69,7 +69,7 @@ Helps to identify geographical patterns that are useful to planificate and preve
 
 
 ## Type: Combination of two or more types* – 1 question
-1. How many time it takes to call to the emergencies line?  
+1. How much time does it take to call the emergency line?  
 It combines type 1 because will use telemetry and type 2 because is a critical feature and the user wants it to be as fast as possible or will affect his experience.
 
 
