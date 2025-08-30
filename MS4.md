@@ -27,7 +27,7 @@ The Brigade App will provide quick and reliable support through features like a 
 |12 | After the incident has been resolved, members of the student brigade are not made aware of the outcome if they were not present at the scene. |They rely on the account of their fellow brigade members, rumors or social media coverage to learn what happened. | Implement an emergency log that shows a brief description of what happened, how many victims were affected, which members of the brigade helped out, where were the victims transported to, the fangers that might still be activr and the current state of the victims.  |
 
 # Context Canvas
-<img width="1024" height="800" alt="The Brigade App(1)" src="https://github.com/user-attachments/assets/bbeff6d1-03a1-410b-9447-676fdfd4e623" />
+<img width="1024" height="500" alt="The Brigade App(1)" src="https://github.com/user-attachments/assets/bbeff6d1-03a1-410b-9447-676fdfd4e623" />
 
 
 # Business questions
