@@ -67,7 +67,7 @@ Makes easiest the task of assign brigade members and resources in critical momen
 Helps to identify geographical patterns that are useful to planificate and prevent.
 
 
-## Type: Combination of two or more types* – 2 question
+## Type: Combination of two or more types* – 1 question
 1. How many time it takes to call to the emergencies line?  
 It combines type 1 because will use telemetry and type 2 because is a critical feature and the user wants it to be as fast as possible or will affect his experience.
 
