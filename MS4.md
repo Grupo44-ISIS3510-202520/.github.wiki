@@ -78,6 +78,7 @@ https://lucid.app/lucidchart/e1725498-fbff-4b73-a5e0-81d39a6ec537/edit?viewport_
 
 <img width="1024" height="500" alt="Diagrams - Inversiones" src="https://github.com/user-attachments/assets/1cab3d94-d2d7-4db1-9597-5f833b84aa73" />
 
+All the data will be obtained directly from the solution.
 
 # Planning
 
