@@ -116,6 +116,8 @@ Measure the performance and utility of one educational feature.
 3. How many brigade members review emergency notifications?  
 Analyze the interaction with a critical feature of the app.
 
+4. 
+
 
 ## Type 4: Benefits from data – 1 question
 1. What are the most common times when emergencies occur?  
@@ -125,9 +127,11 @@ Makes easiest the task of assign brigade members and resources in critical momen
 Helps to identify geographical patterns that are useful to planificate and prevent.
 
 
-## Type: Combination of two or more types* – 2 question
+## Type 5: Combination of two or more types* – 2 question
 1. How much time does it take to call the emergency line?  
 It combines type 1 because will use telemetry and type 2 because is a critical feature and the user wants it to be as fast as possible or will affect his experience.
+
+2. 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
@@ -135,6 +139,7 @@ It combines type 1 because will use telemetry and type 2 because is a critical f
 ### <x=== Actualizar el VD Map con las nuevas preguntas ===x>
 
 https://lucid.app/lucidchart/e1725498-fbff-4b73-a5e0-81d39a6ec537/edit?viewport_loc=-159%2C-642%2C1477%2C982%2CqJij5NqFFD2k&invitationId=inv_9f1030d8-2820-4df5-aa36-f5d446cbe514
+
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
