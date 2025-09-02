@@ -41,6 +41,8 @@ The Brigade App will provide quick and reliable support through features like a 
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # Context Canva 
+### <x=== Yo creo que toca arreglar lo de Personas + Features ===x>
+
 <img width="1024" height="600" alt="The Brigade App(2)" src="https://github.com/user-attachments/assets/24fd26c5-4a92-4467-a91e-0285eaffa110" />
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
@@ -63,27 +65,25 @@ The Brigade App will provide quick and reliable support through features like a 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # Empathy Maps (4)
 ## **1st empathy map:  User: Regular Student**
-
 <img width="1024" height="500" alt="image" src="https://github.com/user-attachments/assets/f22d9648-83af-433d-8805-8d214fe3ce4f" />
 
 ## **2nd empathy map:  User: Brigade member**
-
 <img width="1024" height="500" alt="Topic App Brigada (1)" src="https://github.com/user-attachments/assets/5d6aa1f5-8777-4eff-8e54-a2d0fab2e0af" />
 
 ## **3rd empathy map: User: Professor**
 <img width="1024" height="500" alt="image" src="https://github.com/user-attachments/assets/884de600-12e8-40db-afb5-b3aa1722744b" />
 
 ## **4th empathy map: User: Administrative Personnel Brigade**
-
 <img width="803" height="516" alt="Screenshot 2025-08-22 at 4 20 35 PM" src="https://github.com/user-attachments/assets/f9d64888-af6d-4953-a4d9-dfe9a37970aa" />
 
 ## **5th empathy map: User: Security Personnel**
-
 <img width="801" height="508" alt="Screenshot 2025-08-22 at 4 25 37 PM" src="https://github.com/user-attachments/assets/cc43f69c-f184-405b-83db-86d894afbced" />
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # Business Questions (14)
+### <x=== Falta 1 Type 3 & 1 Type 5 ===x>
+
 ## Type 1: App’s telemetry – 2 question
 1. How many brigadists download the application per month?  
 Uses telemetry of the app and helps to understand the general use.
@@ -132,6 +132,8 @@ It combines type 1 because will use telemetry and type 2 because is a critical f
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # VD Map
+### <x=== Actualizar el VD Map con las nuevas preguntas ===x>
+
 https://lucid.app/lucidchart/e1725498-fbff-4b73-a5e0-81d39a6ec537/edit?viewport_loc=-159%2C-642%2C1477%2C982%2CqJij5NqFFD2k&invitationId=inv_9f1030d8-2820-4df5-aa36-f5d446cbe514
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
