@@ -1,5 +1,6 @@
 # Description of the problem and the proposed solution
 
+Canva Artifacts: https://www.canva.com/design/DAGwM0fhuWw/mVz3ZWnQ1T5LNTBWhGAyqg/edit
 ## Problem Description
 On campus, students and professors face difficulties during emergencies because of unclear protocols, limited first aid knowledge, and slow communication. These issues create confusion, panic, and delays in responding to accidents or urgent situations.
 
