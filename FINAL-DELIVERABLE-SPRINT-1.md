@@ -45,7 +45,27 @@ The Brigade App will provide quick and reliable support through features like a 
 ## Analytic Personas
 <img width="1024" height="800" alt="Topic App Brigada (5)" src="https://github.com/user-attachments/assets/a07cae46-cfc4-4ce0-8485-4770308c6367" />
 
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # Empathy Maps (4)
+## **1st empathy map:  User: Regular Student**
+
+<img width="1024" height="500" alt="image" src="https://github.com/user-attachments/assets/f22d9648-83af-433d-8805-8d214fe3ce4f" />
+
+## **2nd empathy map:  User: Brigade member**
+
+<img width="1024" height="500" alt="Topic App Brigada (1)" src="https://github.com/user-attachments/assets/5d6aa1f5-8777-4eff-8e54-a2d0fab2e0af" />
+
+## **3rd empathy map: User: Professor**
+<img width="1024" height="500" alt="image" src="https://github.com/user-attachments/assets/884de600-12e8-40db-afb5-b3aa1722744b" />
+
+## **4th empathy map: User: Administrative Personnel Brigade**
+
+<img width="803" height="516" alt="Screenshot 2025-08-22 at 4 20 35 PM" src="https://github.com/user-attachments/assets/f9d64888-af6d-4953-a4d9-dfe9a37970aa" />
+
+## **5th empathy map: User: Security Personnel**
+
+<img width="801" height="508" alt="Screenshot 2025-08-22 at 4 25 37 PM" src="https://github.com/user-attachments/assets/cc43f69c-f184-405b-83db-86d894afbced" />
+
 
 # Business Questions (14)
 ## type 1  - 2  
