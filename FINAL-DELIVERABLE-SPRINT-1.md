@@ -1,16 +1,27 @@
 # Description of the problem and the proposed solution
 
 Canva Artifacts: https://www.canva.com/design/DAGwM0fhuWw/mVz3ZWnQ1T5LNTBWhGAyqg/edit
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Problem Description
 On campus, students and professors face difficulties during emergencies because of unclear protocols, limited first aid knowledge, and slow communication. These issues create confusion, panic, and delays in responding to accidents or urgent situations.
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Solution Description
 The Brigade App will provide quick and reliable support through features like a one tap emergency button, real time alerts, offline protocols, and a first aid module with CPR and other guides. This solution improves preparedness, speeds up response, and builds a stronger safety culture in the university community.
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Revenue Model
 
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
+
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Value proposal
 
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
+
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # Description of the problem with PAS (12)
 | # | Problems | Alternatives | Solutions |
 |-|-----|-----|-----|
@@ -26,11 +37,14 @@ The Brigade App will provide quick and reliable support through features like a 
 |10 |After drills or real emergencies, there is no feedback mechanism to evaluate performance and improve response times.|Lessons are shared verbally or in fragmented ways, often forgotten or ignored without structured follow-up.| Add a feedback and analytics module that shows response time, participation, and recommendations after each event, allowing brigadists and students to learn and improve continuously|
 |11 | Students who report emergencies often get confused with the importance of the details, providing information that may not be important or skipping over critical information. | They rapidly explain every detail of what's happening, often including facts that aren't particularly relevant to the emergency as a result of stress. | Include a reporting feature with pre-defined options or prompts including only the most relevant details that must be shared with the emergency line. |
 |12 | After the incident has been resolved, members of the student brigade are not made aware of the outcome if they were not present at the scene. |They rely on the account of their fellow brigade members, rumors or social media coverage to learn what happened. | Implement an emergency log that shows a brief description of what happened, how many victims were affected, which members of the brigade helped out, where were the victims transported to, the fangers that might still be activr and the current state of the victims.  |
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
-
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # Context Canva 
 <img width="1024" height="600" alt="The Brigade App(2)" src="https://github.com/user-attachments/assets/24fd26c5-4a92-4467-a91e-0285eaffa110" />
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # Prospective Personas and Analytic Persona (3 - 1)
 ## Prospective Personas
 ### **1st persona:  User: Regular Student**
@@ -44,6 +58,7 @@ The Brigade App will provide quick and reliable support through features like a 
 
 ## Analytic Personas
 <img width="1024" height="800" alt="Topic App Brigada (5)" src="https://github.com/user-attachments/assets/a07cae46-cfc4-4ce0-8485-4770308c6367" />
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # Empathy Maps (4)
@@ -65,22 +80,69 @@ The Brigade App will provide quick and reliable support through features like a 
 ## **5th empathy map: User: Security Personnel**
 
 <img width="801" height="508" alt="Screenshot 2025-08-22 at 4 25 37 PM" src="https://github.com/user-attachments/assets/cc43f69c-f184-405b-83db-86d894afbced" />
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
-
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # Business Questions (14)
-## type 1  - 2  
+## Type 1: App’s telemetry – 2 question
+1. How many brigadists download the application per month?  
+Uses telemetry of the app and helps to understand the general use.
 
-## type 2  - 4  
+2. Where do most crashes or app errors occur?  
+Helps to identify technical errors but not improves directly the user experience.
 
-## type 3  - 4  
 
-## type 4  - 2  
+## Type 2: Direct user experience improvement – 4 questions
+1. What certificates have I not completed yet?  
+Improves the user experience while we are showing his progress and the next steps to do.
 
-## type 5  - 2  
+2. What is the report of the last emergency I participated in?  
+Customize the experience and allow the user to reflex about his impact.
 
+3. What has changed about the protocols since my last session?  
+Maintains the user updated and reduce the mistakes because of misinformation.
+
+4. What kinds of tips does the app give me in order to improve my response time?  
+Gives to the brigadist feedback useful to improve his performance.
+
+
+## Type 3: New or deprecated/updated features – 4 questions
+1. How many people access the guides?  
+Evaluates the use of the guides feature.
+
+2. How many people finish the courses?  
+Measure the performance and utility of one educational feature.
+
+3. How many brigade members review emergency notifications?  
+Analyze the interaction with a critical feature of the app.
+
+
+## Type 4: Benefits from data – 1 question
+1. What are the most common times when emergencies occur?  
+Makes easiest the task of assign brigade members and resources in critical moments.
+
+2. What are the most common places where emergencies occur?  
+Helps to identify geographical patterns that are useful to planificate and prevent.
+
+
+## Type: Combination of two or more types* – 2 question
+1. How much time does it take to call the emergency line?  
+It combines type 1 because will use telemetry and type 2 because is a critical feature and the user wants it to be as fast as possible or will affect his experience.
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
+
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # VD Map
+https://lucid.app/lucidchart/e1725498-fbff-4b73-a5e0-81d39a6ec537/edit?viewport_loc=-159%2C-642%2C1477%2C982%2CqJij5NqFFD2k&invitationId=inv_9f1030d8-2820-4df5-aa36-f5d446cbe514
 
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
+
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # FS functional scenarios (12)
 
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
+
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # QS quality scenarios (12)
+
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
