@@ -132,7 +132,8 @@ Helps to identify geographical patterns that are useful to planificate and preve
 1. How much time does it take to call the emergency line?  
 It combines type 1 because will use telemetry and type 2 because is a critical feature and the user wants it to be as fast as possible or will affect his experience.
 
-2. What percentage of brigade members who use the reporting functionality in the application document incidents in less than 2 minutes, compared to those who do so through other means?
+2. How does the response time of brigade members vary to different types of incidents?
+It combines type 4 because the information can be use to change the distribution or support some brigade members and 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
