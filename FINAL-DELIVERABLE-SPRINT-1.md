@@ -32,6 +32,18 @@ The Brigade App will provide quick and reliable support through features like a 
 <img width="1024" height="600" alt="The Brigade App(2)" src="https://github.com/user-attachments/assets/24fd26c5-4a92-4467-a91e-0285eaffa110" />
 
 # Prospective Personas and Analytic Persona (3 - 1)
+## Prospective Personas
+### **1st persona:  User: Regular Student**
+<img width="1024" height="820" alt="image" src="https://github.com/user-attachments/assets/0a9d3e61-cd1a-466d-bd58-732652a9db12" />
+
+### **2nd persona:  User: Brigade member**
+<img width="1024" height="820" alt="Topic App Brigada (2)" src="https://github.com/user-attachments/assets/e81dbc9c-95b4-471a-97d2-07e7186ef832" />
+
+### **3rd persona: User: Professor**
+<img width="1024" height="820" alt="image" src="https://github.com/user-attachments/assets/70a0d3b4-f9f7-4021-b763-1eb410a1bb42" />
+
+## Analytic Personas
+<img width="1024" height="800" alt="Topic App Brigada (5)" src="https://github.com/user-attachments/assets/a07cae46-cfc4-4ce0-8485-4770308c6367" />
 
 # Empathy Maps (4)
 
