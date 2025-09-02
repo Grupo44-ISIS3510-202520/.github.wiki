@@ -9,3 +9,14 @@ Project planning: https://github.com/orgs/Grupo44-ISIS3510-202520/projects/1/vie
 [[MS3]] 
 
 [[MS4]] 
+
+# Sprint 2
+
+
+[[MS5]] 
+
+[[MS6]]
+
+[[MS7]] 
+
+[[MS8]] 
