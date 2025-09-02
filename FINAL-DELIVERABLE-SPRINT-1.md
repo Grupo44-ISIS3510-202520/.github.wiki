@@ -28,7 +28,7 @@ The Brigade App will provide quick and reliable support through features like a 
 
 
 # Context Canva 
-<img width="2141" height="800" alt="The Brigade App(2)" src="https://github.com/user-attachments/assets/24fd26c5-4a92-4467-a91e-0285eaffa110" />
+<img width="1024" height="500" alt="The Brigade App(2)" src="https://github.com/user-attachments/assets/24fd26c5-4a92-4467-a91e-0285eaffa110" />
 
 # Prospective Personas and Analytic Persona (3 - 1)
 
