@@ -19,11 +19,15 @@ The Brigade App will provide quick and reliable support through features like a 
 # Empathy Maps (4)
 
 # Business Questions (14)
-type 1  - 2  
-type 2  - 4  
-type 3  - 4  
-type 4  - 2  
-type 5  - 2  
+## type 1  - 2  
+
+## type 2  - 4  
+
+## type 3  - 4  
+
+## type 4  - 2  
+
+## type 5  - 2  
 
 # VD Map
 
