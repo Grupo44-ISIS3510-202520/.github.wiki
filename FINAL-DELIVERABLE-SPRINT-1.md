@@ -140,6 +140,9 @@ It combines type 1 because uses telemetry, type 3 because can be use to evaluate
 
 https://lucid.app/lucidchart/e1725498-fbff-4b73-a5e0-81d39a6ec537/edit?viewport_loc=-159%2C-642%2C1477%2C982%2CqJij5NqFFD2k&invitationId=inv_9f1030d8-2820-4df5-aa36-f5d446cbe514
 
+<img width="1024" height="500" alt="Diagrams - VDMap_Updated" src="https://github.com/user-attachments/assets/bbf28257-712d-4df4-a204-7e8d16b2a896" />
+
+
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
