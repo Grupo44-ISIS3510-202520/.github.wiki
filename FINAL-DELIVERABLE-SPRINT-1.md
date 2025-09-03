@@ -114,7 +114,7 @@ Measure the performance and utility of one educational feature.
 3. How many brigade members review emergency notifications?  
 Analyze the interaction with a critical feature of the app.
 
-4. How many people get rewards for certifications in the month?
+4. How many people get rewards for certifications in the month?  
 Provides insight into the impact of rewards for earning different certifications.
 
 
@@ -128,9 +128,9 @@ Helps to identify geographical patterns that are useful to planificate and preve
 
 ## Type 5: Combination of two or more types* – 2 question
 1. How much time does it take to call the emergency line?  
-It combines type 1 because will use telemetry and type 2 because is a critical feature and the user wants it to be as fast as possible or will affect his experience.
+It combines type 1 because will use telemetry and type 2 because is a critical feature and the user wants it to be as fast as possible or will affect his experience.  
 
-2. How frequent the protocols are updated and how many users consults the most recent versions before report an emergency?
+2. How frequent the protocols are updated and how many users consults the most recent versions before report an emergency?  
 It combines type 1 because uses telemetry, type 3 because cna be use to evaluate the protocols feature and type 2, because will help the user to improve his knowledge.
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
