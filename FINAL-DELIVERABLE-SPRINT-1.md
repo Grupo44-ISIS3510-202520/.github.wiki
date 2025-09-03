@@ -82,8 +82,6 @@ The Brigade App will provide quick and reliable support through features like a 
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # Business Questions (14)
-### <x=== Falta 1 Type 3 & 1 Type 5 ===x>
-
 ## Type 1: App’s telemetry – 2 question
 1. How many brigadists download the application per month?  
 Uses telemetry of the app and helps to understand the general use.
@@ -132,8 +130,8 @@ Helps to identify geographical patterns that are useful to planificate and preve
 1. How much time does it take to call the emergency line?  
 It combines type 1 because will use telemetry and type 2 because is a critical feature and the user wants it to be as fast as possible or will affect his experience.
 
-2. How does the response time of brigade members vary to different types of incidents?
-It combines type 4 because the information can be use to change the distribution or support some brigade members and 
+2. How frequent the protocols are updated and how many users consults the most recent versions before report an emergency?
+It combines type 1 because uses telemetry, type 3 because cna be use to evaluate the protocols feature and type 2, because will help the user to improve his knowledge.
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
