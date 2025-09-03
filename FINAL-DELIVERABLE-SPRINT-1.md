@@ -130,8 +130,8 @@ Helps to identify geographical patterns that are useful to planificate and preve
 1. How much time does it take to call the emergency line?  
 It combines type 1 because will use telemetry and type 2 because is a critical feature and the user wants it to be as fast as possible or will affect his experience.  
 
-2. How many users consults the most recent versions of the protocols before report an emergency?
-It combines type 1 because uses telemetry, type 3 because cna be use to evaluate the protocols feature and type 2, because will help the user to improve his knowledge.
+2. How many users consults the most recent versions of the protocols before report an emergency?  
+It combines type 1 because uses telemetry, type 3 because can be use to evaluate the protocols feature and type 2, because will help the user to improve his knowledge.
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
