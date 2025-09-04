@@ -155,9 +155,35 @@ The VD Map allows you to visualize how the business questions are derived direct
 * Execution context: Juan is in a noisy lab with bright lights, but his device storage is nearly full.
 
 **Functional Scenario 3 – Persona Mario (Professor):**
-What he is doing: During class, an earthquake begins. Mario receives a notification announcing the emergency and when he pushes it it guides him step-by-step through earthquake safety precautions for himself and his students.
-System reaction: The app makes a loud alert sound and vibration, it also displays large-font instructions like “Move away from windows” and “Drop, Cover, wait,” and reads them aloud for clarity.
-Execution context: Mario is in a classroom on the -2 floor of the S1 building with weak network signal; students are panicked and the lights are flickering.
+* What he is doing: During class, an earthquake begins. Mario receives a notification announcing the emergency and when he pushes it it guides him step-by-step through earthquake safety precautions for himself and his students.
+* System reaction: The app makes a loud alert sound and vibration, it also displays large-font instructions like “Move away from windows” and “Drop, Cover, wait,” and reads them aloud for clarity.
+* Execution context: Mario is in a classroom on the -2 floor of the S1 building with weak network signal; students are panicked and the lights are flickering.
+
+**Functional Scenario 4 – Persona Jairo (Analytics Leader):**
+* What he is doing: Jairo opens the analytics dashboard to review incidents from the past month and filter by building.
+System reaction: The system retrieves data from the server, generates graphs, and highlights trends in response times.
+Execution context: He is on his desktop computer at university.
+
+**Functional Scenario 5 – Persona María (Regular Student):**
+* What she is doing: María opens the First Aid Module after seeing a classmate cut their hand at the Caneca.
+* System reaction: The app displays a step-by-step guide with text and pictures on how to clean the wound and bandaging, it also mentions when to ask for emergency services.
+* Execution context: María’s phone is on silent mode, she is outside under the sun and its hard to see.
+
+**Functional Scenario 6 – Persona Juan (Brigade Member):**
+* What he is doing: Juan receives a real-time push notification that an SOS alert has been made in the ML library.
+* System reaction: The app vibrates and plays an emergency tone and it opens directly to incident details.
+* Execution context: Juan is walking across campus, he has good network coverage.
+
+**Functional Scenario 7 – Persona Mario (Professor):**
+* What he is doing: During a sudden electrical fire, Mario opens the app to check emergency protocols after evacuating students.
+* System reaction: The app loads cached offline content with a checklist to proceed and shows a bright high-contrast mode.
+* Execution context: Classroom without electricity, no Wi-Fi, with 20+ students.
+
+Functional Scenario 8 – Persona Juan (Brigade Member):
+
+* What he is doing: During a lockdown he sees someone having a panic attack, he remembers his colleague who is a psychologist and has training for this situation.
+* System reaction: 
+
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
