@@ -145,14 +145,19 @@ The VD Map allows you to visualize how the business questions are derived direct
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # FS functional scenarios (12)
 **Functional Scenario 1 – Persona María (Regular Student):**
-What she is doing: María witnesses a classmate faint in the library, she opens the app and presses the one-tap emergency button.
-System reaction: The app sends her live location to brigade members, shows a confirmation alert, and starts a visible timer until response.
-Execution context: María is indoors with a stable Wi-Fi connection, using her personal Android phone.
+* What she is doing: María witnesses a classmate faint in the library, she opens the app and presses the one-tap emergency button.
+* System reaction: The app sends her live location to brigade members, shows a confirmation alert, and starts a visible timer until response.
+* Execution context: María is indoors with a stable Wi-Fi connection, using her personal Android phone.
 
 **Functional Scenario 2 – Persona Juan (Brigade Member):**
-What he is doing: Juan was at a lab accident and opens the app to create an emergency report with photos and notes.
-System reaction: The app uploads the report to the central server, attaches media evidence, and links it to the incident ID.
-Execution context: Juan is in a noisy lab with bright lights, but his device storage is nearly full.
+* What he is doing: Juan was at a lab accident and opens the app to create an emergency report with photos and notes.
+* System reaction: The app uploads the report to the central server, attaches media evidence, and links it to the incident ID.
+* Execution context: Juan is in a noisy lab with bright lights, but his device storage is nearly full.
+
+**Functional Scenario 3 – Persona Mario (Professor):**
+What he is doing: During class, an earthquake begins. Mario receives a notification announcing the emergency and when he pushes it it guides him step-by-step through earthquake safety precautions for himself and his students.
+System reaction: The app makes a loud alert sound and vibration, it also displays large-font instructions like “Move away from windows” and “Drop, Cover, wait,” and reads them aloud for clarity.
+Execution context: Mario is in a classroom on the -2 floor of the S1 building with weak network signal; students are panicked and the lights are flickering.
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
