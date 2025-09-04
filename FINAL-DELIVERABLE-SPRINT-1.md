@@ -13,7 +13,7 @@ The Brigade App will provide quick and reliable support through features like a 
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Revenue Model
-
+For the Brigade App, we have decided that the revenue model that aligns best with our mission is donations. We don't want to use a more traditional model like a paid app or advertising since we need to guarantee accessibility and usability at all times for this emergency tool. We want to keep the app free for students, professors and university personnel and will be accepting/encouraging donations from our community.
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
