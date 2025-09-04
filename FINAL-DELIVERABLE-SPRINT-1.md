@@ -144,7 +144,15 @@ The VD Map allows you to visualize how the business questions are derived direct
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # FS functional scenarios (12)
+**Functional Scenario 1 – Persona María (Regular Student):**
+What she is doing: María witnesses a classmate faint in the library, she opens the app and presses the one-tap emergency button.
+System reaction: The app sends her live location to brigade members, shows a confirmation alert, and starts a visible timer until response.
+Execution context: María is indoors with a stable Wi-Fi connection, using her personal Android phone.
 
+**Functional Scenario 2 – Persona Juan (Brigade Member):**
+What he is doing: Juan was at a lab accident and opens the app to create an emergency report with photos and notes.
+System reaction: The app uploads the report to the central server, attaches media evidence, and links it to the incident ID.
+Execution context: Juan is in a noisy lab with bright lights, but his device storage is nearly full.
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
