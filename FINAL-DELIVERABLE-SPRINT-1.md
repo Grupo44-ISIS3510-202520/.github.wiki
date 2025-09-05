@@ -179,10 +179,31 @@ Execution context: He is on his desktop computer at university.
 * System reaction: The app loads cached offline content with a checklist to proceed and shows a bright high-contrast mode.
 * Execution context: Classroom without electricity, no Wi-Fi, with 20+ students.
 
-Functional Scenario 8 – Persona Juan (Brigade Member):
+**Functional Scenario 8 – Persona Juan (Brigade Member):**
 
-* What he is doing: During a lockdown he sees someone having a panic attack, he remembers his colleague who is a psychologist and has training for this situation.
-* System reaction: 
+* What he is doing: During a lockdown he sees someone having a panic attack, he remembers his colleague who is a psychologist and has training for this situation. Juan opens the app to quickly find the colleague’s profile and contact them.
+* System reaction: The app allows Juan to search for brigade members contact information, he retrieves the psychologist’s profile, and provides a “Call/Message” button. 
+* Execution context: Juan is inside a locked classroom with limited movement, weak mobile signal, and students around him feeling anxious.
+
+**Functional Scenario 9 – Persona Juan (Brigade Member):**
+* What he is doing: Juan uses the CPR guide while helping a student who collapsed.
+* System reaction: The app starts a count with sound pulses for chest compressions and a visual counter for breaths.
+* Execution context: On a sports field with strong sun on phone screen.
+
+**Functional Scenario 10 – Persona María (Regular Student):**
+* What she is doing: María completes a first-aid course inside the app and receives a badge.
+* System reaction: The app awards points, unlocks a badge, and updates her personal profile with certification progress.
+* Execution context: At home, stable Wi-Fi.
+
+**Functional Scenario 11 – Persona Jairo (Analytics Leader):**
+* What he is doing: Jairo uses the search feature to find all users certified in mental health crisis across the student body.
+* System reaction: The app retrieves a list of profiles with their certification status, sortable by date and department.
+* Execution context: On a university laptop connected to the intranet.
+
+**Functional Scenario 12 – Persona Juan (Brigade Member):**
+* What he is doing: Juan is completing his training on the advanced first aid module; he has reached 80% of the content. He wants to review his progress and see how much remains.
+* System reaction: The app displays a progress bar for the advanced first aid module, highlights completed lessons, and unlocks a preview of the upcoming sections. It also shows Juan’s progress across other training modules, awards him points toward gamification badges, and suggests a reminder to finish the course.
+* Execution context: Juan is at home on Wi-Fi, using his tablet in the evening, with enough time to continue learning without interruptions.
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
