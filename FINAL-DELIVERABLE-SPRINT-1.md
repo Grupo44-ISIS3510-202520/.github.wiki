@@ -41,7 +41,7 @@ Our solution combines instant connectivity, clear instructions, and practical tr
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # Context Canva 
-<img width="1096" height="819" alt="Screenshot 2025-09-04 at 2 24 06 PM" src="https://github.com/user-attachments/assets/68df3e3d-065d-4942-a47f-8db549785108" />
+<img width="1024" height="600" alt="Screenshot 2025-09-04 at 2 24 06 PM" src="https://github.com/user-attachments/assets/68df3e3d-065d-4942-a47f-8db549785108" />
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
