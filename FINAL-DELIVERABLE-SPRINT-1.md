@@ -209,6 +209,40 @@ Execution context: He is on his desktop computer at university.
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 # QS quality scenarios (12)
+**Quality Scenario 1 – Offline SOS**
+* Quality attributes: Resilience, availability
+* App status and context: The mobile app is showing the emergency button.
+* Changes: Student tries to send an SOS from a basement with no signal.
+* System reaction: The app stores the alert locally and retries automatically until network is restored, then confirms delivery.
 
+**Quality Scenario 2 – Server Overload During Fire Drill**
+* Quality attributes: Scalability, performance
+* App status and context: Fire drill leads to 200 simultaneous SOS requests.
+* Changes: Students all press panic button in under a minute.
+* System reaction: Backend logs events into one incident thread and pushes a summary notification instead of 200 separate alerts.
+
+**Quality Scenario 3 – Memory Pressure on Phone**
+* Quality attributes: Performance, resilience
+* App status and context: The mobile app is recording video for an incident report.
+* Changes: The user switches apps, and memory usage is high.
+* System reaction: The app saves the draft locally and resumes uploading when memory is available again.
+
+**Quality Scenario 4 – Low Battery Mode**
+* Quality attributes: Efficiency, usability
+* App status and context: The mobile app is running while the device is at 5% battery.
+* Changes: A student opens a first-aid guide.
+* System reaction: The app switches to a lightweight text-only version to conserve power.
+
+**Quality Scenario 5 – Accessibility for Low Vision**
+* Quality attributes: Accessibility, usability
+* App status and context: The mobile app is running with large text and screen reader enabled.
+* Changes: A visually impaired student opens earthquake guidance.
+* System reaction: The app reads aloud each step.
+
+**Quality Scenario 6 –Multi-language Support**
+* Quality attributes: Internationalization, usability
+* App status and context: The mobile app is set to English on an exchange student’s phone.
+* Changes: The student opens a flood checklist.
+* System reaction: The app displays the checklist in English instead of Spanish.
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
