@@ -239,10 +239,48 @@ Execution context: He is on his desktop computer at university.
 * Changes: A visually impaired student opens earthquake guidance.
 * System reaction: The app reads aloud each step.
 
-**Quality Scenario 6 –Multi-language Support**
+**Quality Scenario 6 – Multi-language Support**
 * Quality attributes: Internationalization, usability
 * App status and context: The mobile app is set to English on an exchange student’s phone.
 * Changes: The student opens a flood checklist.
 * System reaction: The app displays the checklist in English instead of Spanish.
+
+**Quality Scenario 7 – Weak Connectivity for Media Upload**
+* Quality attributes: Resilience, availability
+* App status and context: The mobile app is uploading photos to an incident report over a weak 3G signal.
+* Changes: The connection drops during upload.
+* System reaction: The app retries automatically and continues from where it stopped.
+
+**Quality Scenario 8 – Data Integrity for Analytics**
+* Quality attributes: Accuracy, reliability
+* App status and context: The mobile app is syncing incident reports with the server.
+* Changes: Conflicting updates arrive from multiple brigade members.
+* System reaction: The app merges data consistently and shows a single validated report.
+
+**Quality Scenario 9 – GUI Responsiveness**
+* Quality attributes: Responsiveness, usability
+* App status and context: The mobile app is syncing background data while the user interacts with it.
+* Changes: A professor taps the earthquake checklist.
+* System reaction: The checklist opens instantly while syncing continues in the background.
+
+**Quality Scenario 10 – Notification Delivery Guarantee**
+* Quality attributes: Reliability, availability
+* App status and context: The mobile app is in background mode while the phone is on “Do Not Disturb.”
+* Changes: An SOS alert is triggered.
+* System reaction: The app delivers the emergency notification with sound and vibration, overwriting DND.
+
+**Quality Scenario 11 – Privacy Guarantee**
+* Quality attributes: Security, privacy
+* App status and context: The mobile app is open on a student’s phone.
+* Changes: The student tries to open brigade-only contact lists.
+* System reaction: The app blocks access and asks for role verification.
+
+**Quality Scenario 12 – Audio/Video Accessibility in Noisy Context**
+* Quality attributes: Accessibility, usability
+* App status and context: The mobile app is playing emergency instructions while alarms are ringing.
+* Changes: A professor plays the fire extinguisher guide.
+* System reaction: The app uses loud text-to-speech, vibration pulses, and large visual icons.
+
+
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
