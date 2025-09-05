@@ -284,3 +284,6 @@ Execution context: He is on his desktop computer at university.
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
+# Ethical component video:
+https://www.canva.com/design/DAGyJYo2WnM/MORlc2f9SMRhYxdwEUkruw/watch?utm_content=DAGyJYo2WnM&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h994552b615
+
