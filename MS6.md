@@ -3,6 +3,14 @@ Our solution combines instant connectivity, clear instructions, and practical tr
 
 # Aspects of the UI/UX design
 ## (i) colour palette and its rationale
+<img width="308" height="507" alt="Screenshot 2025-09-11 at 9 54 45 PM" src="https://github.com/user-attachments/assets/084e636a-7ef1-4180-8218-3ba14f56ec85" />
+
+
+Our color palette contains:
+* Base colors: black and white, mainly used for he background and font color.
+* Primary Accent Colors: bright red used for urgent and alert buttons and blue as an accent color in buttons, progress bar, etc.
+* Secondary / Supportive Colors: pastel tones that don’t bring too much attention and prevent the app from feeling intimidating/scary or not friendly.
+
 ## (ii) fonts
 ## (iii) icons and images
 ## (iv) UI prototype (i.e figma)
