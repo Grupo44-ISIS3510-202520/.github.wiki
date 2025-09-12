@@ -12,6 +12,13 @@ Our color palette contains:
 * **Secondary / Supportive Colors:** pastel tones that don’t bring too much attention and prevent the app from feeling intimidating/scary or not friendly.
 
 ## (ii) fonts
+The font that was used for the headings is: Spline Sans. 
+<img width="1406" height="506" alt="image" src="https://github.com/user-attachments/assets/e786cf32-55cb-4c6f-91d2-0f7f99d3a77b" />
+
+For the other parts of the app Spline Sans was also used.
+<img width="1594" height="831" alt="image" src="https://github.com/user-attachments/assets/e5891f29-5e85-4433-a892-d30f2c774894" />
+
+
 ## (iii) icons and images
 ## (iv) UI prototype (i.e figma):
 
