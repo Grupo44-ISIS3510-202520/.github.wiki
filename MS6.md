@@ -13,5 +13,9 @@ Our color palette contains:
 
 ## (ii) fonts
 ## (iii) icons and images
-## (iv) UI prototype (i.e figma)
+## (iv) UI prototype (i.e figma):
+
+Figma link:
+https://www.figma.com/proto/su9X3yBpbs619vBRhoson7/Brigada-App?node-id=0-1&t=nrSYaz3mYDJfWVta-1
+
 ## (v) navigational pattern
