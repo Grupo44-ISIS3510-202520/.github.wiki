@@ -1,6 +1,10 @@
 # Value Proposition
 Our solution combines instant connectivity, clear instructions, and practical training tools in one platform, strengthening the university’s safety culture and reducing response time when it matters most.
 
+Specifically, the value proposition is:
+
+For university students and professors who struggle with unclear emergency protocols, slow communication, and lack of first-aid knowledge, the Brigade App is a safety and training platform that provides instant connectivity, clear instructions, and practical tools to act quickly during emergencies. Unlike general emergency apps or informal channels like WhatsApp, it is designed specifically for the university context, with offline access, real-time coordination, and voice-guided support to strengthen the campus safety culture.
+
 # Aspects of the UI/UX design
 ## (i) colour palette and its rationale
 <img width="308" height="507" alt="Screenshot 2025-09-11 at 9 54 45 PM" src="https://github.com/user-attachments/assets/084e636a-7ef1-4180-8218-3ba14f56ec85" />
