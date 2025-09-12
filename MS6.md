@@ -7,9 +7,9 @@ Our solution combines instant connectivity, clear instructions, and practical tr
 
 
 Our color palette contains:
-* Base colors: black and white, mainly used for he background and font color.
-* Primary Accent Colors: bright red used for urgent and alert buttons and blue as an accent color in buttons, progress bar, etc.
-* Secondary / Supportive Colors: pastel tones that don’t bring too much attention and prevent the app from feeling intimidating/scary or not friendly.
+* **Base colors:** black and white, mainly used for he background and font color.
+* **Primary Accent Colors:** bright red used for urgent and alert buttons and blue as an accent color in buttons, progress bar, etc.
+* **Secondary / Supportive Colors:** pastel tones that don’t bring too much attention and prevent the app from feeling intimidating/scary or not friendly.
 
 ## (ii) fonts
 ## (iii) icons and images
