@@ -71,10 +71,15 @@ The images, such as those used in the CPR guide and emergency sections, provide 
 
 ## (iv) UI prototype (i.e figma):
 
+
+<img width="997" height="817" alt="image" src="https://github.com/user-attachments/assets/96c4d316-18bd-4a51-947f-45799d30977d" />
+
+
+
 Figma link:
 https://www.figma.com/proto/su9X3yBpbs619vBRhoson7/Brigada-App?node-id=0-1&t=nrSYaz3mYDJfWVta-1
 
-Note: The prototype was created last week as part of MS5, and we included several improvements based on Professor Mario’s feedback. We added more shadow to the emergency button so it looks clearly like a button, and we moved the notification icon to the top for better visibility. We also made a distinction between an emergency report and a post-emergency report (follow-up attention), and added the option for dictating reports by voice. For users, we included an easier way to identify who is on duty, with their extension and contact information. Finally, we considered the hypothetical case of incidents outside the university perimeter, and planned a feature to contact a campus monitor in those situations.
+Note: The prototype was created last week as part of MS5, and we included several improvements based on Professor Mario’s feedback. We added more shadow to the emergency button so it looks clearly like a button, and we moved the notification icon to the top for better visibility. We also made a distinction between an emergency report and a post-emergency report (follow-up attention), and added the option for follow up reports. For users, we included an easier way to identify who is on duty, with their availability information.
 
 ## (v) navigational pattern
 
