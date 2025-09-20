@@ -18,3 +18,6 @@ CAS features generate value by connecting the app with its context. For example,
 | Team member | Screen | Issue link|
 |---------|----------------------|----------------|
 | Mario | X(1) | [#1 issue]() |
+| Mario | X(2) | [# issue]() |
+| Juan David Cepeda | Home (1) | [#5 issue](https://github.com/Grupo44-ISIS3510-202520/Kotlin/issues/5)
+| Juan David Cepeda | Emergency Report (2) | [#6 issue](https://github.com/Grupo44-ISIS3510-202520/Kotlin/issues/6)
