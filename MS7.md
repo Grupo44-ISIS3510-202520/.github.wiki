@@ -17,7 +17,7 @@ CAS features generate value by connecting the app with its context. For example,
 ## Kotlin
 | Team member | Screen | Issue link|
 |---------|----------------------|----------------|
-| Mario | X(1) | [#1 issue]() |
-| Mario | X(2) | [# issue]() |
+| Mario | Profile (1) | [#11 issue](https://github.com/Grupo44-ISIS3510-202520/Kotlin/issues/11) |
+| Mario | Training (2) | [#12 issue](https://github.com/Grupo44-ISIS3510-202520/Kotlin/issues/12) |
 | Juan David Cepeda | Home (1) | [#5 issue](https://github.com/Grupo44-ISIS3510-202520/Kotlin/issues/5)
 | Juan David Cepeda | Emergency Report (2) | [#6 issue](https://github.com/Grupo44-ISIS3510-202520/Kotlin/issues/6)
