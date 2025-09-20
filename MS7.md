@@ -1,7 +1,9 @@
 # First part
 ## How do the smart features help me to generate value?
+Smart features like real time notifications or the voice-guided protocols help generate value by reducing response time, improving safety, and making the app easy to use under stress. They empower students and professors to act quickly, which directly increases trust and adoption of the app.
 
 ## How do the CAS features help me to generate value?
+CAS features generate value by connecting the app with its context. For example, triggering calls or alerts and storing or processing incident data. This context-awareness enables the app to adapt dynamically, provide more accurate recommendations, and support coordinated decision-making across the university community.
 
 # Second part
 
