@@ -25,3 +25,5 @@ CAS features generate value by connecting the app with its context. For example,
 | Mario | Training (2) | [#12 issue](https://github.com/Grupo44-ISIS3510-202520/Kotlin/issues/12) |
 | Juan David Cepeda | Home (1) | [#5 issue](https://github.com/Grupo44-ISIS3510-202520/Kotlin/issues/5)
 | Juan David Cepeda | Emergency Report (2) | [#6 issue](https://github.com/Grupo44-ISIS3510-202520/Kotlin/issues/6)
+| Ivan Avila | Alert (1) | [#3 issue](https://github.com/Grupo44-ISIS3510-202520/Kotlin/issues/3)
+| Ivan Avila | Protocols (2) | [#2 issue](https://github.com/Grupo44-ISIS3510-202520/Kotlin/issues/2)
