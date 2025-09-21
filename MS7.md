@@ -14,6 +14,8 @@ CAS features generate value by connecting the app with its context. For example,
 | Jenifer Arce | Emergency report (2) | [#2 issue](https://github.com/Grupo44-ISIS3510-202520/Flutter/issues/2) |
 | Karen Fuentes | Training  (1) | [#11 issue](https://github.com/Grupo44-ISIS3510-202520/Flutter/issues/11) |
 | Karen Fuentes| Profile (2) | [#10 issue](https://github.com/Grupo44-ISIS3510-202520/Flutter/issues/10) |
+| Maria Luisa Rodríguez | Emergency Dashboard (1) | [#7 issue](https://github.com/Grupo44-ISIS3510-202520/Flutter/issues/7) |
+| Maria Luisa Rodríguez| Protocols & Manuals (2) | [#8 issue](https://github.com/Grupo44-ISIS3510-202520/Flutter/issues/8) |
 
 
 ## Kotlin
