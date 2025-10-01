@@ -1,5 +1,21 @@
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Business Questions
+
+**Feedback note:**  
+In Sprint 1, the question *“How many brigadists download the application per month?”* was our Type 1 (telemetry) question.  
+Based on feedback, we changed it, since telemetry should focus on crashes, performance, and stability.  
+We replaced it with *“What is the average response time of the app when loading emergency reports?”* as a valid Type 1 question.
+
+
+| # | Question | Type | Rationale |
+|---|-----------|------|-----------|
+| 1 | What is the average response time of the app when loading emergency reports? | Type 1 – App’s telemetry | Monitors app performance by tracking how fast critical features (like emergency reports) load. This helps detect latency issues, optimize user experience, and ensure reliability under stress conditions. |
+| 2 | Where do most crashes or app errors occur? | Type 1 – App’s telemetry | Identifies technical issues during the pilot phase, enabling the team to prioritize fixes and improve stability before broader deployment. |
+| 3 | What certificates have I not completed yet? | Type 2 – Direct user experience improvement | Enhances user experience by giving brigadists a clear view of their progress and pending certifications, encouraging continuous engagement. |
+| 4 | What has changed about the protocols since my last session? | Type 2 – Direct user experience improvement | Keeps brigadists updated with the latest procedures, reducing mistakes due to outdated information and improving readiness during emergencies. |
+| 5 | How many people finish the courses? | Type 3 – New or updated features | Evaluates the effectiveness of the educational component of the app and measures user commitment to training, which is crucial for validating the learning features. |
+| 6 | What are the most common times when emergencies occur? | Type 4 – Benefits from data | Provides actionable insights for planning brigadist shifts and allocating resources more effectively during critical hours. |
+
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Analytics Pipeline
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
