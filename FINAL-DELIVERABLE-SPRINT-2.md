@@ -18,7 +18,8 @@ We replaced it with *“What is the average response time of the app when loadin
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Analytics Pipeline
-<img width="1043" height="402" alt="Screenshot 2025-10-01 at 8 14 15 PM" src="https://github.com/user-attachments/assets/757b4e20-6d33-488a-8ebf-ec4fdbc1fd90" />
+<img width="1302" height="505" alt="image" src="https://github.com/user-attachments/assets/2952ed36-e8cc-4324-9720-1987638f01eb" />
+
 
 ### 2.1 Data Source
 
@@ -45,8 +46,6 @@ We designed ingestion to ensure reliable and consistent data flow from the app t
 ### 2.3 Storage
 
 Our storage layer combines relational and NoSQL databases:
-
-* Relational DB (PostgreSQL) stores structured, critical data such as brigadist profiles, course completions, certifications, and emergency reports.
 
 * NoSQL DB (Firebase Firestore) manages dynamic data like protocols, tips, and notifications, enabling real-time sync with the app.
 
