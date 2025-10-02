@@ -50,8 +50,6 @@ Our storage layer combines relational and NoSQL databases:
 
 * NoSQL DB (Firebase Firestore) manages dynamic data like protocols, tips, and notifications, enabling real-time sync with the app.
 
-* Crashlytics / log storage persist telemetry events (crashes, errors, latency) for analysis of performance and reliability.
-
 ### 2.4 Processing
 ### 2.5 Presentation
 
