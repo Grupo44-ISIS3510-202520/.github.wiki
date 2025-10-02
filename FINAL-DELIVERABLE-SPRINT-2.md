@@ -55,34 +55,47 @@ Our storage layer combines relational and NoSQL databases:
 
 Dashboards for the team and focused views in the app.
 
-Q1. Performance (box plot by week + p90 trend with filters by version and network)
-- Box plots expose distribution, spread, and outliers; averages hide tail latency.
-- The p90 trend aligns with SLO practice and correlates with user-perceived slowness.
-- Weekly aggregation reduces noise while keeping post-release regressions visible.
-- Filtering by version and network separates code regressions from connectivity issues, clarifying ownership for fixes.
+Q1. Average response time (box plot by week + p90 trend; filters: app version)
+- Box plots expose distribution and outliers so tail latency is visible, not hidden by averages.
+- The p90 trend aligns with user-perceived slowness and SLO practice, making regressions obvious.
+- Weekly aggregation smooths noise but still shows post-release impacts.
+- Version and network filters separate code issues from connectivity, clarifying ownership for fixes.
 
-Q2. Stability (heatmap of crashes by screen × version + table of top stacktrace hashes)
-- The heatmap surfaces hotspots at the intersection of UI surface and release.
-- Cross-version comparison shows if an issue is new, persistent, or regressed, informing rollback vs. hotfix.
-- A short table of frequent stacktraces makes the view actionable for engineers.
-- Combining rate-based coloring with absolute counts prevents misreading small-n spikes.
+Q2. Where crashes or errors occur (heatmap screen × version + top stacktrace table)
+- The heatmap highlights hotspots at the intersection of UI surface and release, improving triage.
+- Cross-version layout shows if an issue is new, persistent, or a regression, informing rollback vs hotfix.
+- A compact table of frequent stacktrace hashes turns the view into an actionable queue for engineers.
+- Showing both rate and count prevents overreacting to small-sample spikes.
 
-Q5. Learning (funnel chart + daily completion rate)
-- The funnel reveals where users drop off (start → in-progress → completed), guiding changes to content, pacing, or nudges.
-- Segmenting the funnel by course or cohort distinguishes universal vs. content-specific problems.
-- The daily completion rate trend tests whether interventions worked and captures seasonality.
+Q3. Certificates not yet completed (per-user checklist with continue CTA and “required” badge)
+- A checklist reduces cognitive load by making next actions explicit and one tap away.
+- Badges for “required” help users and coordinators prioritize compliance-critical items.
+- Progress context (attempts, last activity) motivates completion and targets reminders.
+- Sorting pending → completed keeps the view focused and reduces time to action.
 
-Q6. Emergency patterns (hourly histogram + day-of-week × hour heatmap)
-- The hourly histogram highlights peak load periods for staffing and on-call planning.
-- The day-of-week × hour heatmap captures recurring temporal structure (e.g., weekend nights).
-- Using counts or rates per active users avoids bias from usage fluctuations.
+Q4. Protocol changes since last session (“what’s new” feed with diffs and link to latest PDF)
+- A change log summarizing what changed reduces the need to re-read entire documents.
+- Version compare (from → to) supports auditability and “mark as read” to update user readiness.
+- Severity tags (minor/major) and affected sections guide training focus before a shift.
+- A single link to the latest file avoids outdated copies and ensures consistent reference.
+
+Q5. Course completion (funnel and daily completion rate)
+- The funnel reveals where learners drop off (start → in-progress → completed), guiding fixes to content, pacing, or reminders.
+- Segmenting by course, cohort, or role identifies whether issues are universal or content-specific.
+- The daily completion rate tracks impact of interventions and captures seasonality (exams, holidays).
+- Presenting rate alongside counts prevents misinterpretation on low-volume days.
+
+Q6. Common times for emergencies (hourly histogram + day-of-week × hour heatmap)
+- The hourly histogram shows peak load windows for staffing and on-call schedules.
+- The day-of-week × hour heatmap captures recurring patterns (e.g., weekend nights) for rota planning.
+- Using rates per active users avoids bias from fluctuations in overall usage.
 - Hourly bins balance actionability for scheduling with manageable noise.
 
 Cross-cutting presentation choices
-- Consistent axes and target annotations (e.g., p90 threshold) enable trustworthy comparisons.
-- Tooltips with sample size reduce overreactions to low-volume segments.
-- Colorblind-safe palettes and restrained scales keep attention on the main signals.
-- Filters are limited to those that change decisions (version, network, course, cohort, location)
+- Consistent axes, units, and target annotations (e.g., p90 threshold) support week-over-week comparison.
+- Tooltips include sample size to avoid reacting to unstable segments.
+- Color palettes remain readable for color-vision deficiencies and use restrained scales.
+- Filters are limited to those that change decisions (version, course, cohort, role, location) to keep dashboards fast and scannable.
 
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
