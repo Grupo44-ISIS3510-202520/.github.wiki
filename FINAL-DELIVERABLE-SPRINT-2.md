@@ -56,10 +56,10 @@ Our storage layer combines relational and NoSQL databases:
 Dashboards for the team and focused views in the app.
 
 Team dashboards
-- Q1 performance: box plot by week and p90 trend line; filters by version and network. Source: metrics/response_time_daily.
-- Q2 stability: heatmap of crashes by screen × version and table of top stacktrace hashes. Source: metrics/crashes_by_screen.
-- Q5 learning: funnel chart and daily completion rate over time. Source: metrics/course_completion_daily.
-- Q6 emergency patterns: hourly histogram and day-of-week × hour heatmap. Source: metrics/emergency_time_histogram.
+- Q1 performance: box plot by week and p90 trend line; filters by version and network. 
+- Q2 stability: heatmap of crashes by screen × version and table of top stacktrace hashes. 
+- Q5 learning: funnel chart and daily completion rate over time. 
+- Q6 emergency patterns: hourly histogram and day-of-week × hour heatmap. 
 
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
