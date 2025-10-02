@@ -59,7 +59,7 @@ The collected data is processed with **Python** and exposed through **FastAPI** 
 - FastAPI provides low-latency, typed endpoints so the app and dashboards can consume metrics in real time.
 - Firebase Crashlytics serves as the authoritative source for native crash and non-fatal error signals.
 
----
+
 
 #### Scheduling and orchestration (design choices)
 - **15-minute jobs for latency metrics**: catches regressions close to release while limiting noise.  
