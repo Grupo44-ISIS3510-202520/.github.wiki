@@ -22,14 +22,36 @@ We replaced it with *“What is the average response time of the app when loadin
 
 ### 2.1 Data Source
 
-This layer gathers raw data directly from our brigadist mobile app. It includes user interactions and system telemetry generated during normal usage, such as:  
+In our project, the brigadist mobile app serves as the main source of data, capturing both user interactions and system telemetry:
 
-- App telemetry: crashes, response times, and error logs.  
-- User interactions: course completions and certifications, protocol consultations.  
-- Emergency interactions: reports submitted, images, timestamps, and geolocation captured by device sensors.  
+* App telemetry: response times, crashes, and error traces for monitoring stability.
+
+* User interactions: course completions, certifications, and protocol consultations.
+
+* Emergency interactions: reports submitted with timestamps, images, and geolocation from device sensors.
 
 ### 2.2 Ingestion and Integration
+
+We designed ingestion to ensure reliable and consistent data flow from the app to our backend systems:
+
+* REST API endpoints handle user activities such as certifications, course progress, and emergency reports.
+
+* Message queues manage telemetry logs (response times, crashes) asynchronously
+
+* Firebase REST API synchronizes notifications, protocol updates, and contextual tips in real time.
+
+* JSON format is used for all events, providing a unified schema that simplifies the processing in the next layers.
+
 ### 2.3 Storage
+
+Our storage layer combines relational and NoSQL databases:
+
+* Relational DB (PostgreSQL) stores structured, critical data such as brigadist profiles, course completions, certifications, and emergency reports.
+
+* NoSQL DB (Firebase Firestore) manages dynamic data like protocols, tips, and notifications, enabling real-time sync with the app.
+
+* Crashlytics / log storage persist telemetry events (crashes, errors, latency) for analysis of performance and reliability.
+
 ### 2.4 Processing
 ### 2.5 Presentation
 
