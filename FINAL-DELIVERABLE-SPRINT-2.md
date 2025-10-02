@@ -51,6 +51,27 @@ Our storage layer combines relational and NoSQL databases:
 * NoSQL DB (Firebase Firestore) manages dynamic data like protocols, tips, and notifications, enabling real-time sync with the app.
 
 ### 2.4 Processing
+
+The collected data is processed with **Python** and exposed through **FastAPI** endpoints. Crash signals are retrieved from **Firebase Crashlytics**. Each computation is scheduled (15-min, hourly, or daily) to keep dashboards and in-app views current.
+
+**Why this setup**
+- Python is used for deterministic, reproducible aggregations and straightforward statistical transforms (e.g., percentiles).
+- FastAPI provides low-latency, typed endpoints so the app and dashboards can consume metrics in real time.
+- Firebase Crashlytics serves as the authoritative source for native crash and non-fatal error signals.
+
+---
+
+#### Scheduling and orchestration (design choices)
+- **15-minute jobs for latency metrics**: catches regressions close to release while limiting noise.  
+  *Justification:* faster feedback loop reduces time-to-fix without overwhelming viewers with jitter.
+- **Hourly jobs for crash and emergency temporal patterns**: balances stability and responsiveness.  
+  *Justification:* crash clustering and hourly emergency patterns do not change minute-to-minute.
+- **Daily jobs for learning funnels and protocol diffs**: aligns with human review and training cadence.  
+  *Justification:* daily summaries are actionable for coordination and reporting.
+
+All jobs are **idempotent** (re-running produces the same results) and **windowed** (operate on the last N hours/days), ensuring consistency after retries.
+
+
 ### 2.5 Presentation
 
 Dashboards for the team and focused views in the app.
