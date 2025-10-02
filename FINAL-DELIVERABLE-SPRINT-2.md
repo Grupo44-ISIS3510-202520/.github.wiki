@@ -18,7 +18,8 @@ We replaced it with *“What is the average response time of the app when loadin
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Analytics Pipeline
-<img width="1315" height="452" alt="Screenshot 2025-10-01 at 8 09 32 PM" src="https://github.com/user-attachments/assets/eacaadfe-f4ca-4c93-b57c-2fe0136fe4bb" />
+<img width="1043" height="402" alt="Screenshot 2025-10-01 at 8 14 15 PM" src="https://github.com/user-attachments/assets/757b4e20-6d33-488a-8ebf-ec4fdbc1fd90" />
+
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Architectural Design
