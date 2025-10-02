@@ -55,11 +55,34 @@ Our storage layer combines relational and NoSQL databases:
 
 Dashboards for the team and focused views in the app.
 
-Team dashboards
-- Q1 performance: box plot by week and p90 trend line; filters by version and network. 
-- Q2 stability: heatmap of crashes by screen × version and table of top stacktrace hashes. 
-- Q5 learning: funnel chart and daily completion rate over time. 
-- Q6 emergency patterns: hourly histogram and day-of-week × hour heatmap. 
+Q1. Performance (box plot by week + p90 trend with filters by version and network)
+- Box plots expose distribution, spread, and outliers; averages hide tail latency.
+- The p90 trend aligns with SLO practice and correlates with user-perceived slowness.
+- Weekly aggregation reduces noise while keeping post-release regressions visible.
+- Filtering by version and network separates code regressions from connectivity issues, clarifying ownership for fixes.
+
+Q2. Stability (heatmap of crashes by screen × version + table of top stacktrace hashes)
+- The heatmap surfaces hotspots at the intersection of UI surface and release.
+- Cross-version comparison shows if an issue is new, persistent, or regressed, informing rollback vs. hotfix.
+- A short table of frequent stacktraces makes the view actionable for engineers.
+- Combining rate-based coloring with absolute counts prevents misreading small-n spikes.
+
+Q5. Learning (funnel chart + daily completion rate)
+- The funnel reveals where users drop off (start → in-progress → completed), guiding changes to content, pacing, or nudges.
+- Segmenting the funnel by course or cohort distinguishes universal vs. content-specific problems.
+- The daily completion rate trend tests whether interventions worked and captures seasonality.
+
+Q6. Emergency patterns (hourly histogram + day-of-week × hour heatmap)
+- The hourly histogram highlights peak load periods for staffing and on-call planning.
+- The day-of-week × hour heatmap captures recurring temporal structure (e.g., weekend nights).
+- Using counts or rates per active users avoids bias from usage fluctuations.
+- Hourly bins balance actionability for scheduling with manageable noise.
+
+Cross-cutting presentation choices
+- Consistent axes and target annotations (e.g., p90 threshold) enable trustworthy comparisons.
+- Tooltips with sample size reduce overreactions to low-volume segments.
+- Colorblind-safe palettes and restrained scales keep attention on the main signals.
+- Filters are limited to those that change decisions (version, network, course, cohort, location)
 
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
