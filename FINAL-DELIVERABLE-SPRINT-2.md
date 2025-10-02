@@ -152,7 +152,6 @@ flowchart LR
 
   AOS <---> API
   IOS <---> API
-  API <--> PG
   API <--> FS
 
   AOS --> CR
