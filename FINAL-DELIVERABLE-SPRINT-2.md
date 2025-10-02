@@ -138,7 +138,6 @@ flowchart LR
   subgraph Backend
     API[FastAPI Service]
     JOBS[Python Analytics Jobs]
-    PG[PostgreSQL]
     FS[Firebase Firestore]
   end
 
@@ -160,7 +159,6 @@ flowchart LR
   IOS --> CR
   CR --> JOBS
   FS --> JOBS
-  PG --> JOBS
   JOBS --> FS
 ```
 
