@@ -121,6 +121,276 @@ Cross-cutting presentation choices
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Architectural Design
+
+### MVVM — Overview (System context)
+```mermaid
+flowchart LR
+  subgraph Users
+    U1[Students and Professors]
+    U2[Brigadists]
+    U3[Analytics Leader]
+  end
+
+  subgraph Mobile Apps
+    AOS[Android App Kotlin]
+    IOS[iOS App Flutter]
+  end
+
+  subgraph Backend
+    API[FastAPI Service]
+    JOBS[Python Analytics Jobs]
+    PG[PostgreSQL]
+    FS[Firebase Firestore]
+  end
+
+  CR[Firebase Crashlytics]
+
+  U1 --> AOS
+  U1 --> IOS
+  U2 --> AOS
+  U2 --> IOS
+  U3 --> AOS
+  U3 --> IOS
+
+  AOS <---> API
+  IOS <---> API
+  API <--> PG
+  API <--> FS
+
+  AOS --> CR
+  IOS --> CR
+  CR --> JOBS
+  FS --> JOBS
+  PG --> JOBS
+  JOBS --> FS
+```
+
+--------------------------------
+### MVVM in Android (Kotlin) — Packages and dependencies
+```mermaid
+classDiagram
+  direction LR
+
+  class ui {
+    +Screens
+    +Adapters
+    +Navigation
+  }
+
+  class viewmodel {
+    +ViewModels
+    +State data classes
+    +Events sealed classes
+  }
+
+  class domain {
+    +UseCases
+    +Entities
+  }
+
+  class data {
+    +Repositories
+    +Mappers DTO <-> Domain
+  }
+
+  class datasource_local {
+    +Cache encrypted
+    +OfflineQueue
+    +Prefs
+    +FileStore
+  }
+
+  class datasource_remote {
+    +HttpClient
+    +ApiService FastAPI
+  }
+
+  class core {
+    +DI
+    +Result types
+    +OpId idempotency
+    +Clock
+  }
+
+  ui --> viewmodel
+  viewmodel --> domain
+  domain --> data
+  data --> datasource_local
+  data --> datasource_remote
+  ui --> core
+  viewmodel --> core
+  data --> core
+```
+
+--------------------------------
+### MVVM in iOS (Flutter) — Feature structure
+```mermaid
+classDiagram
+  direction LR
+
+  class feat_emergency_view {
+    +Widgets
+    +Routing
+  }
+  class feat_emergency_vm {
+    +ViewModel
+    +State immutable
+    +Events
+  }
+  class feat_emergency_domain {
+    +UseCases
+    +Entities
+  }
+  class feat_emergency_data {
+    +Repository
+    +Mappers
+    +RemoteDS FastAPI
+    +LocalDS cache_queue
+  }
+
+  feat_emergency_view --> feat_emergency_vm
+  feat_emergency_vm --> feat_emergency_domain
+  feat_emergency_domain --> feat_emergency_data
+```
+
+--------------------------------
+### Read flow — Emergency feed (cache + refresh + telemetry)
+```mermaid
+sequenceDiagram
+  autonumber
+  participant U as User
+  participant V as View UI
+  participant VM as ViewModel
+  participant UC as UseCase GetEmergencyFeed
+  participant REP as Repository
+  participant L as LocalDS Cache
+  participant R as RemoteDS FastAPI
+  participant TEL as Telemetry
+  participant CR as Crashlytics
+
+  U->>V: Open Emergency screen
+  V->>TEL: start_timing feed_load_start
+  V->>VM: onAppear
+
+  VM->>UC: execute
+  UC->>REP: getFeed
+
+  alt Cache hit
+    REP->>L: read
+    L-->>REP: cached list
+    REP-->>UC: cached list
+    UC-->>VM: Success cached
+    VM-->>V: Render cached
+  end
+
+  REP->>R: GET /emergencies
+  R-->>REP: 200 JSON
+  REP->>L: write cache
+  REP-->>UC: fresh list
+  UC-->>VM: Success fresh
+  VM-->>V: Render fresh
+
+  V->>TEL: end_timing feed_load_end -> duration_ms
+  VM->>CR: breadcrumb on non fatal errors
+```
+
+--------------------------------
+### Write flow — SOS submission (offline first with idempotency)
+```mermaid
+sequenceDiagram
+  autonumber
+  participant U as User
+  participant V as View UI
+  participant VM as ViewModel
+  participant UC as UseCase SubmitSOS
+  participant REP as Repository
+  participant L as LocalDS Queue
+  participant R as RemoteDS FastAPI
+  participant CR as Crashlytics
+
+  U->>V: Tap SOS
+  V->>VM: onSOSClicked payload
+  VM->>UC: execute payload
+  UC->>REP: submit payload op_id
+
+  alt No network
+    REP->>L: enqueue op_id payload
+    L-->>REP: queued
+    REP-->>UC: Ack local
+    UC-->>VM: Queued
+    VM-->>V: Local confirmation
+  else Online
+    REP->>R: POST /incidents op_id
+    R-->>REP: 201 Created incident_id
+    REP-->>UC: Success incident_id
+    UC-->>VM: Success
+    VM-->>V: Navigate to incident
+  end
+
+  VM->>CR: log non fatal on repeated failure
+```
+
+--------------------------------
+### ViewModel states — Emergencies
+```mermaid
+stateDiagram-v2
+  [*] --> Idle
+  Idle --> Loading : onAppear
+  Loading --> Loaded_Cached : cache hit
+  Loading --> Loaded_Fresh : remote ok
+  Loading --> Error : remote fail
+  Idle --> Offline_Queued : SOS no network
+  Offline_Queued --> Synced : retry ok
+  Synced --> Loaded_Fresh
+  Error --> Loading : retry
+  Loaded_Cached --> Loaded_Fresh : refresh
+  Loaded_Fresh --> [*]
+```
+
+--------------------------------
+### Telemetry hook — Performance measurement
+```mermaid
+flowchart TB
+  A[UI onAppear] --> B[start timing feed_load_start]
+  B --> C[ViewModel load]
+  C --> D[UseCase to Repository]
+  D --> E[Cache then Remote]
+  E --> F[ViewModel Success]
+  F --> G[UI render]
+  G --> H[end timing feed_load_end]
+  H --> I[Log duration_ms app_version network]
+```
+
+--------------------------------
+### Feature dependency map (MVVM)
+```mermaid
+flowchart LR
+  subgraph Protocols Feature
+    PV[View] --> PVM[ViewModel]
+    PVM --> PUC[UseCases]
+    PUC --> PREP[Repository]
+    PREP --> PLOC[LocalDS]
+    PREP --> PREM[RemoteDS]
+  end
+
+  subgraph Training Feature
+    TV[View] --> TVM[ViewModel]
+    TVM --> TUC[UseCases]
+    TUC --> TREP[Repository]
+    TREP --> TLOC[LocalDS]
+    TREP --> TREM[RemoteDS]
+  end
+
+  subgraph Emergency Feature
+    EV[View] --> EVM[ViewModel]
+    EVM --> EUC[UseCases]
+    EUC --> EREP[Repository]
+    EREP --> ELOC[LocalDS]
+    EREP --> EREM[RemoteDS]
+  end
+```
+
+
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Implemented Functionalities
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
