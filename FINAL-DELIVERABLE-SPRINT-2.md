@@ -385,8 +385,42 @@ flowchart LR
     EREP --> EREM[RemoteDS]
   end
 ```
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
+## Architectural Patterns - Kotlin
 
+### Singleton
+```mermaid
+flowchart LR
+    subgraph App[MainActivity / AppScope]
+        NavHost[NavHost]
+        BN[[<<singleton>> BottomNav]]
+    end
 
+    subgraph UI[UI Layer]
+        SS[[StandardScreen]]
+        P1[EmergencyScreen]
+        P2[TrainingScreen]
+        P3[ProtocolsScreen]
+        P4[AlertsScreen]
+        P5[ProfileScreen]
+    end
+
+    BN -- select route --> NavHost
+    NavHost -- shows--> P1
+    NavHost -- shows --> P2
+    NavHost -- shows --> P3
+    NavHost -- shows --> P4
+    NavHost -- shows --> P5
+
+    P1 --> SS
+    P2 --> SS
+    P3 --> SS
+    P4 --> SS
+    P5 --> SS
+
+```
+
+In this project, the Singleton pattern is used to provide a single, consistent instance of shared components across the application. One important example is the StandardScreen utility class, which is reused by multiple screens such as ProtocolsScreen, AlertsScreen, EmergencyScreen, and ProfileScreen. Instead of duplicating UI logic for the top bar and scaffolding in every screen, StandardScreen acts as a centralized, reusable component.
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Implemented Functionalities
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
