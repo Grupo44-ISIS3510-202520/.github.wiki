@@ -423,6 +423,16 @@ flowchart LR
 In this project, the Singleton pattern is used to provide a single, consistent instance of shared components across the application. One important example is the StandardScreen utility class, which is reused by multiple screens such as ProtocolsScreen, AlertsScreen, EmergencyScreen, and ProfileScreen. Instead of duplicating UI logic for the top bar and scaffolding in every screen, StandardScreen acts as a centralized, reusable component.
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Implemented Functionalities
+a. 1 functionality that uses at least one sensor in the phone:
+* Report with GPS
+[video](https://github.com/Grupo44-ISIS3510-202520/.github/blob/main/reporte_firestore_gps.mp4)
+
+b. 1 functionality that answers type 2 questions.
+c. 1 functionality that is context aware.
+d. 1 functionality that is considered smart features.
+e. 1 functionality that allows users authentication.
+f. 1 functionality that uses external services. (One functionality different form
+authentication should be connected to the backend
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Ethics Component
 Canva link: https://www.canva.com/design/DAG0xxZDojU/T_QCtyKGA-VZhBGdjdhlfg/watch?utm_content=DAG0xxZDojU&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h02b4b7b3b0
