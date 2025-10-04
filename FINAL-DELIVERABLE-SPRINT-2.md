@@ -51,11 +51,9 @@ Our storage layer combines relational and NoSQL databases:
 
 ### 2.4 Processing
 
-The collected data is processed with **Python** and exposed through **FastAPI** endpoints. Crash signals are retrieved from **Firebase Crashlytics**. Each computation is scheduled (15-min, hourly, or daily) to keep dashboards and in-app views current.
+Crash signals are retrieved from **Firebase Crashlytics**. Each computation is scheduled hourly and daily to keep dashboards and in-app views current.
 
 **Why this setup**
-- Python is used for deterministic, reproducible aggregations and straightforward statistical transforms (e.g., percentiles).
-- FastAPI provides low-latency, typed endpoints so the app and dashboards can consume metrics in real time.
 - Firebase Crashlytics serves as the authoritative source for native crash and non-fatal error signals.
 
 
