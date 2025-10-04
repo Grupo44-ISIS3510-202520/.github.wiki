@@ -425,7 +425,7 @@ In this project, the Singleton pattern is used to provide a single, consistent i
 ## Implemented Functionalities
 a. 1 functionality that uses at least one sensor in the phone:
 * Report with GPS
-[video](https://github.com/Grupo44-ISIS3510-202520/.github/blob/main/reporte_firestore_gps.mp4)
+[video](https://youtu.be/IP5OiNshUuY)
 
 b. 1 functionality that answers type 2 questions.
 c. 1 functionality that is context aware.
