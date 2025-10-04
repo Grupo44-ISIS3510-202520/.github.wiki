@@ -425,4 +425,5 @@ In this project, the Singleton pattern is used to provide a single, consistent i
 ## Implemented Functionalities
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Ethics Component
+Canva link: https://www.canva.com/design/DAG0xxZDojU/T_QCtyKGA-VZhBGdjdhlfg/watch?utm_content=DAG0xxZDojU&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h02b4b7b3b0
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
