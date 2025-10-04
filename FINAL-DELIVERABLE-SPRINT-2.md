@@ -436,4 +436,6 @@ authentication should be connected to the backend
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Ethics Component
 Canva link: https://www.canva.com/design/DAG0xxZDojU/T_QCtyKGA-VZhBGdjdhlfg/watch?utm_content=DAG0xxZDojU&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h02b4b7b3b0
+
+Youtube video: https://youtu.be/KTLvv5mo148
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
