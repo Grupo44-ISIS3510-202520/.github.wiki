@@ -484,6 +484,32 @@ classDiagram
 ```
 
 The Builder Pattern was implemented to handle the creation of complex Report objects that include optional attributes such as images, audio files, and timestamps, ensuring clarity and immutability. Instead of passing multiple nullable arguments through a long constructor, the builder provides a fluent and expressive API to define only the relevant data for each report.
+
+## Architectural Patterns - Kotlin
+
+### Observer
+```mermaid
+sequenceDiagram
+  autonumber
+  participant User
+  participant FirebaseAuth as FirebaseAuth (session source)
+  participant AuthClient as FirebaseAuthClient (callbackFlow)
+  participant VM as AuthViewModel (StateFlow)
+  participant Gate as AuthGate (Composable)
+  participant Nav as NavController
+
+  User->>FirebaseAuth: Sign in / Sign out / Register
+  FirebaseAuth-->>AuthClient: onAuthStateChanged(User | null)
+  AuthClient-->>VM: emit Flow<FirebaseUser?>
+  VM-->>Gate: expose StateFlow<FirebaseUser?>
+  alt user == null
+    Gate->>Nav: navigate("login") with popUpTo(root, inclusive)
+  else user != null
+    Gate->>Nav: navigate("home") with popUpTo(root, inclusive)
+  end
+```
+
+In this project, the Observer pattern is applied to authentication to decouple the UI from the session’s source of truth. FirebaseAuth emits session changes; a dedicated FirebaseAuthClient adapts those callbacks into a cold Flow using callbackFlow; the AuthViewModel exposes a stable StateFlow that the UI can observe; and an AuthGate (Composable) reacts to that state to drive navigation between Login and Home. This approach eliminates active polling or ad-hoc flags in the UI, improves testability (the ViewModel is framework-light), and prevents common post–sign-out issues (like returning to protected screens via the back button) by clearing the back stack on each transition. Lifecycle and routing remain aligned because screen changes are a direct consequence of observable session events rather than scattered imperative logic.
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Architectural Patterns - Flutter
 
