@@ -444,7 +444,7 @@ A location-based system was added to automatically toggle the “Available now�
 ### d. 1 functionality that is considered smart features.
 AI-Powered Emergency Instructions (OpenAI)
 We added a button that generates clear, concise steps for the selected emergency type (e.g., fire, fainting). The app sends the incident type to OpenAI, receives 4–6 immediate, prioritized actions, and then reads them aloud using text-to-speech.
-This feature helps users stay calm and know what to do in the first critical minutes—offering simple, sequential guidance to accelerate initial response. It complements official protocols and medical care, reducing uncertainty in high-stress situations.
+This feature helps users stay calm and know what to do in the first critical minutes offering simple, sequential guidance to accelerate initial response. It complements official protocols and medical care, reducing uncertainty in high-stress situations.
 
 [smart feature - openai api (AI instructions)](https://youtu.be/_cykjKGv8GM)
 ### e. 1 functionality that allows users authentication.
@@ -453,7 +453,7 @@ We implemented email/password authentication using Firebase Auth. Users can crea
 ### f. 1 functionality that uses external services. (One functionality different form authentication should be connected to the backend)
 We connected the app to Cloud Firestore using a clean Repository pattern. A ReportRepository interface defines the operations (e.g., createEmergencyReport), and a FirebaseReportRepository implements them with Firestore writes to the reports collection. Each report includes user uid, type, description, isFollowUp, protocolQuery, GPS coordinates (latitude, longitude), and a createdAt timestamp.
 
-Repositories are injected (e.g., with RepositoryProvider) and consumed by our BLoC/Cubit, keeping UI, business logic, and data access decoupled. This makes the code testable, easy to swap (e.g., in-memory or mock repo for tests), and aligns with Clean Architecture principles. Firestore’s offline cache ensures resilience, while security rules restrict writes to authenticated users whose uid matches the document. The result is a robust, scalable data layer ready for future features and analytics.
+Repositories are injected and consumed by our BLoC/Cubit, keeping UI, business logic, and data access decouple. The result is a data layer ready for future features and analytics.
 [video gps sensor (in this video is the firestore)](https://youtu.be/IP5OiNshUuY)
 
 ## **KOTLIN: Mario, David, Ivan**
