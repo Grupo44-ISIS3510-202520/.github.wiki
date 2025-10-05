@@ -640,6 +640,7 @@ The implemented functionality answers the question “What has changed about the
 ### d. 1 functionality that is considered smart features.
 ### e. 1 functionality that allows users authentication.
 ### f. 1 functionality that uses external services. (One functionality different form authentication should be connected to the backend)
+The reporting feature serves as a strategic integration point for connecting with external services, enabling seamless communication between the application and third-party platforms such as cloud storage and analytics. By abstracting data submission through a repository and use case layer, the app can extend its functionality beyond internal persistence to include secure data synchronization with external APIs, real-time alerting systems.
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Ethics Component
