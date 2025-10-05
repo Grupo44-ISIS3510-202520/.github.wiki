@@ -217,34 +217,47 @@ classDiagram
 ```
 
 --------------------------------
-### MVVM in iOS (Flutter) — Feature structure
+### MVC in iOS (Flutter) — Feature structure
 ```mermaid
-classDiagram
-  direction LR
+flowchart TB
+    %% ===== View Layer =====
+    subgraph V["View Layer - UI"]
+        A1["ProfileScreen, TrainingScreen, LoginScreen, EmergencyDashboardScreen"]
+        A2["BlocBuilder / BlocConsumer - rebuilds UI when state changes"]
+    end
 
-  class feat_emergency_view {
-    +Widgets
-    +Routing
-  }
-  class feat_emergency_vm {
-    +ViewModel
-    +State immutable
-    +Events
-  }
-  class feat_emergency_domain {
-    +UseCases
-    +Entities
-  }
-  class feat_emergency_data {
-    +Repository
-    +Mappers
-    +RemoteDS FastAPI
-    +LocalDS cache_queue
-  }
+    %% ===== Controller Layer =====
+    subgraph C["Controller Layer - Cubit and Bloc"]
+        B1["ProfileCubit, TrainingCubit, AuthCubit, EmergencyReportCubit"]
+        B2["BlocProvider - injects Cubits into widget tree"]
+    end
 
-  feat_emergency_view --> feat_emergency_vm
-  feat_emergency_vm --> feat_emergency_domain
-  feat_emergency_domain --> feat_emergency_data
+    %% ===== Model Layer =====
+    subgraph M["Model Layer - Domain and Data"]
+        M1["Repositories: ProfileRepository, TrainingRepository, ReportRepository"]
+        M2["Models: BrigadistProfile, TrainingCard, TrainingProgress"]
+        M3["Services: LocationService, AnalyticsService"]
+    end
+
+    %% ===== External Systems =====
+    subgraph EX["External Services"]
+        F1["Firebase Auth"]
+        F2["Firebase Analytics"]
+        F3["Geolocator API"]
+    end
+
+    %% ===== Data and Control Flow =====
+    A1 -->|"User interaction - tap or submit"| B1
+    B1 -->|"Business logic and state management"| M1
+    B1 -->|"Logs and telemetry"| M3
+    M1 -->|"Reads and writes data"| EX
+    M3 -->|"External events"| EX
+    EX -->|"Async responses and data updates"| M1
+    M1 -->|"Updated data returned"| B1
+    B1 -->|"New state emitted"| A2
+    A2 -->|"UI rebuilds and updates"| A1
+
+
 ```
 
 --------------------------------
@@ -420,74 +433,108 @@ flowchart LR
 
 In this project, the Singleton pattern is used to provide a single, consistent instance of shared components across the application. One important example is the StandardScreen utility class, which is reused by multiple screens such as ProtocolsScreen, AlertsScreen, EmergencyScreen, and ProfileScreen. Instead of duplicating UI logic for the top bar and scaffolding in every screen, StandardScreen acts as a centralized, reusable component.
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
-## Architectural Patterns - Kotlin
+## Architectural Patterns - Flutter
 
-### Singleton
+### Repository
+```mermaid
+classDiagram
+direction LR
+
+%% ==== INTERFACES (ABSTRACTIONS) ====
+class ProfileRepository {
+  <<interface>>
+  +Future<BrigadistProfile> getProfile()
+  +Future<void> setAvailability(bool available)
+}
+
+class TrainingRepository {
+  <<interface>>
+  +Future<List<TrainingCard>> getCards()
+  +Future<List<TrainingProgress>> getProgress()
+  +Future<void> start(String cardId)
+}
+
+class ReportRepository {
+  <<interface>>
+  +Future<void> createEmergencyReport(
+      type,
+      placeTime,
+      description,
+      isFollowUp,
+      protocolQuery,
+      latitude?,
+      longitude?,
+      userId?,
+      createdAt?
+  )
+}
+
+%% ==== IMPLEMENTATIONS ====
+class InMemoryProfileRepository {
+  -BrigadistProfile _p
+  +Future<BrigadistProfile> getProfile()
+  +Future<void> setAvailability(bool available)
+}
+
+class InMemoryTrainingRepository {
+  -List<TrainingCard> _cards
+  -List<TrainingProgress> _progress
+  +Future<List<TrainingCard>> getCards()
+  +Future<List<TrainingProgress>> getProgress()
+  +Future<void> start(String cardId)
+}
+
+class ReportRepositoryFirebase {
+  +Future<void> createEmergencyReport(...)
+}
+
+%% ==== RELATIONSHIPS ====
+ProfileRepository <|.. InMemoryProfileRepository
+TrainingRepository <|.. InMemoryTrainingRepository
+ReportRepository <|.. ReportRepositoryFirebase
+```
+In this project, the Repository Pattern is used to separate data access logic from the application’s business logic. Each module (such as Training, Profile, and Emergency Reports) defines its own abstract repository interface, which is implemented by specific classes like InMemoryTrainingRepository or InMemoryProfileRepository. This approach allows the app to fetch or modify data consistently across different sources (e.g., mock, local, or remote) while keeping the Cubit and UI layers independent from how data is stored or retrieved.
+
+
+### Observer
+```mermaid
+sequenceDiagram
+    participant User
+    participant FirebaseAuth as FirebaseAuth (Auth Stream)
+    participant LocationService as LocationService (Position Stream)
+    participant Cubit as Bloc/Cubit (State Stream)
+    participant UI as Flutter UI (BlocBuilder / StreamBuilder)
+
+    User->>FirebaseAuth: Sign in / Sign out
+    FirebaseAuth-->>UI: authStateChanges() emits User or null
+    UI->>Cubit: Initialize with repositories and services
+
+    LocationService-->>Cubit: getPositionStream() emits Position updates
+    Cubit-->>UI: emit() new state (availability toggled)
+
+    UI-->>User: Updates view (e.g. switches availability / navigates)
+```
+In this project, the Observer Pattern is used to enable real-time updates between data sources, business logic, and the user interface. Components like FirebaseAuth, LocationService, and the Cubits act as subjects that emit asynchronous streams (authStateChanges(), getPositionStream(), and emit()). The UI layer observes these streams through widgets such as StreamBuilder and BlocBuilder, automatically reacting to state changes without manual refreshes.
+This pattern ensures a reactive architecture where authentication, location, and state transitions remain synchronized, enhancing responsiveness and user experience.
+
+### CUBIT pattern
+
 ```mermaid
 flowchart TD
-
-%% ===== UI LAYER =====
-subgraph UI["UI Layer"]
-  TrainingScreen
-  ProfileScreen
-  EmergencyReportScreen
-end
-
-%% ===== STATE MANAGEMENT LAYER =====
-subgraph Cubit["State Management (Cubit Layer)"]
-  TrainingCubit
-  ProfileCubit
-  EmergencyReportCubit
-end
-
-%% ===== DOMAIN LAYER =====
-subgraph Domain["Domain Layer (Repository Interfaces)"]
-  TrainingRepository
-  ProfileRepository
-  ReportRepository
-end
-
-%% ===== DATA LAYER =====
-subgraph Data["Data Layer (Repository Implementations)"]
-  InMemoryTrainingRepository
-  InMemoryProfileRepository
-  ReportRepositoryFirebase
-end
-
-%% ===== SERVICES =====
-subgraph Services["Services"]
-  LocationService
-  AnalyticsService
-  FirebaseFirestore[(Firebase Firestore)]
-  FirebaseAuth[(Firebase Auth)]
-  FirebaseAnalytics[(Firebase Analytics)]
-end
-
-%% CONNECTIONS
-TrainingScreen --> TrainingCubit
-ProfileScreen --> ProfileCubit
-EmergencyReportScreen --> EmergencyReportCubit
-
-TrainingCubit --> TrainingRepository
-ProfileCubit --> ProfileRepository
-EmergencyReportCubit --> ReportRepository
-
-TrainingRepository --> InMemoryTrainingRepository
-ProfileRepository --> InMemoryProfileRepository
-ReportRepository --> ReportRepositoryFirebase
-
-InMemoryTrainingRepository --> |returns mock data| TrainingCubit
-InMemoryProfileRepository --> |returns mock data| ProfileCubit
-ReportRepositoryFirebase --> FirebaseFirestore
-
-ProfileCubit --> LocationService
-EmergencyReportCubit --> AnalyticsService
-TrainingCubit --> AnalyticsService
-AnalyticsService --> FirebaseAnalytics
-AnalyticsService --> FirebaseAuth
-LocationService --> |Geolocation data| ProfileCubit
+    A[User Interaction - tap, switch, button] --> B[UI Layer: BlocBuilder or BlocConsumer]
+    B --> C[Cubit or BLoC - Business Logic]
+    C -->|emit new State| B
+    C --> D[Repository Interface]
+    D --> E[Data Source - Mock, Firebase, or API]
+    E --> D
 
 ```
+In the Brigade App, the Cubit pattern is applied as a lightweight form of the BLoC (Business Logic Component) architecture to manage how screens like Profile and Training react to user actions and backend updates.
+Each Cubit (e.g., ProfileCubit, TrainingCubit) serves as a mediator between the UI and data repositories, isolating the business logic from presentation concerns.
+When the user interacts with the interface, the Cubit processes the event, requests data from the corresponding repository, and then emits a new state, which automatically updates the UI through BlocBuilder, exemplifying the Observer pattern.
+Internally, each Cubit models its own set of UI states (loading, ready, error), illustrating the State pattern.
+This combination ensures a reactive flow where user actions, data updates, and UI rendering remain synchronized, achieving a clean and maintainable separation of concerns.
+
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 
 ## Implemented Functionalities
