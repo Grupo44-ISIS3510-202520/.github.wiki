@@ -627,6 +627,11 @@ Repositories are injected and consumed by our BLoC/Cubit, keeping UI, business l
 
 ## **KOTLIN: Mario, David, Ivan**
 ### a. 1 functionality that uses at least one sensor in the phone.
+The microphone feature in the app allows users to record and attach short audio clips as part of their emergency reports.
+This functionality leverages the device’s built-in microphone through the Android MediaRecorder API to capture voice notes or ambient sound evidence.
+The recordings are temporarily stored in the app’s cache directory and then uploaded to Firebase Storage as .mp3 files when the user submits the report.
+A secure URI is generated for each uploaded file, which is linked to the corresponding report document in Firebase Firestore, ensuring data traceability and accessibility for authorized roles (e.g., coordinators or administrators).
+
 ### b. 1 functionality that answers type 2 questions.
 
 The implemented functionality answers the question “What has changed about the protocols since my last session?” by displaying a dynamic update banner that informs brigadists when new or modified protocols are available. This feature directly improves the user experience by ensuring that users stay informed about the latest emergency procedures, reducing errors caused by outdated information and reinforcing their preparedness during critical situations.
