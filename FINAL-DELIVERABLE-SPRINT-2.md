@@ -601,11 +601,13 @@ BQ 3 and 5:
 A progress view was implemented within the Training module to display completed and pending certificates for each brigadist. This allows users to easily identify which courses remain and continue their training directly in the app, improving clarity and engagement with their learning journey. This has a log which is integrated to Firebase analytics so we can later analyze globally which courses get completed the most.
 [video](https://youtu.be/99Mp_fgUddk)
 
+BQ 4 (_What has changed about the protocols since my last session?_)
+This type 2 question keeps brigadists updated with the latest procedures, reducing mistakes due to outdated information and improving readiness during emergencies. By providing a visual indication for when content is updated, the user will be able to properly identify the protocols they need to review to be up-to-date wiith their knowledge. Anytime a protocol is updated, its version will be updated as well. By comparing the latest version of the protocol to the latest version the user has accessed, the app will be able to identify when it needs to show its 'NEW' badge. 
+
 BQ 6 (_How often do users use the Use current location button, and how long does it take them to fill out the report?)_
 This question helps evaluate the efficiency and usability of the emergency reporting process. By analyzing how often users use the “Use current location” button and the time it takes to complete a report, we can identify if the feature is intuitive and effective during stressful situations. If users rarely use it or take too long, it may indicate design or accessibility issues that delay response times, which is critical in emergencies.
 We used firebase analytics to meausure this question:
 [BQ 6 - type 2](https://youtu.be/h5xPSk4mMdU)
-
 
 ### c. 1 functionality that is context aware.
 A location-based system was added to automatically toggle the “Available now” status when the brigadist is within the university campus and disable it when they leave. This feature uses geolocation to minimize manual input and keep brigadist availability updated in real time.
