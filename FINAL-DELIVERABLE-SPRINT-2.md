@@ -260,6 +260,7 @@ flowchart TB
 
 
 ```
+
 The rationale behind using MVC lies in its clear separation of responsibilities: the Model manages data and business logic, the View handles presentation and user interaction, and the Controller acts as the mediator that coordinates between them. This triadic structure simplifies debugging and testing by isolating concerns, and it allows designers and developers to work in parallel without stepping on each other’s code.
 --------------------------------
 ### Read flow — Emergency feed (cache + refresh + telemetry)
