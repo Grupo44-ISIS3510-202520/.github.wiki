@@ -637,6 +637,17 @@ A secure URI is generated for each uploaded file, which is linked to the corresp
 The implemented functionality answers the question “What has changed about the protocols since my last session?” by displaying a dynamic update banner that informs brigadists when new or modified protocols are available. This feature directly improves the user experience by ensuring that users stay informed about the latest emergency procedures, reducing errors caused by outdated information and reinforcing their preparedness during critical situations.
 
 ### c. 1 functionality that is context aware.
+The context-aware functionality detects ambient light levels through the device’s light sensor and automatically enables a reading mode when the environment is dim. This adaptation improves visibility and comfort for users interacting with emergency protocols in low-light situations, demonstrating awareness of the user’s physical context and enhancing usability during real-world scenarios such as night shifts or power outages.
+
+<img width="382" height="854" alt="image" src="https://github.com/user-attachments/assets/8923bcf4-b14e-43ac-a0aa-f142bf32d943" />
+
+The image shows the “Protocols & Manuals” screen featuring two key improvements:
+
+Context-aware functionality: a light sensor automatically enables reading mode in low-light conditions for better visibility.
+
+User experience enhancement: a banner informs users that 3 protocols have been updated since their last session, keeping brigadists up to date and reducing errors.
+
+
 ### d. 1 functionality that is considered smart features.
 ### e. 1 functionality that allows users authentication.
 ### f. 1 functionality that uses external services. (One functionality different form authentication should be connected to the backend)
