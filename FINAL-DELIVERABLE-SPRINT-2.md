@@ -427,7 +427,7 @@ In this project, the Singleton pattern is used to provide a single, consistent i
 
 ### b. 1 functionality that answers type 2 questions.
 A progress view was implemented within the Training module to display completed and pending certificates for each brigadist. This allows users to easily identify which courses remain and continue their training directly in the app, improving clarity and engagement with their learning journey. This has a log which is integrated to Firebase analytics so we can later analyze globally which courses get completed the most.
-[video](https://youtu.be/99Mp_fgUddk)
+[video](https://youtu.be/o7iZU7_QRtk)
 ### c. 1 functionality that is context aware.
 A location-based system was added to automatically toggle the “Available now” status when the brigadist is within the university campus and disable it when they leave. This feature uses geolocation to minimize manual input and keep brigadist availability updated in real time.
 [video](https://youtu.be/vIgS6FGL81E)
