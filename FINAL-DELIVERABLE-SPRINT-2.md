@@ -420,6 +420,76 @@ flowchart LR
 
 In this project, the Singleton pattern is used to provide a single, consistent instance of shared components across the application. One important example is the StandardScreen utility class, which is reused by multiple screens such as ProtocolsScreen, AlertsScreen, EmergencyScreen, and ProfileScreen. Instead of duplicating UI logic for the top bar and scaffolding in every screen, StandardScreen acts as a centralized, reusable component.
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
+## Architectural Patterns - Kotlin
+
+### Singleton
+```mermaid
+flowchart TD
+
+%% ===== UI LAYER =====
+subgraph UI["UI Layer"]
+  TrainingScreen
+  ProfileScreen
+  EmergencyReportScreen
+end
+
+%% ===== STATE MANAGEMENT LAYER =====
+subgraph Cubit["State Management (Cubit Layer)"]
+  TrainingCubit
+  ProfileCubit
+  EmergencyReportCubit
+end
+
+%% ===== DOMAIN LAYER =====
+subgraph Domain["Domain Layer (Repository Interfaces)"]
+  TrainingRepository
+  ProfileRepository
+  ReportRepository
+end
+
+%% ===== DATA LAYER =====
+subgraph Data["Data Layer (Repository Implementations)"]
+  InMemoryTrainingRepository
+  InMemoryProfileRepository
+  ReportRepositoryFirebase
+end
+
+%% ===== SERVICES =====
+subgraph Services["Services"]
+  LocationService
+  AnalyticsService
+  FirebaseFirestore[(Firebase Firestore)]
+  FirebaseAuth[(Firebase Auth)]
+  FirebaseAnalytics[(Firebase Analytics)]
+end
+
+%% CONNECTIONS
+TrainingScreen --> TrainingCubit
+ProfileScreen --> ProfileCubit
+EmergencyReportScreen --> EmergencyReportCubit
+
+TrainingCubit --> TrainingRepository
+ProfileCubit --> ProfileRepository
+EmergencyReportCubit --> ReportRepository
+
+TrainingRepository --> InMemoryTrainingRepository
+ProfileRepository --> InMemoryProfileRepository
+ReportRepository --> ReportRepositoryFirebase
+
+InMemoryTrainingRepository --> |returns mock data| TrainingCubit
+InMemoryProfileRepository --> |returns mock data| ProfileCubit
+ReportRepositoryFirebase --> FirebaseFirestore
+
+ProfileCubit --> LocationService
+EmergencyReportCubit --> AnalyticsService
+TrainingCubit --> AnalyticsService
+AnalyticsService --> FirebaseAnalytics
+AnalyticsService --> FirebaseAuth
+LocationService --> |Geolocation data| ProfileCubit
+
+```
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
+
 ## Implemented Functionalities
 ## **FLUTTER: Maria Luisa, Karen, Jenifer**
 ### a. 1 functionality that uses at least one sensor in the phone:
