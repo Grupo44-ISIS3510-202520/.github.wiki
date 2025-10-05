@@ -159,6 +159,7 @@ flowchart LR
   JOBS --> FS
 ```
 
+Using MVVM in Android or mobile development provides a clear separation of concerns by dividing the app into the Model, View, and ViewModel layers, which helps keep UI code clean and focused on presentation while business logic and state management reside in the ViewModel. This separation improves testability since ViewModels are independent of Android framework components, allowing for easier unit testing. MVVM also enhances lifecycle management by keeping the ViewModel alive during configuration changes, reducing bugs and redundant data loading. It supports reactive and modular UI design through data binding or Jetpack Compose’s state management, ensuring the UI stays in sync with underlying data without excessive boilerplate.
 --------------------------------
 ### MVVM in Android (Kotlin) — Packages and dependencies
 ```mermaid
@@ -259,7 +260,7 @@ flowchart TB
 
 
 ```
-
+The rationale behind using MVC lies in its clear separation of responsibilities: the Model manages data and business logic, the View handles presentation and user interaction, and the Controller acts as the mediator that coordinates between them. This triadic structure simplifies debugging and testing by isolating concerns, and it allows designers and developers to work in parallel without stepping on each other’s code.
 --------------------------------
 ### Read flow — Emergency feed (cache + refresh + telemetry)
 ```mermaid
