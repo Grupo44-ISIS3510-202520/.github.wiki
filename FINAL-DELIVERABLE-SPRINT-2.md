@@ -457,12 +457,12 @@ Repositories are injected (e.g., with RepositoryProvider) and consumed by our BL
 [video gps sensor (in this video is the firestore)](https://youtu.be/IP5OiNshUuY)
 
 ## **KOTLIN: Mario, David, Ivan**
-a. 1 functionality that uses at least one sensor in the phone.
-b. 1 functionality that answers type 2 questions.
-c. 1 functionality that is context aware.
-d. 1 functionality that is considered smart features.
-e. 1 functionality that allows users authentication.
-f. 1 functionality that uses external services. (One functionality different form authentication should be connected to the backend)
+### a. 1 functionality that uses at least one sensor in the phone.
+### b. 1 functionality that answers type 2 questions.
+### c. 1 functionality that is context aware.
+### d. 1 functionality that is considered smart features.
+### e. 1 functionality that allows users authentication.
+### f. 1 functionality that uses external services. (One functionality different form authentication should be connected to the backend)
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Ethics Component
