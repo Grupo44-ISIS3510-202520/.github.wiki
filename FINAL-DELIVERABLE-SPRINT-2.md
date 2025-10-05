@@ -648,6 +648,9 @@ In authentication we explicitly adopt the Observer pattern to decouple the UI fr
 
 The implemented functionality answers the question “What has changed about the protocols since my last session?” by displaying a dynamic update banner that informs brigadists when new or modified protocols are available. This feature directly improves the user experience by ensuring that users stay informed about the latest emergency procedures, reducing errors caused by outdated information and reinforcing their preparedness during critical situations.
 
+<img width="722" height="1600" alt="image" src="https://github.com/user-attachments/assets/d616052e-8949-4296-85bd-32833832dba9" />
+
+
 ### c. 1 functionality that is context aware.
 The context-aware functionality detects ambient light levels through the device’s light sensor and automatically enables a reading mode when the environment is dim. This adaptation improves visibility and comfort for users interacting with emergency protocols in low-light situations, demonstrating awareness of the user’s physical context and enhancing usability during real-world scenarios such as night shifts or power outages.
 
@@ -675,6 +678,9 @@ Finally, we cover edge cases and accessibility. If there’s no network, the UI 
 
 ### f. 1 functionality that uses external services. (One functionality different form authentication should be connected to the backend)
 The reporting feature serves as a strategic integration point for connecting with external services, enabling seamless communication between the application and third-party platforms such as cloud storage and analytics. By abstracting data submission through a repository and use case layer, the app can extend its functionality beyond internal persistence to include secure data synchronization with external APIs, real-time alerting systems.
+
+<img width="722" height="1600" alt="image" src="https://github.com/user-attachments/assets/ad0ab6de-042c-44c2-ab88-c2f1a1a1d50a" />
+
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Ethics Component
