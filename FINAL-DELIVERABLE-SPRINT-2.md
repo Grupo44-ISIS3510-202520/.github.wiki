@@ -435,7 +435,8 @@ flowchart LR
 
 In this project, the Singleton pattern is used to provide a single, consistent instance of shared components across the application. One important example is the StandardScreen utility class, which is reused by multiple screens such as ProtocolsScreen, AlertsScreen, EmergencyScreen, and ProfileScreen. Instead of duplicating UI logic for the top bar and scaffolding in every screen, StandardScreen acts as a centralized, reusable component.
 
-### Singleton
+### Builder
+```mermaid
 classDiagram
     direction LR
 
@@ -480,6 +481,7 @@ classDiagram
     ReportViewModel --> ReportBuilder : "uses to construct Report"
     ReportViewModel --> SubmitReportUseCase : "calls"
     SubmitReportUseCase --> Report : "receives"
+```
 
 The Builder Pattern was implemented to handle the creation of complex Report objects that include optional attributes such as images, audio files, and timestamps, ensuring clarity and immutability. Instead of passing multiple nullable arguments through a long constructor, the builder provides a fluent and expressive API to define only the relevant data for each report.
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
