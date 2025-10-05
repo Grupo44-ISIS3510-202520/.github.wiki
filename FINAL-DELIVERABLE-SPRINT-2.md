@@ -632,6 +632,17 @@ This functionality leverages the device’s built-in microphone through the Andr
 The recordings are temporarily stored in the app’s cache directory and then uploaded to Firebase Storage as .mp3 files when the user submits the report.
 A secure URI is generated for each uploaded file, which is linked to the corresponding report document in Firebase Firestore, ensuring data traceability and accessibility for authorized roles (e.g., coordinators or administrators).
 
+### a.2 
+
+#### Observer: Authentication
+
+Observer — Autenticación (Kotlin / Compose + Firebase Auth)
+
+En la autenticación adoptamos explícitamente el patrón Observer para desacoplar la UI de la fuente de verdad de la sesión. La idea central es que FirebaseAuth emite cambios de estado (usuario autenticado o no), FirebaseAuthClient los traduce a un Flow frío utilizando callbackFlow, el AuthViewModel publica un StateFlow estable y, finalmente, un AuthGate (Composable) observa ese estado para dirigir la navegación de forma reactiva.
+Este enfoque evita “consultas activas” o banderas manuales en la UI, mejora la testabilidad (el ViewModel no depende del framework) y soluciona fallos típicos de navegación tras cerrar sesión (por ejemplo, regresar a Home con el botón “atrás”). Además, mantiene alineados el ciclo de vida y el enrutamiento, ya que la transición entre Login y Home es consecuencia directa de un evento observable y no de lógica imperativa dispersa.
+
+
+
 ### b. 1 functionality that answers type 2 questions.
 
 The implemented functionality answers the question “What has changed about the protocols since my last session?” by displaying a dynamic update banner that informs brigadists when new or modified protocols are available. This feature directly improves the user experience by ensuring that users stay informed about the latest emergency procedures, reducing errors caused by outdated information and reinforcing their preparedness during critical situations.
