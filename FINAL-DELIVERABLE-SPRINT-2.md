@@ -639,19 +639,21 @@ A secure URI is generated for each uploaded file, which is linked to the corresp
 
 ### a.2 
 
-#### Observer: Authentication
+Functionality that uses at least one phone sensor — “On-campus user counter”
+This feature leverages the device’s location sensor (FusedLocation/GPS) to derive a privacy-preserving on-campus presence signal and expose a live counter of brigadists currently on campus. Presence is computed on-device against a versioned polygon geofence (Remote Config/Firestore), gated by accuracy and short dwell filters to avoid flicker and GPS noise; only a boolean presence + timestamp is published (no raw coordinates). A lightweight background job throttles updates and queues them offline for eventual sync to save battery and remain reliable without connectivity. On the backend, a rolling window (e.g., last 5–10 minutes) aggregates presence heartbeats to produce the “X brigadists on campus now” metric shown as a badge in Profile and the Emergency Dashboard. The counter boosts situational awareness for coordinators and responders while honoring privacy (aggregate only, no per-user map), and it doubles as a health signal for operations via non-PII analytics (transition latency, false-toggle rate, version breakdown) to catch regressions early.
 
-Observer — Autenticación (Kotlin / Compose + Firebase Auth)
 
-In authentication we explicitly adopt the Observer pattern to decouple the UI from the session’s source of truth. The core idea is that FirebaseAuth emits state changes (user authenticated or not), FirebaseAuthClient translates them into a cold Flow using callbackFlow, the AuthViewModel publishes a stable StateFlow, and, finally, an AuthGate (Composable) observes that state to drive navigation reactively. This approach avoids active polling or manual flags in the UI, improves testability (the ViewModel doesn’t depend on the framework), and fixes common post–sign-out navigation issues (for example, returning to Home with the back button). It also keeps lifecycle and routing aligned, since the transition between Login and Home is a direct consequence of an observable event rather than scattered imperative logic.
-
+![WhatsApp Image 2025-10-05 at 6 53 38 AM (1)](https://github.com/user-attachments/assets/1e04e39f-c518-4a62-a960-1a41fd800a3d)
+![WhatsApp Image 2025-10-05 at 7 08 48 AM (1)](https://github.com/user-attachments/assets/b763fdaf-39e9-4e6c-8e98-d3646fa8caad)
 
 
 ### b. 1 functionality that answers type 2 questions.
 
 The implemented functionality answers the question “What has changed about the protocols since my last session?” by displaying a dynamic update banner that informs brigadists when new or modified protocols are available. This feature directly improves the user experience by ensuring that users stay informed about the latest emergency procedures, reducing errors caused by outdated information and reinforcing their preparedness during critical situations.
 
+### b. 2 “On-campus” presence (and live counter)
 
+This functionality directly answers Type-2 questions that improve the user experience in the moment: “Am I on campus right now?” and, in aggregate, “How many brigadists are currently on campus?” The app derives a privacy-preserving on-campus signal on-device using a versioned geofence (polygon in Remote Config/Firestore) with accuracy and short dwell filters, then surfaces the result prominently in the Profile screen as a clear status with a brief explanation and a manual override (manual > auto, so users remain in control). When the user is detected inside, the app can auto-toggle “Available now”, prioritize in-campus announcements, and streamline coordination; when outside, availability is turned off to avoid stale presence. At the same time, the backend aggregates short-lived presence heartbeats (boolean + timestamp, no raw coordinates) into a live on-campus counter shown in the dashboard, giving coordinators immediate situational awareness. The feature is instrumented with non-PII analytics (presence transitions, latency, false-toggle rate by app version) to catch regressions early while respecting privacy.
 
 ### c. 1 functionality that is context aware.
 The context-aware functionality detects ambient light levels through the device’s light sensor and automatically enables a reading mode when the environment is dim. This adaptation improves visibility and comfort for users interacting with emergency protocols in low-light situations, demonstrating awareness of the user’s physical context and enhancing usability during real-world scenarios such as night shifts or power outages.
@@ -669,6 +671,9 @@ User experience enhancement: a banner informs users that 3 protocols have been u
 ### e. 1 functionality that allows users authentication.
 
 We delivered email/password authentication on Firebase with a UX-first, reactive, and secure design. The UI supports sign up/in/out and password reset with clear validations, localized error messages, loading states, and session persistence that jumps straight to the dashboard. Architecturally, an Observer pattern (FirebaseAuth → AuthClient as Flow/StateFlow → AuthViewModel → AuthGate) drives predictable navigation and clears the back stack on session changes. Security relies on TLS, SDK-managed tokens, re-auth for sensitive actions, and Firestore Rules keyed to request.auth.uid
+
+![WhatsApp Image 2025-10-05 at 7 12 06 AM](https://github.com/user-attachments/assets/394922ee-e598-4153-842f-3506f7c530ce)
+
 
 ### f. 1 functionality that uses external services. (One functionality different form authentication should be connected to the backend)
 The reporting feature serves as a strategic integration point for connecting with external services, enabling seamless communication between the application and third-party platforms such as cloud storage and analytics. By abstracting data submission through a repository and use case layer, the app can extend its functionality beyond internal persistence to include secure data synchronization with external APIs, real-time alerting systems.
