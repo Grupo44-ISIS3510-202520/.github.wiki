@@ -421,20 +421,49 @@ flowchart LR
 In this project, the Singleton pattern is used to provide a single, consistent instance of shared components across the application. One important example is the StandardScreen utility class, which is reused by multiple screens such as ProtocolsScreen, AlertsScreen, EmergencyScreen, and ProfileScreen. Instead of duplicating UI logic for the top bar and scaffolding in every screen, StandardScreen acts as a centralized, reusable component.
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Implemented Functionalities
+## **FLUTTER: Maria Luisa, Karen, Jenifer**
 ### a. 1 functionality that uses at least one sensor in the phone:
 * Report with GPS
-[video](https://youtu.be/IP5OiNshUuY)
+This functionality uses the phone’s location sensor (GPS) to automatically capture the user’s current position when reporting an emergency. By tapping the “Use current location” button, the app retrieves precise coordinates, reducing manual input and saving time during critical moments. This feature ensures that brigade members and emergency responders can quickly locate the incident, even if the user is under stress or unable to describe their exact location.
+[video gps sensor](https://youtu.be/IP5OiNshUuY)
 
 ### b. 1 functionality that answers type 2 questions.
+BQ 3 and 5:
 A progress view was implemented within the Training module to display completed and pending certificates for each brigadist. This allows users to easily identify which courses remain and continue their training directly in the app, improving clarity and engagement with their learning journey. This has a log which is integrated to Firebase analytics so we can later analyze globally which courses get completed the most.
-[video](https://youtu.be/o7iZU7_QRtk)
+[video](https://youtu.be/99Mp_fgUddk)
+
+BQ 6 (_How often do users use the Use current location button, and how long does it take them to fill out the report?)_
+This question helps evaluate the efficiency and usability of the emergency reporting process. By analyzing how often users use the “Use current location” button and the time it takes to complete a report, we can identify if the feature is intuitive and effective during stressful situations. If users rarely use it or take too long, it may indicate design or accessibility issues that delay response times, which is critical in emergencies.
+We used firebase analytics to meausure this question:
+[BQ 6 - type 2](https://youtu.be/h5xPSk4mMdU)
+
+
 ### c. 1 functionality that is context aware.
 A location-based system was added to automatically toggle the “Available now” status when the brigadist is within the university campus and disable it when they leave. This feature uses geolocation to minimize manual input and keep brigadist availability updated in real time.
 [video](https://youtu.be/vIgS6FGL81E)
 ### d. 1 functionality that is considered smart features.
+AI-Powered Emergency Instructions (OpenAI)
+We added a button that generates clear, concise steps for the selected emergency type (e.g., fire, fainting). The app sends the incident type to OpenAI, receives 4–6 immediate, prioritized actions, and then reads them aloud using text-to-speech.
+This feature helps users stay calm and know what to do in the first critical minutes—offering simple, sequential guidance to accelerate initial response. It complements official protocols and medical care, reducing uncertainty in high-stress situations.
+
+[smart feature - openai api (AI instructions)](https://youtu.be/_cykjKGv8GM)
 ### e. 1 functionality that allows users authentication.
-### f. 1 functionality that uses external services. (One functionality different form
-authentication should be connected to the backend
+We implemented email/password authentication using Firebase Auth. Users can create an account, sign in, sign out, and reset their password. An Auth Gate listens to the session state (authStateChanges) to route new users to Login and authenticated users straight to the Dashboard. Sessions persist across app restarts, and a global Sign out action clears the session and returns to Login.
+[authentication log in with firebase](https://youtu.be/xGh7Cijwclw)
+### f. 1 functionality that uses external services. (One functionality different form authentication should be connected to the backend)
+We connected the app to Cloud Firestore using a clean Repository pattern. A ReportRepository interface defines the operations (e.g., createEmergencyReport), and a FirebaseReportRepository implements them with Firestore writes to the reports collection. Each report includes user uid, type, description, isFollowUp, protocolQuery, GPS coordinates (latitude, longitude), and a createdAt timestamp.
+
+Repositories are injected (e.g., with RepositoryProvider) and consumed by our BLoC/Cubit, keeping UI, business logic, and data access decoupled. This makes the code testable, easy to swap (e.g., in-memory or mock repo for tests), and aligns with Clean Architecture principles. Firestore’s offline cache ensures resilience, while security rules restrict writes to authenticated users whose uid matches the document. The result is a robust, scalable data layer ready for future features and analytics.
+[video gps sensor (in this video is the firestore)](https://youtu.be/IP5OiNshUuY)
+
+## **KOTLIN: Mario, David, Ivan**
+a. 1 functionality that uses at least one sensor in the phone.
+b. 1 functionality that answers type 2 questions.
+c. 1 functionality that is context aware.
+d. 1 functionality that is considered smart features.
+e. 1 functionality that allows users authentication.
+f. 1 functionality that uses external services. (One functionality different form authentication should be connected to the backend)
+
 <!-- --------------------------------------------------------------------------------------------------------------------------------- -->
 ## Ethics Component
 Canva link: https://www.canva.com/design/DAG0xxZDojU/T_QCtyKGA-VZhBGdjdhlfg/watch?utm_content=DAG0xxZDojU&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h02b4b7b3b0
