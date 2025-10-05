@@ -628,6 +628,9 @@ Repositories are injected and consumed by our BLoC/Cubit, keeping UI, business l
 ## **KOTLIN: Mario, David, Ivan**
 ### a. 1 functionality that uses at least one sensor in the phone.
 ### b. 1 functionality that answers type 2 questions.
+
+The implemented functionality answers the question “What has changed about the protocols since my last session?” by displaying a dynamic update banner that informs brigadists when new or modified protocols are available. This feature directly improves the user experience by ensuring that users stay informed about the latest emergency procedures, reducing errors caused by outdated information and reinforcing their preparedness during critical situations.
+
 ### c. 1 functionality that is context aware.
 ### d. 1 functionality that is considered smart features.
 ### e. 1 functionality that allows users authentication.
