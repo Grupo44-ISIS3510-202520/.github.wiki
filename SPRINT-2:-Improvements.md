@@ -2,6 +2,7 @@
 ## Architecture
 ## Business questions
 
+## Jenifer questions:
 Type 4: Benefits from data – 1 question
 * What are the most common times when emergencies occur?
 Makes easiest the task of assign brigade members and resources in critical moments.
