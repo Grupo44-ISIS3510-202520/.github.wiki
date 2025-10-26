@@ -9,6 +9,12 @@ Makes easiest the task of assign brigade members and resources in critical momen
 * What are the most common places where emergencies occur?
 Helps to identify geographical patterns that are useful to planificate and prevent.
 
+Type 1: App’s telemetry
+* How often do users use the use current location button?
+
+**Process**
+* This process collects emergency report data from Firestore, stores and transforms it in BigQuery, and finally visualizes it with charts and maps in Google Sheets.
+* Both BigQuery and Google Sheets refresh automatically every day, so the dashboard always shows the latest data.
 
 ```mermaid
 flowchart TD
@@ -57,12 +63,6 @@ flowchart TD
     B -->|View auto-updates daily| C
 ```` 
 
-Type 1: App’s telemetry
-* How often do users use the use current location button?
-
-**Process**
-* This process collects emergency report data from Firestore, stores and transforms it in BigQuery, and finally visualizes it with charts and maps in Google Sheets.
-* Both BigQuery and Google Sheets refresh automatically every day, so the dashboard always shows the latest data.
 
 ### Firestore — Data Source
 
