@@ -60,6 +60,7 @@ flowchart TD
 Type 1: App’s telemetry
 * How often do users use the use current location button?
 
+**Process**
 * This process collects emergency report data from Firestore, stores and transforms it in BigQuery, and finally visualizes it with charts and maps in Google Sheets.
 * Both BigQuery and Google Sheets refresh automatically every day, so the dashboard always shows the latest data.
 
