@@ -1,5 +1,107 @@
 # Flutter
 ## Architecture
+
+MVVM-like organization: Views (presentation/views) bind to ViewModels (presentation/viewmodels) which coordinate domain UseCases (domain/use_cases) that call Repositories (data/repositories / data/repositories_impl). Data layer has DataSources and Models; services live in data/services_external. 
+```mermaid
+flowchart TD
+
+%% LAYERS
+subgraph Presentation["Presentation Layer"]
+    View["View (Screens, Widgets)"]
+    ViewModel["ViewModel (State + Logic)"]
+end
+
+subgraph Domain["Domain Layer"]
+    UseCase["UseCase (Business Logic)"]
+end
+
+subgraph Data["Data Layer"]
+    Repository["Repository (Interface)"]
+    RepositoryImpl["RepositoryImpl (Implementation)"]
+    DataSource["DataSource (Local/Remote)"]
+end
+
+subgraph Services["External / Local Services"]
+    External["External Services (OpenAI, TTS, Firebase, Analytics)"]
+    LocalDB["Local DB / SharedPrefs"]
+end
+
+subgraph Core["Core Utilities"]
+    Utils["Utils (Validators, Generators)"]
+    Errors["Errors (Failure, Result Types)"]
+end
+
+%% FLOW
+View -->|binds to| ViewModel
+ViewModel -->|invokes| UseCase
+UseCase -->|calls| Repository
+Repository --> RepositoryImpl
+RepositoryImpl -->|reads/writes| DataSource
+DataSource -->|connects to| External
+DataSource -->|connects to| LocalDB
+
+%% SUPPORT LINKS
+ViewModel -->|uses| Utils
+UseCase -->|returns| Errors
+RepositoryImpl -->|maps| Utils
+
+%% DECORATION
+classDef layer fill:#2e3a59,stroke:#fff,stroke-width:0px,color:#fff;
+classDef sub fill:#1e293b,stroke:#fff,stroke-width:0px,color:#fff;
+class View,ViewModel,UseCase,Repository,RepositoryImpl,DataSource,External,LocalDB,Utils,Errors layer;
+class Presentation,Domain,Data,Services,Core sub;
+```
+
+**View -> ViewModel -> UseCase -> Repository -> DataSource -> External Service / Local DB**
+
+* Model: domain & data/models (entities, ReportModel) - the app’s business data shapes.
+* ViewModel: presentation/viewmodels (emergency_report_viewmodel.dart etc.) - prepares data for views and exposes operations.
+* View: presentation/views (screens) + presentation/components — UI widgets, Forms, Tiles.
+* Domain (UseCases): domain/use_cases - orchestration of business logic (create_emergency_report, fill_location, sync_pending_reports).
+* Repository/Data: data/repositories, data/repositories_impl, data/datasources - persistence and remote access.
+* Services: data/services_external - analytics, OpenAI, TTS, firebase helpers.
+* Core: core/utils, core/errors - validators, id generators, failure/result types.
+
+```` bash
+lib/
+├─ firebase_options.dart
+├─ main.dart
+├─ app/
+│  ├─ app.dart
+│  ├─ app_view.dart
+│  └─ di.dart
+│
+├─ core/
+│  ├─ errors/
+│  └─ utils/
+│
+├─ data/
+│  ├─ datasources/
+│  │  ├─ location_dao.dart
+│  │  ├─ report_firestore_dao.dart
+│  │  └─ report_local_dao.dart
+│  ├─ entities/
+│  ├─ models/
+│  │  └─ report_model.dart
+│  ├─ repositories/
+│  ├─ repositories_impl/
+│  └─ services_external/
+│     ├─ analytics_service.dart
+│     ├─ openai_service.dart
+│     ├─ tts_service.dart
+│     └─ firebase/
+│
+├─ domain/
+│  └─ use_cases/
+│     ├─ create_emergency_report.dart
+│     ├─ fill_location.dart
+│     └─ sync_pending_reports.dart
+│
+└─ presentation/
+   ├─ components/        (UI building blocks: tiles, nav, app scaffold)
+   ├─ viewmodels/        (MVVM ViewModels)
+   └─ views/             (screens: login, report, profile, training, ...)
+````
 ## Business questions
 
 ## Jenifer questions:
