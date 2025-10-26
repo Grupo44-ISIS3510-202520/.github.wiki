@@ -11,3 +11,6 @@
    * [[MS7]]
    * [[MS8]]
    * [[FINAL DELIVERABLE SPRINT 2]]
+   * [[SPRINT 2: Improvements]]
+* [[Sprint 3]]
+   * [[FINAL DELIVERABLE SPRINT 3]]
