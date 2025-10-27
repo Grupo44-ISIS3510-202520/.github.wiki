@@ -212,9 +212,14 @@ Extensions → BigQuery → Connect to BigQuery
 <img width="1644" height="1077" alt="image" src="https://github.com/user-attachments/assets/d34ea23d-aec9-478d-bcb3-1c2d995e8dc2" />
 
 
-Project: g44-moviles, dataset: firestore_export, view: reports_clean
+OLD VERSION: Project: g44-moviles, dataset: firestore_export, view: reports_clean
+
+
 
 <img width="592" height="883" alt="image" src="https://github.com/user-attachments/assets/ee005e5d-c13f-49f5-b12a-e918b01c0e87" />
+
+NEW VERSION: Project: g44-moviles-new, dataset: firestore_export, view: reports_clean
+<img width="705" height="871" alt="image" src="https://github.com/user-attachments/assets/62accf28-8315-4aa7-b3ab-f7804cd43b05" />
 
 
 ## Smart feature
