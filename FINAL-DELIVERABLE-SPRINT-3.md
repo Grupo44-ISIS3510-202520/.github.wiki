@@ -42,8 +42,6 @@ Type 1: App’s telemetry
 |11 | How many accessibility alerts (vibration, sound, visual) are triggered and acknowledged by users with disabilities? | Type 1 – App telemetry | Ensures accessibility mechanisms are functional and inclusive for all community members.|
 |12 | How many emergency logs or feedback reports are submitted after drills or real emergencies? | Type 2 – User experience improvement | Tracks continuous improvement culture by measuring participation and feedback submission rates after incidents.|
 
-</body></html>
-
 ## Flutter
 
 ### Multithreading - concurrency
