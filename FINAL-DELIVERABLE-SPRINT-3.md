@@ -52,6 +52,19 @@ automatically retry login or registration if the network drops during authentica
 * Cache last OpenAI response: 
 Hive box voice_cache storing { type: string, text: string, timestamp: int }
 
+## Summary
+
+| Feature | Category | Person |
+|----------|-----------|--------|
+| Voice feature using Isolate for OpenAI and TTS | Multithreading - concurrency | Jenn |
+| Emergency report saving (background) | Multithreading - concurrency | Jenn |
+| Emergency report local saving | Local storage | Jenn |
+| Offline first emergency reports | Eventual connectivity | Jenn |
+| Voice fallback | Eventual connectivity | Jenn |
+| Auth retry | Eventual connectivity | Jenn |
+| Cache last OpenAI response | Caching | Jenn |
+
+
 ***
 
 # Kotlin:
