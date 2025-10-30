@@ -39,9 +39,9 @@ Type 1: App’s telemetry
 |7 | How long does it take for brigade members to receive and acknowledge an emergency alert? | Type 1 – App telemetry | Measures the effectiveness and delay of real-time notifications during emergencies, ensuring faster coordination between users and brigade members.||
 |8 | How often do users access emergency protocols or contacts in offline mode? | Type 3 – New feature validation | Validates if offline mode is actually useful during connectivity loss and ensures critical data is reachable.||
 |9 | What percentage of users open the courses leaderboard when it is uploaded every week? | Type 1 – App telemetry | Measures how relevant and how interested are the users in comparing their performance and being more competitive.| Karen |
-|10 | How many users access the “How to use extinguisher” or other safety tutorials during drills or emergencies? | Type 3 – New feature validation | Measures engagement and effectiveness of interactive learning materials in real situations.||
+|10 | How many users access the “How to use extinguisher” or other safety tutorials during drills or emergencies? | Type 3 – New feature validation | Measures engagement and effectiveness of interactive learning materials in real situations.|Mario|
 |11 | How many accessibility alerts (vibration, sound, visual) are triggered and acknowledged by users with disabilities? | Type 1 – App telemetry | Ensures accessibility mechanisms are functional and inclusive for all community members.||
-|12 | How many emergency logs or feedback reports are submitted after drills or real emergencies? | Type 2 – User experience improvement | Tracks continuous improvement culture by measuring participation and feedback submission rates after incidents.||
+|12 | How many emergency logs or feedback reports are submitted after drills or real emergencies? | Type 2 – User experience improvement | Tracks continuous improvement culture by measuring participation and feedback submission rates after incidents.| Jenn|
 
 ## Flutter
 
@@ -64,6 +64,27 @@ send locally saved reports once network returns.
 
 * Voice fallback: 
 maintain smart voice feedback even without connectivity.
+
+``` dart
+    // wait for message from isolate
+    final text = await receivePort.first as String;
+
+    // play result
+    if (text.startsWith('Error:')) {
+      await tts.speak('An error occurred generating the voice instructions.');
+    } else {
+      await tts.speak(text);
+    }
+  } catch (e) {
+    // fallback if TTS or isolate fails
+    try {
+      await tts.speak('An unexpected error occurred.');
+    } catch (_) {}
+  } finally {
+    generatingVoice = false;
+    notifyListeners();
+  }
+```
 
 * auth retry
 automatically retry login or registration if the network drops during authentication.
