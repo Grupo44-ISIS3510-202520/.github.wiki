@@ -22,6 +22,13 @@ Type 1: App’s telemetry
 
 <img width="639" height="799" alt="image" src="https://github.com/user-attachments/assets/7b34595a-a55a-4255-9351-645e51c89194" />
 
+# SPRINT 2 
+## Implemented Features
+* One tap emergency button
+* Manuals and checklists to do in different cases
+* Guides for CPR
+* Emergency report
+
 # SPRINT 3 
 ## Implemented Features
 ## Implementes Business Questions
