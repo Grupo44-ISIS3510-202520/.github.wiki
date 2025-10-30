@@ -1,4 +1,5 @@
-# Enhacements sprint 2:
+# Flutter:
+## Enhacements sprint 2:
 
 We made the necessary adjustments based on Mario's feedback:
 * Adjustments to the architecture
@@ -22,12 +23,8 @@ Type 1: App’s telemetry
 
 <img width="639" height="799" alt="image" src="https://github.com/user-attachments/assets/7b34595a-a55a-4255-9351-645e51c89194" />
 
-## Karen:
 
-# Sprint 3
-## FLUTTER
-
-### Multithreading - concurrency
+## Multithreading - concurrency
 
 * Voice feature using Isolate for OpenAI and TTS 
 When the user presses “Voice instructions,” Isolate is used to handle the heavy OpenAI API call and text processing.
@@ -35,19 +32,32 @@ When the user presses “Voice instructions,” Isolate is used to handle the he
 * Emergency report saving (background)
 send emergency reports asynchronously so the user doesn’t wait (with an isolate).
 
-### Local storage
+## Local storage
 * Emergency report local saving
 allow offline report submission (it's also related to connectivity).
 
 
-### Eventual connectivity
-### Caching
+## Eventual connectivity
+* Offline first emergency reports
+send locally saved reports once network returns.
 
+* Voice fallback: 
+maintain smart voice feedback even without connectivity.
+
+* auth retry
+automatically retry login or registration if the network drops during authentication.
+
+## Caching
+
+* Cache last OpenAI response: 
+Hive box voice_cache storing { type: string, text: string, timestamp: int }
 
 ***
 
-## Kotlin:
-### Multithreading - concurrency
-### Local storage
-### Eventual connectivity
-### Caching
+# Kotlin:
+## Enhacements sprint 2:
+## Business questions and analytic pipeline:
+## Multithreading - concurrency
+## Local storage
+## Eventual connectivity
+## Caching
