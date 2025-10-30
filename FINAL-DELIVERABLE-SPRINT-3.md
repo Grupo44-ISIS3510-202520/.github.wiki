@@ -9,7 +9,7 @@ We made the necessary adjustments based on Mario's feedback:
 
 [Enhancements flutter wiki github](https://github.com/Grupo44-ISIS3510-202520/.github/wiki/SPRINT-2%3A-Improvements)
 
-## Business questions and anlytic pipeline:
+## Business questions and analytic pipeline:
 
 ## Jenifer:
 [BQs](url) the pipeline is explained in the enhacements flutter wiki. The process is to load the data from firestore to bigquery, then is consumed by google spreadsheets.
@@ -24,13 +24,19 @@ Type 1: App’s telemetry
 <img width="639" height="799" alt="image" src="https://github.com/user-attachments/assets/7b34595a-a55a-4255-9351-645e51c89194" />
 
 
-
-## Maria Luisa:
-
-
-
 ## Multithreading - concurrency
+
+* Voice feature using Isolate for OpenAI and TTS 
+When the user presses “Voice instructions,” Isolate is used to handle the heavy OpenAI API call and text processing.
+
+* Emergency report saving (background)
+send emergency reports asynchronously so the user doesn’t wait (with an isolate).
+
 ## Local storage
+* Emergency report local saving
+allow offline report submission (it's also related to connectivity).
+
+
 ## Eventual connectivity
 ## Caching
 
