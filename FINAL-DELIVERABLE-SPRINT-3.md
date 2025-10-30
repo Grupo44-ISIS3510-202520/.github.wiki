@@ -10,6 +10,25 @@ We made the necessary adjustments based on Mario's feedback:
 [Enhancements flutter wiki github](https://github.com/Grupo44-ISIS3510-202520/.github/wiki/SPRINT-2%3A-Improvements)
 
 ## Business questions and anlytic pipeline:
+
+## Jenifer:
+[BQs](url) the pipeline is explained in the enhacements flutter wiki. The process is to load the data from firestore to bigquery, then is consumed by google spreadsheets.
+
+Type 4: Benefits from data – 1 question
+*What are the most common times when emergencies occur? Makes easiest the task of assign brigade members and resources in critical moments.
+* What are the most common places where emergencies occur? Helps to identify geographical patterns that are useful to planificate and prevent.
+
+Type 1: App’s telemetry
+*How often do users use the use current location button?
+
+<img width="639" height="799" alt="image" src="https://github.com/user-attachments/assets/7b34595a-a55a-4255-9351-645e51c89194" />
+
+
+
+## Maria Luisa:
+
+
+
 ## Multithreading - concurrency
 ## Local storage
 ## Eventual connectivity
