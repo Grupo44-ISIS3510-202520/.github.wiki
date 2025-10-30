@@ -1,5 +1,5 @@
 # Flutter:
-## Enhancements sprint 2:
+## Enhacements sprint 2:
 
 We made the necessary adjustments based on Mario's feedback:
 * Adjustments to the architecture
@@ -19,7 +19,7 @@ We made the necessary adjustments based on Mario's feedback:
 ***
 
 # Kotlin:
-## Enhancements sprint 2:
+## Enhacements sprint 2:
 ## Business questions and analytic pipeline:
 ## Multithreading - concurrency
 ## Local storage
