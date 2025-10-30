@@ -26,7 +26,7 @@ Type 1: App’s telemetry
 ## Implemented Features
 ## Implementes Business Questions
 
-## FLutter
+## Flutter
 
 ### Multithreading - concurrency
 
