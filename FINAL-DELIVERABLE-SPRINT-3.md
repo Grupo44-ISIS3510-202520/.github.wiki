@@ -12,7 +12,7 @@ We made the necessary adjustments based on Mario's feedback:
 ## Business questions and analytic pipeline:
 
 ## Jenifer:
-the pipeline is explained in the enhacements `[flutter wiki sprint 2 enhacements](https://github.com/Grupo44-ISIS3510-202520/.github/wiki/SPRINT-2%3A-Improvements-flutter)`. The process is to load the data from firestore to bigquery, then is consumed by google spreadsheets.
+the pipeline is explained in the enhacements [flutter wiki sprint 2 enhacements](https://github.com/Grupo44-ISIS3510-202520/.github/wiki/SPRINT-2%3A-Improvements-flutter). The process is to load the data from firestore to bigquery, then is consumed by google spreadsheets.
 
 Type 4: Benefits from data – 1 question
 *What are the most common times when emergencies occur? Makes easiest the task of assign brigade members and resources in critical moments.
