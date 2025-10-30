@@ -7,7 +7,7 @@ We made the necessary adjustments based on Mario's feedback:
 * Blocking of the Open AI smart feature button
 * Portait mode only (DeviceOrientation.portraitUp)
 
-[Enhancements flutter wiki github](https://github.com/Grupo44-ISIS3510-202520/.github/wiki/SPRINT-2%3A-Improvements)
+[Enhancements flutter wiki github](https://github.com/Grupo44-ISIS3510-202520/.github/wiki/SPRINT-2%3A-Improvements-flutter)
 
 ## Business questions and analytic pipeline:
 
