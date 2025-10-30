@@ -11,6 +11,7 @@
    * [[MS7]]
    * [[MS8]]
    * [[FINAL DELIVERABLE SPRINT 2]]
-   * [[SPRINT 2: Improvements]]
+   * [[SPRINT 2: Improvements flutter]]
+   * [[SPRINT 2: Improvements kotlin]]
 * [[Sprint 3]]
    * [[FINAL DELIVERABLE SPRINT 3]]
