@@ -49,6 +49,12 @@ Type 1: App’s telemetry
 
 * Voice feature using Isolate for OpenAI and TTS 
 When the user presses “Voice instructions,” Isolate is used to handle the heavy OpenAI API call and text processing.
+``` dart
+ await Isolate.spawn(
+        openAIIsolateEntry,
+        OpenAIIsolateMessage(receivePort.sendPort, typeName, apiKey),
+      );
+```
 
 * Emergency report saving (background)
 send emergency reports asynchronously so the user doesn’t wait (with an isolate).
