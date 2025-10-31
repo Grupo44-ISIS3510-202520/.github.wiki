@@ -136,12 +136,49 @@ class MyViewModel : ViewModel(){
 }
 ```
 
-#### Functionalities: 
-
+<details>
+<summary>#### Functionalities: </summary>
+- Reports: 
+- Calls: 
+- Alerts: 
+- Protocols: 
+- Courses: 
+- Profile: 
+</details>
 
 ### Local storage
+<details>
+<summary>#### Functionalities: </summary>
+- Reports: 
+- Calls: 
+- Alerts: 
+- Protocols: 
+- Courses: 
+- Profile: 
+</details>
+
+
 ### Eventual connectivity
+<details>
+<summary>#### Functionalities: </summary>
+- Reports: 
+- Calls: 
+- Alerts: 
+- Protocols: 
+- Courses: 
+- Profile: 
+</details>
+
 ### Caching
+<details>
+<summary>#### Functionalities: </summary>
+- Reports: 
+- Calls: 
+- Alerts: 
+- Protocols: 
+- Courses: 
+- Profile: 
+</details>
 
 ### Summary
 
