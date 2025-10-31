@@ -152,13 +152,13 @@ class MyViewModel : ViewModel(){
 <details>
 <summary>Functionalities: </summary>
 <ul>
-<li>Reports: </li>
-<li>Calls: </li>
+<li>Reports: This feature will use multi-thread to upload the photos and audios of the reports while the user can continue using the app, avoiding to block the main thread. </li>
+<li>Calls: This feature will not be using multi-thread. This because it does not exist a reson why to do it, or not will be programmed by us, because actually while the user is making the call the app will be on background, so, it is a way of use multi-thread. </li>
 <li>Alerts: </li>
 <li>Protocols:  </li>
 <li>Courses: </li>
 <li>Profile: </li>
-<li>CPR: </li>
+<li>CPR: This feature will use multi-threading, so assistance will work even if the user is not on the screen for this service. This is done to avoid possible interactive touches that could stop or affect assistance. </li>
 </ul>
 </details>
 
