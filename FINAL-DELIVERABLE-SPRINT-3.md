@@ -137,13 +137,15 @@ class MyViewModel : ViewModel(){
 ```
 
 <details>
-<summary>#### Functionalities: </summary>
-- Reports: 
-- Calls: 
-- Alerts: 
-- Protocols: 
-- Courses: 
-- Profile: 
+<summary>Functionalities: </summary>
+<ul>
+<li>Reports: </li>
+<li>Calls: </li>
+<li>Alerts: </li>
+<li>Protocols:  </li>
+<li>Courses: </li>
+<li>Profile: </li>
+</ul>
 </details>
 
 ### Local storage
