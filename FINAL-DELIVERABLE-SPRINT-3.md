@@ -118,7 +118,28 @@ Hive box voice_cache storing { type: string, text: string, timestamp: int }
 ## Kotlin:
 ### Enhacements sprint 2:
 ### Business questions and analytic pipeline:
-### Multithreading - concurrency
+### Multithreading - concurrency: 
+```kotlin
+class MyViewModel : ViewModel(){
+  fun corutineFun(){
+    viewModelScope.launch {
+      suspendFun()
+      // Modify UI
+    }
+  }
+  
+  suspend fun suspendFun() = withContext(Dispatchers.<type>) {
+    // <type> can be Main, IO or Default
+    ...
+  }
+}
+```
 ### Local storage
 ### Eventual connectivity
 ### Caching
+
+### Summary
+
+| Feature | Category | Person |
+|----------|-----------|--------|
+||||
