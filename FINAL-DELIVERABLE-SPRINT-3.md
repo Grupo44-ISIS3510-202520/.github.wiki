@@ -106,11 +106,15 @@ Hive box voice_cache storing { type: string, text: string, timestamp: int }
 |----------|-----------|--------|
 | Voice feature using Isolate for OpenAI and TTS | Multithreading - concurrency | Jenn |
 | Emergency report saving (background) | Multithreading - concurrency | Jenn |
+| PDF rendering through Isolate | Multithreading - concurrency | Maria Luisa |
 | Emergency report local saving | Local storage | Jenn |
+| Last viewed protocol version stroed in SharedPreferences | Local storage | Maria Luisa |
 | Offline first emergency reports | Eventual connectivity | Jenn |
 | Voice fallback | Eventual connectivity | Jenn |
 | Auth retry | Eventual connectivity | Jenn |
+| Protocol PDFs available offline + Fallback | Eventual connectivity | Maria Luisa |
 | Cache last OpenAI response | Caching | Jenn |
+| Protocol PDFs stored in cache | Caching | Maria Luisa |
 
 
 ***
