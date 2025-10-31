@@ -25,13 +25,26 @@ Type 3: New feature validation
 
 # SPRINT 2 
 ## Implemented Features
+* One tap emergency button: to phone #0000
+* Manuals and checklists to do in different cases
+* Guides for CPR
+* Emergency report
+* Smart feature Open AI
+* Closest meeting point
+* Updated protocols
+* Auth - login
+* Auth - auth
+* Trainings screen
+* Profile view
+* sensors: gps, autobright
+* cas: gps, autobright
+
+# SPRINT 3 
+## Implemented Features
 * One tap emergency button
 * Manuals and checklists to do in different cases
 * Guides for CPR
 * Emergency report
-
-# SPRINT 3 
-## Implemented Features
 ## Implemented Business Questions
 
 | # | Question | Type | Rationale| Responsible |
