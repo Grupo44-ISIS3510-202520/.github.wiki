@@ -223,3 +223,29 @@ NEW VERSION: Project: g44-moviles-new, dataset: firestore_export, view: reports_
 
 
 ## Smart feature
+
+
+## Maria Luisa:
+## Business Questions:
+The business question answered is a type 2 question: 
+"What has changed about the protocols since my last session?"
+
+This question is answered through an 'addenum' to the protocol feature, in which a 'NEW' icon will be displayed next to a PDF if it has any changes. This is achieved through the combination of SharedPreferences, FireStore connections, and UI changes. 
+
+First, the user will open a PDF, and the version of said PDF will be saved in SharedPreferences. Then, a comparison will be made between the version stored in the Preferences and the version that the corresponding PDF has in FireStore. If this version were to be edited in FireStore, that change will immediately be displayed in the app. This is thanks to the use of the Observer pattern, in which the view is 'observing' the ViewModel as a Subscriber, and the ViewModel itself is using a Stream to always be in sync with the changes of FireStore.  
+
+## External Services: 
+
+Firebase is used as the External Service through FireStore Collections and Storage. A collection was created, titled "protocols-and-manuals". In this collection, all information relevant to the PDFs is stored. Each PDF has an ID, a name, a link to its location on the Firestore Storage bucket and it's current version. 
+
+## Sensor: 
+
+The sensor used is the phone's current location. It is implemented in the same manner as the location feature used for the incident report. 
+
+## Context-Aware Feature:
+
+Using the phones location, the user will be notified of the meeting point that's located closest to them. This is particularly useful for the context of this app, as it will be crucial in case of emergency. The campus has 8 meeting points, which were hard-coded into the app, as well as their locations displayed in latitude and longitude. This way, the app will be able to display the adequate meeting point, even without internet connection. Each time the user uses the refresh button, their current location will be compared to the 8 meeting points, and using Haversine distance, the closest one will be displayed. 
+
+# Smart Feature:
+
+
