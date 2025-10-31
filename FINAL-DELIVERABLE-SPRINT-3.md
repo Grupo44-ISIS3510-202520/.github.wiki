@@ -149,7 +149,58 @@ class MyViewModel : ViewModel(){
 </ul>
 </details>
 
+
+
 ### Local storage
+#### Shared Preferences
+```kotlin
+// Reading
+val sharedPref = activity?.getPreferences(Context.MODE_PRIVATE) ?: return
+val defaultValue = resources.getInteger(R.integer.saved_high_score_default_key)
+val highScore = sharedPref.getInt(getString(R.string.saved_high_score_key), defaultValue)
+
+// Writing
+val sharedPref = activity?.getPreferences(Context.MODE_PRIVATE) ?: return
+with (sharedPref.edit()) {
+    putInt(getString(R.string.saved_high_score_key), newHighScore)
+    commit()
+}
+```
+
+#### App-Specific files (Internal)
+```kotlin
+// Reading
+val file = File(context.filesDir, filename)
+
+// Writing
+val filename = "myfile"
+val fileContents = "Hello world!"
+context.openFileOutput(filename, Context.MODE_PRIVATE).use {
+    it.write(fileContents.toByteArray())
+}
+```
+
+#### App-Specific files (External)
+```kotlin
+
+// Accesing to the app's directory
+val externalStorageVolumes: Array<out File> =
+    ContextCompat.getExternalFilesDirs(applicationContext, null)
+val primaryExternalStorage = externalStorageVolumes[0]
+
+val appSpecificExternalDir = File(context.getExternalFilesDir(), filename)
+
+// Verifiying external disponibility
+fun isExternalStorageWritable(): Boolean {
+    return Environment.getExternalStorageState() == Environment.MEDIA_MOUNTED
+}
+
+fun isExternalStorageReadable(): Boolean {
+    return Environment.getExternalStorageState() in
+        setOf(Environment.MEDIA_MOUNTED, Environment.MEDIA_MOUNTED_READ_ONLY)
+}
+```
+
 <details>
 <summary>Functionalities: </summary>
 <ul>
@@ -165,6 +216,14 @@ class MyViewModel : ViewModel(){
 
 
 ### Eventual connectivity
+<ol>
+<li>Cache, falling back to network</li>
+<li>Network only</li>
+<li>Network falling back to cache</li>
+<li>Cached on network response</li>
+<li>Cache then network</li>
+<li>Generic fallback</li>
+</ol>
 <details>
 <summary>Functionalities: </summary>
 <ul>
@@ -179,6 +238,14 @@ class MyViewModel : ViewModel(){
 </details>
 
 ### Caching
+<ol>
+<li>LRUCache</li>
+<li>HashMap</li>
+<li>ArrayMap</li>
+<li>SparseArray</li>
+<li>SparseBooleanArray, SparseIntArray, SparseLongArray</li>
+<li>Generic fallback</li>
+</ol>
 <details>
 <summary>Functionalities: </summary>
 <ul>
