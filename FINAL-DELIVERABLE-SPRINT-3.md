@@ -59,9 +59,13 @@ When the user presses “Voice instructions,” Isolate is used to handle the he
 * Emergency report saving (background)
 send emergency reports asynchronously so the user doesn’t wait (with an isolate).
 
+* PDF rendering will be done through Isolate, to optimize perfrmance and avoid blocking the main thread
+
 ### Local storage
 * Emergency report local saving
 allow offline report submission (it's also related to connectivity).
+
+* The app uses SharedPreferences to store the last version of the protocol PDFs seen by the user, so that it may compare the last viewed version with the last version of the PDF in FireStore, so that when the protocols are updated, the user is notfied accordingly through the "NEW" badge. 
 
 
 ### Eventual connectivity
@@ -95,10 +99,15 @@ maintain smart voice feedback even without connectivity.
 * auth retry
 automatically retry login or registration if the network drops during authentication.
 
+* The protocol PDFs will be available offline through the use of the caching strategy. In case they aren't currently on the app's cache, the app will correctly display a non-conectivity message without causing an error. 
+
+
 ### Caching
 
 * Cache last OpenAI response: 
 Hive box voice_cache storing { type: string, text: string, timestamp: int }
+
+* The protocol PDFs can be stored on cache, so that they can be viewed, even when there is no conection. 
 
 ### Summary
 
