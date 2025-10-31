@@ -119,6 +119,7 @@ Hive box voice_cache storing { type: string, text: string, timestamp: int }
 ### Enhacements sprint 2:
 ### Business questions and analytic pipeline:
 ### Multithreading - concurrency: 
+In general we will made use of the Concurrence Design Patter fon Android using Kotlin: 
 ```kotlin
 class MyViewModel : ViewModel(){
   fun corutineFun(){
@@ -130,10 +131,14 @@ class MyViewModel : ViewModel(){
   
   suspend fun suspendFun() = withContext(Dispatchers.<type>) {
     // <type> can be Main, IO or Default
-    ...
+    ..
   }
 }
 ```
+
+#### Functionalities: 
+
+
 ### Local storage
 ### Eventual connectivity
 ### Caching
