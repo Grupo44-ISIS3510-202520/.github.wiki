@@ -145,6 +145,7 @@ class MyViewModel : ViewModel(){
 <li>Protocols:  </li>
 <li>Courses: </li>
 <li>Profile: </li>
+<li>CPR: </li>
 </ul>
 </details>
 
@@ -158,6 +159,7 @@ class MyViewModel : ViewModel(){
 <li>Protocols:  </li>
 <li>Courses: </li>
 <li>Profile: </li>
+<li>CPR: </li>
 </ul>
 </details>
 
@@ -172,6 +174,7 @@ class MyViewModel : ViewModel(){
 <li>Protocols:  </li>
 <li>Courses: </li>
 <li>Profile: </li>
+<li>CPR: </li>
 </ul>
 </details>
 
@@ -185,6 +188,7 @@ class MyViewModel : ViewModel(){
 <li>Protocols:  </li>
 <li>Courses: </li>
 <li>Profile: </li>
+<li>CPR: </li>
 </ul>
 </details>
 
