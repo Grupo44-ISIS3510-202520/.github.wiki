@@ -24,6 +24,7 @@ We made the necessary adjustments based on Mario's feedback:
 * Portait mode only (DeviceOrientation.portraitUp)
 
 [Enhancements flutter wiki github](https://github.com/Grupo44-ISIS3510-202520/.github/wiki/SPRINT-2%3A-Improvements-flutter)
+
 [Enhancements kotlin wiki github](https://github.com/Grupo44-ISIS3510-202520/.github/wiki/SPRINT-2%3A-Improvements-kotlin)
 
 ### Implemented Features sprint 2:
