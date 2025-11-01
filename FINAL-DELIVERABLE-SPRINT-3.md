@@ -1,6 +1,6 @@
 # Final deliverable sprint 3
 
-This is the final deliverable for sprint 3. It begins with the **Enhancements from Sprint 2**, which include separate sections for Flutter and Kotlin, detailing the improvements made during the last few weeks. The main focus is on the **Final Deliverable for Sprint 3**, presented in two parts (Flutter and Kotlin) each covering the same key aspects: Implemented Features, Multithreading - concurrency, Local storage, Caching, and Summary of the implemented features. At the end of the page, the **video on ethics** is included to reflect on the ethical considerations addressed during sprint 3.
+This is the final deliverable for sprint 3. It begins with the **Enhancements from Sprint 2**, which include separate sections for Flutter and Kotlin, detailing the improvements made during the last few weeks. The main focus is on the **Final Deliverable for Sprint 3**, presented in two parts (Flutter and Kotlin) each covering: Implemented Features, Multithreading - concurrency, Local storage, Caching, and Summary of the implemented features. At the end of the wiki, the **video on ethics** is included to reflect on the ethical considerations addressed during sprint 3.
 
 
 ## Table of Contents 
