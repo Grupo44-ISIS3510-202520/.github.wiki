@@ -60,30 +60,19 @@ flowchart TD
 
     subgraph A["Firestore (Firebase)"]
         F1["posts_raw_changelog collection"]
-        F2["JSON documents with fields:
-        • uid
-        • createdAt
-        • latitude / longitude
-        • placeTime
-        • description
-        • type
-        • isFollowUp"]
+        F2["JSON documents with fields:"]
         F1 --> F2
     end
 
     subgraph B["BigQuery (Data Warehouse)"]
-        B1["Dataset: g44-moviles.firestore_export"]
+        B1["Dataset: g44-moviles-new.firestore_export"]
         B2["Raw Table: posts_raw_changelog"]
-        B3["View: reports_clean"]
+        B3["View: depends on the Firestore collection"]
         B4["Data transformations:
         • Parse JSON fields
         • Convert UTC → America/Bogota
         • Create columns:
-          - date_emergency
-          - hour_emergency_label
-          - day_of_week
-          - geolocation (lat,long or place)
-        • Flag used_current_location"]
+          - depends on the Firestore document"]
         B1 --> B2 --> B3 --> B4
     end
 
@@ -91,9 +80,7 @@ flowchart TD
         C1["Connected via:
         Extensions → BigQuery → Connect to BigQuery"]
         C2["Visual charts:
-        • Emergencies by time/day
-        • Map of locations (GeoChart)
-        • Type of emergencies"]
+        • depends on the BQ"]
         C3["Auto refresh: Daily"]
         C1 --> C2 --> C3
     end
