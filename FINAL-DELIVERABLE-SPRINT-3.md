@@ -426,10 +426,10 @@ All read/write operations run on the IO dispatcher, ensuring the UI thread stays
 <li>Generic fallback</li>
 <li>Firebase</li>
 </ol>
-<details>
-#### Protocols Caching using okHttp y DispatcherIO
+Protocols Caching using okHttp y DispatcherIO
 
 ```kotlin
+
 @Singleton
 class CachedFileDownloader @Inject constructor(
   @ApplicationContext private val context: Context,
@@ -457,6 +457,8 @@ class CachedFileDownloader @Inject constructor(
 }
 
 ```
+<details>
+
 <summary>Functionalities: </summary>
 <ul>
 <li>Reports: Will use cache to store localy the images and audios before upload them to external storage, or to store the localy when an eventual connectivity scenario happens.
