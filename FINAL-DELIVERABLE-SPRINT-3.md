@@ -403,6 +403,38 @@ class MyViewModel : ViewModel(){
 
 
 
+
+Map ViewModel (IO + Main + async/await)
+
+```kotlin
+@HiltViewModel
+class MapViewModel @Inject constructor(
+  private val campusRepo: CampusRepo,
+  private val presenceRepo: PresenceRepo
+) : ViewModel() {
+
+  data class MapState(
+    val campusPolygon: List<LatLng>? = null,
+    val markers: List<MapMarker> = emptyList()
+  )
+  private val _mapState = MutableStateFlow(MapState())
+  val mapState: StateFlow<MapState> = _mapState.asStateFlow()
+
+  fun loadMapData() = viewModelScope.launch {
+    try {
+      val polygonDef = async(Dispatchers.IO) { campusRepo.loadPolygon() }
+      val markersDef = async(Dispatchers.IO) { presenceRepo.loadRecentMarkers() }
+      val (polygon, markers) = awaitAll(polygonDef, markersDef)
+      _mapState.value = MapState(polygon as List<LatLng>, markers as List<MapMarker>)
+    } catch (_: Exception) {
+      
+    }
+  }
+}
+```
+
+
+
 ### Local storage
 #### Shared Preferences
 ```kotlin
@@ -506,6 +538,34 @@ All read/write operations run on the IO dispatcher, ensuring the UI thread stays
 </ul>
 </details>
 
+#### Tokens — EncryptedSharedPreferences
+```kotlin
+@Singleton
+class TokenStore @Inject constructor(@ApplicationContext ctx: Context) {
+  private val masterKey = MasterKey.Builder(ctx)
+    .setKeyScheme(MasterKey.KeyScheme.AES256_GCM).build()
+
+  private val prefs = EncryptedSharedPreferences.create(
+    ctx,
+    "secure_tokens",
+    masterKey,
+    EncryptedSharedPreferences.PrefKeyEncryptionScheme.AES256_SIV,
+    EncryptedSharedPreferences.PrefValueEncryptionScheme.AES256_GCM
+  )
+
+  fun token(): String? = prefs.getString("access_token", null)
+
+  fun saveToken(newToken: String) {
+    prefs.edit().putString("access_token", newToken).apply()
+  }
+
+  fun tryRefresh(): Boolean {
+    val refreshed = false 
+    if (refreshed) saveToken("new_access_token")
+    return refreshed
+  }
+}
+```
 
 ### Eventual connectivity
 <ol>
@@ -627,11 +687,11 @@ class CachedFileDownloader @Inject constructor(
 | Check interactions with protocols and alerts while offline | Eventual connectivity | Ivan Avila |
 | HTTP cache for protocols | Eventual connectivity | Ivan Avila |
 | Store version protocols to check updates | local storage | Ivan Avila |
-| Fan-out load (polygon + markers in parallel) | Multithreading | Mario |
-| Count fetch IO→Main with cache fallback | Multithreading | Mario |
-| Room (markers cache + presence outbox) | Local storage | Mario |
-| OkHttp HTTP cache (60s TTL) | Caching | Mario |
-| Coil image cache (avatar) | Caching | Mario |
+| Fan‑out map load with coroutines | Multithreading | Mario |
+| Count fetch IO into Main with cache fallback | Multithreading | Mario |
+| Room markers + outbox | Local storage | Mario |
+| DataStore (last count of available brigadists) | Local storage | Mario |
+| OkHttp HTTP cache + Coil + LRU | Caching | Mario |
 
 
 
