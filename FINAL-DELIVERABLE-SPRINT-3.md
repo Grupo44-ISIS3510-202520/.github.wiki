@@ -9,22 +9,7 @@ We made the necessary adjustments based on Mario's feedback:
 
 [Enhancements flutter wiki github](https://github.com/Grupo44-ISIS3510-202520/.github/wiki/SPRINT-2%3A-Improvements-flutter)
 
-## Business questions and analytic pipeline:
-
-## Jenifer:
-the pipeline is explained in the enhacements [flutter wiki sprint 2 enhacements](https://github.com/Grupo44-ISIS3510-202520/.github/wiki/SPRINT-2%3A-Improvements-flutter). The process is to load the data from firestore to bigquery, then is consumed by google spreadsheets.
-
-Type 4: Benefits from data – 1 question
-*What are the most common times when emergencies occur? Makes easiest the task of assign brigade members and resources in critical moments.
-* What are the most common places where emergencies occur? Helps to identify geographical patterns that are useful to planificate and prevent.
-
-Type 3: New feature validation
-*How often do users use the use current location button?
-
-<img width="639" height="799" alt="image" src="https://github.com/user-attachments/assets/7b34595a-a55a-4255-9351-645e51c89194" />
-
-# SPRINT 2 
-## Implemented Features
+### Implemented Features sprint 2:
 * One tap emergency button: to phone #0000
 * Manuals and checklists to do in different cases
 * Guides for CPR
@@ -39,7 +24,86 @@ Type 3: New feature validation
 * sensors: gps, autobright
 * cas: gps, autobright
 
-# SPRINT 3 
+# SPRINT 3
+## Business questions and analytic pipeline:
+
+The pipeline is explained in the enhacements [wiki sprint 2 enhacements](https://github.com/Grupo44-ISIS3510-202520/.github/wiki/SPRINT-2%3A-Improvements-flutter). The process is to load the data from firestore to bigquery, then is consumed by google spreadsheets.
+
+For this sprint we follow the same pipeline as sprint 2:
+
+```mermaid
+flowchart TD
+
+    subgraph A["Firestore (Firebase)"]
+        F1["posts_raw_changelog collection"]
+        F2["JSON documents with fields:
+        • uid
+        • createdAt
+        • latitude / longitude
+        • placeTime
+        • description
+        • type
+        • isFollowUp"]
+        F1 --> F2
+    end
+
+    subgraph B["BigQuery (Data Warehouse)"]
+        B1["Dataset: g44-moviles.firestore_export"]
+        B2["Raw Table: posts_raw_changelog"]
+        B3["View: reports_clean"]
+        B4["Data transformations:
+        • Parse JSON fields
+        • Convert UTC → America/Bogota
+        • Create columns:
+          - date_emergency
+          - hour_emergency_label
+          - day_of_week
+          - geolocation (lat,long or place)
+        • Flag used_current_location"]
+        B1 --> B2 --> B3 --> B4
+    end
+
+    subgraph C["Google Sheets (Dashboard)"]
+        C1["Connected via:
+        Extensions → BigQuery → Connect to BigQuery"]
+        C2["Visual charts:
+        • Emergencies by time/day
+        • Map of locations (GeoChart)
+        • Type of emergencies"]
+        C3["Auto refresh: Daily"]
+        C1 --> C2 --> C3
+    end
+
+    A -->|Daily export| B
+    B -->|View auto-updates daily| C
+```` 
+
+Some of the questions that were previously done in sprint 2 are:
+
+Type 4: Benefits from data – 1 question
+* What are the most common times when emergencies occur? Makes easiest the task of assign brigade members and resources in critical moments.
+* What are the most common places where emergencies occur? Helps to identify geographical patterns that are useful to planificate and prevent.
+
+Type 3: New feature validation
+* How often do users use the use current location button?
+
+<img width="639" height="799" alt="image" src="https://github.com/user-attachments/assets/7b34595a-a55a-4255-9351-645e51c89194" />
+ 
+For the sprint 3, the questions that we have done are:
+
+### Implemented Business Questions sprint 3
+
+| # | Question | Type | Rationale| Responsible |
+|-- | -- | -- | --| --|
+|7 | How long does it take for brigade members to receive and acknowledge an emergency alert? | Type 1 – App telemetry | Measures the effectiveness and delay of real-time notifications during emergencies, ensuring faster coordination between users and brigade members.| Maria Luisa |
+|8 | How often do users access emergency protocols or contacts in offline mode? | Type 3 – New feature validation | Validates if offline mode is actually useful during connectivity loss and ensures critical data is reachable.| Ivan |
+|9 | What percentage of users open the courses leaderboard when it is uploaded every week? | Type 1 – App telemetry | Measures how relevant and how interested are the users in comparing their performance and being more competitive.| Karen |
+|10 | How many users access the “How to use extinguisher” or other safety tutorials during drills or emergencies? | Type 3 – New feature validation | Measures engagement and effectiveness of interactive learning materials in real situations.|Mario|
+|11 | How many times do users access the CPR module? | Type 3 – Feature validation | It is important to know and understand the impact of the feature on the brigade, this will help us identify opportunities to improve or clean up unused features. | David |
+|12 | How many emergency logs or feedback reports are submitted after drills or real emergencies? | Type 2 – User experience improvement | Tracks continuous improvement culture by measuring participation and feedback submission rates after incidents.| Jenn|
+
+
+# Flutter
 ## Implemented Features
 * One tap emergency button
 <img width="367" height="276" alt="image" src="https://github.com/user-attachments/assets/5025126f-50f0-47e5-8dee-024700c7430a" />
@@ -59,24 +123,14 @@ Type 3: New feature validation
 
 * Connectivity stategies for emergency report, auth, register, profile, protocols, training, smart feature
 
--> the banner appears when you are offline
+-> the banner appears when you are offline in any of the screens
+
 <img width="381" height="347" alt="image" src="https://github.com/user-attachments/assets/9e1489cb-1582-48be-ab1c-85ac3f0e089a" />
 
 * Local storage: leaderboard, protocols, profile
 * Caching: open ai responses, emergency reports, leaderboard
 * Multithreading: open ai requests, trainings load
-## Implemented Business Questions
 
-| # | Question | Type | Rationale| Responsible |
-|-- | -- | -- | --| --|
-|7 | How long does it take for brigade members to receive and acknowledge an emergency alert? | Type 1 – App telemetry | Measures the effectiveness and delay of real-time notifications during emergencies, ensuring faster coordination between users and brigade members.| Maria Luisa |
-|8 | How often do users access emergency protocols or contacts in offline mode? | Type 3 – New feature validation | Validates if offline mode is actually useful during connectivity loss and ensures critical data is reachable.| Ivan |
-|9 | What percentage of users open the courses leaderboard when it is uploaded every week? | Type 1 – App telemetry | Measures how relevant and how interested are the users in comparing their performance and being more competitive.| Karen |
-|10 | How many users access the “How to use extinguisher” or other safety tutorials during drills or emergencies? | Type 3 – New feature validation | Measures engagement and effectiveness of interactive learning materials in real situations.|Mario|
-|11 | How many times do users access the CPR module? | Type 3 – Feature validation | It is important to know and understand the impact of the feature on the brigade, this will help us identify opportunities to improve or clean up unused features. | David |
-|12 | How many emergency logs or feedback reports are submitted after drills or real emergencies? | Type 2 – User experience improvement | Tracks continuous improvement culture by measuring participation and feedback submission rates after incidents.| Jenn|
-
-## Flutter
 
 ### Multithreading - concurrency
 
