@@ -164,6 +164,51 @@ send emergency reports asynchronously so the user doesn’t wait (with an isolat
 ### Local storage
 * Emergency report local saving
 allow offline report submission (it's also related to connectivity).
+When the user submits a report:
+
+* If online, save directly to Firestore and return the generated ID.
+* If offline, save the report locally (Hive box) under a “pending queue”.
+* Later, when the device reconnects, automatically push the pending items to Firestore.
+
+``` dart
+class ReportLocalDao {
+  static const _box = 'pending_reports';
+
+  Future<void> init() async {
+    if (!Hive.isBoxOpen(_box)) {
+      await Hive.openBox<Map>(_box);
+    }
+  }
+
+  Future<void> savePending(ReportModel model) async {
+    final box = Hive.box<Map>(_box);
+    final key = model.id.toString();
+    await box.put(key, {
+      'id': model.id,
+      ...model.toJson(),
+      'createdAtMs': model.createdAtMs,
+    });
+  }
+
+  Future<List<ReportModel>> listPending() async {
+    final box = Hive.box<Map>(_box);
+    return box.values
+        .map(
+          (m) => ReportModel.fromJson(
+            Map<String, dynamic>.from(m),
+            id: (m['id'] as num).toInt(),
+          ),
+        )
+        .toList();
+  }
+```
+The methods with Hive overall help to:
+1.fetch all stored reports from Hive (listPending()).
+
+2. Uploads each one to Firestore via ReportFirestoreDao.set(report).
+
+3. Removes the successfully synced items from Hive.
+
 
 * The app uses SharedPreferences to store the last version of the protocol PDFs seen by the user, so that it may compare the last viewed version with the last version of the PDF in FireStore, so that when the protocols are updated, the user is notfied accordingly through the "NEW" badge. 
 
@@ -173,6 +218,50 @@ allow offline report submission (it's also related to connectivity).
 ### Eventual connectivity
 * Offline first emergency reports
 send locally saved reports once network returns.
+
+When the user goes offline, connectivity changes, then the a banner shows: “Hey Uniandino, you’re offline”. In the view whe show the OfflineBanner widget only when vm.offline is true.
+
+``` dart
+...
+body: Column(
+            children: [
+              if (vm.offline) const OfflineBanner(),
+              Expanded(
+                child: SafeArea(
+...
+```
+The offline is changed through the viewmodel (connectivity subscription, and update on changes). It's connected to the functionality of the storage strategy of hive. The banner it's a message with a yellow background:
+
+``` dart
+class OfflineBanner extends StatelessWidget {
+  final String message;
+
+  const OfflineBanner({
+    super.key,
+    this.message = "Hey Uniandino, you’re offline! Reconnect to get all features back.",
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return const Padding(
+      padding: EdgeInsets.only(bottom: 12),
+      child: Card(
+        color: Color(0xFFFFF3CD),
+        elevation: 0,
+        margin: EdgeInsets.zero,
+        child: Padding(
+          padding: EdgeInsets.all(16),
+          child: Text(
+            "Hey Uniandino, you’re offline! Reconnect to get all features back.",
+            style: TextStyle(color: Color(0xFF856404)),
+          ),
+        ),
+      ),
+    );
+  }
+}
+```
+
 
 * Voice fallback: 
 maintain smart voice feedback even without connectivity.
