@@ -5,18 +5,18 @@ This is the final deliverable for sprint 3. It begins with the **Enhancements fr
 
 ## Table of Contents 
 - [Enhacements sprint 2](#Enhacements-sprint-2)
-- [Final deliverable sprint 3: Flutter](#Flutter)
+- [Final deliverable sprint 3: Flutter](#1Flutter)
    - [Implemented Features](#Implemented-Features)
    - [Multithreading - concurrency](#Multithreading---concurrency)
    - [Local storage](#Local-storage)
    - [Caching](#Caching)
    - [Summary](#Summary)
-- [Final deliverable sprint 3: Kotlin](#Kotlin)
-   - [Implemented Features](#Implemented-Features)
-   - [Multithreading - concurrency](#Multithreading---concurrency)
-   - [Local storage](#Local-storage)
-   - [Caching](#Caching)
-   - [Summary](#Summary)
+- [Final deliverable sprint 3: Kotlin](#2Kotlin)
+   - [Implemented Features](#Implemented-Features-1)
+   - [Multithreading - concurrency](#Multithreading---concurrency-1)
+   - [Local storage](#Local-storage-1)
+   - [Caching](#Caching-1)
+   - [Summary](#Summary-1)
 - [Ethics video](#Ethics-video)
  
 
@@ -127,7 +127,7 @@ For the sprint 3, the questions that we have done are:
 |12 | How many emergency logs or feedback reports are submitted after drills or real emergencies? | Type 2 – User experience improvement | Tracks continuous improvement culture by measuring participation and feedback submission rates after incidents.| Jenn|
 
 
-# Flutter
+# 1.Flutter
 ## Implemented Features
 * One tap emergency button
 <img width="367" height="276" alt="image" src="https://github.com/user-attachments/assets/5025126f-50f0-47e5-8dee-024700c7430a" />
@@ -239,7 +239,7 @@ Hive box voice_cache storing { type: string, text: string, timestamp: int }
 
 ***
 
-## Kotlin:
+## 2.Kotlin:
 ### Enhacements sprint 2:
 ### Business questions and analytic pipeline:
 ### Multithreading - concurrency: 
