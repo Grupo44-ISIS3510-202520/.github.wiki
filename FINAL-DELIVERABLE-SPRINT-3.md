@@ -224,6 +224,8 @@ Hive box voice_cache storing { type: string, text: string, timestamp: int }
 | Protocol PDFs available offline + Fallback | Eventual connectivity | Maria Luisa |
 | Cache last OpenAI response | Caching | Jenn |
 | Protocol PDFs stored in cache | Caching | Maria Luisa |
+| Trainings info (title, description and progress) stored in cache | Caching | Karen |
+
 
 
 ***
