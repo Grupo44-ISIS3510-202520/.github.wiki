@@ -323,13 +323,28 @@ fun isExternalStorageReadable(): Boolean {
 <details>
 <summary>Functionalities: </summary>
 <ul>
-<li>Reports: This feature will use local storage (for files) to save photos and audios, or even the reports, when the data cannot be upload during eventual connectivity scenarios.</li>
+<li>Reports: This feature will use local storage (for files) to save photos and audios, or even the reports, when the data cannot be upload during eventual connectivity scenarios.
+<center>
+
+<img width="316" height="140" alt="image" src="https://github.com/user-attachments/assets/ba2473f9-8c66-4e13-b3fb-165f07b4eb85" />
+<img width="315" height="180" alt="image" src="https://github.com/user-attachments/assets/f6e1fc26-81a2-4741-926a-4aa659cbe63b" />
+
+</center>
+</li>
 <li>Calls: This feature will use local storage (shared preferences) to save data related with the telemetry during eventual connectivity scenarios. </li>
 <li>Alerts: </li>
 <li>Protocols:  </li>
 <li>Courses: </li>
 <li>Profile: </li>
-<li>CPR: This feature will use local storage (shared preferences) to save data related with the telemetry during eventual connectivity scenarios. </li>
+<li>CPR: This feature will use local storage (shared preferences) to save data related with the telemetry during eventual connectivity scenarios.
+<center>
+
+<img width="322" height="333" alt="image" src="https://github.com/user-attachments/assets/db2146d7-7829-46f8-9689-ee4832c5977a" />
+<img width="322" height="333" alt="image" src="https://github.com/user-attachments/assets/f7241610-1874-4657-8008-6824f89d358a" />
+
+
+</center>
+</li>
 </ul>
 </details>
 
@@ -347,12 +362,32 @@ fun isExternalStorageReadable(): Boolean {
 <summary>Functionalities: </summary>
 <ul>
 <li>Reports: The reports, photos and audios will be save locally when the device is not connected to internet. Then, when it gets connected again, the data will be upload. There will be some indicators that will inform the user that the reports and all related with them will be save locally until obtain connection again with messages and visual indicators. </li>
+<center>
+
+<img width="309" height="509" alt="image" src="https://github.com/user-attachments/assets/b5747268-e675-4547-ac6c-02a181db0581" />
+<img width="309" height="509" alt="image" src="https://github.com/user-attachments/assets/9a52d21d-f076-46cd-a994-f89f831644ce" />
+
+</center>
+
 <li>Calls: This feature will be working based on the user connectivity. If the user is connected then it will decide using the locations to determine if the number to call will be the university emergency or the national number. If the user is not connected, then the number used by default will be the university emergency. </li>
+<center>
+
+<img width="313" height="307" alt="image" src="https://github.com/user-attachments/assets/d1539b18-632f-4b1c-ba15-8bbc0d64d24c" />
+<img width="318" height="208" alt="image" src="https://github.com/user-attachments/assets/1c1b0487-8ca8-47da-af98-c9b0f16112bb" />
+
+
+</center>
 <li>Alerts: </li>
 <li>Protocols:  </li>
 <li>Courses: </li>
 <li>Profile: </li>
 <li>CPR: This is a smart feature. Then, it will consume an external API of OpenAI to obtain the instructions and the way of act while a situation that could require the assistance. But, if the used doesn't have connection then it will be used a setted assistance, so the feature could be used even in cases of eventual connectivity. </li>
+<center>
+
+<img width="322" height="316" alt="image" src="https://github.com/user-attachments/assets/76883166-88d9-42a6-8ef6-b2ada9dcdaa6" />
+<img width="322" height="316" alt="image" src="https://github.com/user-attachments/assets/42e08fd7-9277-4a43-a64e-83c92e1eb9ee" />
+
+</center>
 </ul>
 </details>
 
@@ -369,7 +404,14 @@ fun isExternalStorageReadable(): Boolean {
 <details>
 <summary>Functionalities: </summary>
 <ul>
-<li>Reports: Will use cache to store localy the images and audios before upload them to external storage, or to store the localy when an eventual connectivity scenario happens.</li>
+<li>Reports: Will use cache to store localy the images and audios before upload them to external storage, or to store the localy when an eventual connectivity scenario happens.
+</li>
+<center>
+
+<img width="313" height="133" alt="image" src="https://github.com/user-attachments/assets/8bfa9014-8ec1-47f5-8073-f123b5f22afd" />
+<img width="313" height="133" alt="image" src="https://github.com/user-attachments/assets/f7d6fa76-6af9-4f14-a9c3-8a39010a2213" />
+
+</center>
 <li>Calls: This feature will be not usign cache.</li>
 <li>Alerts: </li>
 <li>Protocols:  </li>
