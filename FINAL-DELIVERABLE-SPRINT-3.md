@@ -1,6 +1,6 @@
 # Final deliverable sprint 3
 
-This is the final deliverable for sprint 3. It begins with the **Enhancements from Sprint 2**, which include separate sections for Flutter and Kotlin, detailing the improvements made during the last few weeks. The main focus is on the **Final Deliverable for Sprint 3**, presented in two parts (Flutter and Kotlin) each covering: Implemented Features, Multithreading - concurrency, Local storage, Caching, and Summary of the implemented features. At the end of the wiki, the **video on ethics** is included to reflect on the ethical considerations addressed during sprint 3.
+This is the final deliverable for sprint 3. It begins with the **Enhancements from Sprint 2**, which include separate sections for Flutter and Kotlin, detailing the improvements made during the last few weeks. The main focus is on the **Final Deliverable for Sprint 3**, presented in two parts (Flutter and Kotlin) each covering: Implemented Features, Multithreading - concurrency, Local storage, Caching, and Summary of the implemented features. This section also includes the download links for the *firebase links APKs of both versions*. At the end of the wiki, the **video on ethics** is included to reflect on the ethical considerations addressed during sprint 3.
 
 
 ## Table of Contents 
@@ -115,6 +115,8 @@ For the sprint 3, the questions that we have done are:
 
 
 # 1.Flutter
+https://appdistribution.firebase.dev/i/b5073ac68d248f10
+
 ## Implemented Features
 * One tap emergency button
 <img width="367" height="276" alt="image" src="https://github.com/user-attachments/assets/5025126f-50f0-47e5-8dee-024700c7430a" />
@@ -227,6 +229,8 @@ Hive box voice_cache storing { type: string, text: string, timestamp: int }
 ***
 
 ## 2.Kotlin:
+https://appdistribution.firebase.dev/i/b5073ac68d248f10
+
 ### Enhacements sprint 2:
 ### Business questions and analytic pipeline:
 ### Multithreading - concurrency: 
