@@ -385,6 +385,7 @@ All read/write operations run on the IO dispatcher, ensuring the UI thread stays
 <li>Cached on network response</li>
 <li>Cache then network</li>
 <li>Generic fallback</li>
+<li>Eventual Connectivity Logging</li>
 </ol>
 <details>
 <summary>Functionalities: </summary>
