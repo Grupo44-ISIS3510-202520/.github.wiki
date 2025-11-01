@@ -109,7 +109,7 @@ For the sprint 3, the questions that we have done are:
 |7 | How long does it take for brigade members to receive and acknowledge an emergency alert? | Type 1 – App telemetry | Measures the effectiveness and delay of real-time notifications during emergencies, ensuring faster coordination between users and brigade members.| Maria Luisa |
 |8 | How often do users access emergency protocols or alerts in offline mode? | Type 3 – New feature validation | Validates if offline mode is actually useful during connectivity loss and ensures critical data is reachable.| Ivan |
 |9 | What percentage of users open the courses leaderboard when it is uploaded every week? | Type 1 – App telemetry | Measures how relevant and how interested are the users in comparing their performance and being more competitive.| Karen |
-|10 | How many users access the “How to use extinguisher” or other safety tutorials during drills or emergencies? | Type 3 – New feature validation | Measures engagement and effectiveness of interactive learning materials in real situations.|Mario|
+|10 | How many users use the “Brigadist on campus" per week? | Type 3 – Feature validation | Measures engagement and effectiveness of the feature.|Mario|
 |11 | How many times do users access the CPR module? | Type 3 – Feature validation | It is important to know and understand the impact of the feature on the brigade, this will help us identify opportunities to improve or clean up unused features. | David |
 |12 | How many emergency logs or feedback reports are submitted after drills or real emergencies? | Type 2 – User experience improvement | Tracks continuous improvement culture by measuring participation and feedback submission rates after incidents.| Jenn|
 
