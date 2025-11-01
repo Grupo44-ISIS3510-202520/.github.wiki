@@ -403,8 +403,11 @@ All read/write operations run on the IO dispatcher, ensuring the UI thread stays
 <img width="318" height="208" alt="image" src="https://github.com/user-attachments/assets/1c1b0487-8ca8-47da-af98-c9b0f16112bb" />
 
 </center>
-<li>Alerts: </li>
-<li>Protocols:  </li>
+
+<li>Protocols and Alerts: This component implements an eventual connectivity strategy by logging all user interactions —such as accessing protocols or alerts— When the device is offline, events like protocol_access or alert_access are still captured locally by Firebase Analytics and automatically synchronized once connectivity is restored. This ensures that user behavior data remains consistent and complete even under intermittent network conditions, providing reliable offline tracking and analytics continuity. </li>
+<img width="788" height="377" alt="image" src="https://github.com/user-attachments/assets/8562b2aa-2d18-495f-b821-0946d2b47959" />
+
+
 <li>Courses: </li>
 <li>Profile: </li>
 <li>CPR: This is a smart feature. Then, it will consume an external API of OpenAI to obtain the instructions and the way of act while a situation that could require the assistance. But, if the used doesn't have connection then it will be used a setted assistance, so the feature could be used even in cases of eventual connectivity. </li>
