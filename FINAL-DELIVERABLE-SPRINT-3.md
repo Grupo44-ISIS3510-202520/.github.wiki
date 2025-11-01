@@ -141,9 +141,23 @@ https://appdistribution.firebase.dev/i/b5073ac68d248f10
 <img width="381" height="347" alt="image" src="https://github.com/user-attachments/assets/9e1489cb-1582-48be-ab1c-85ac3f0e089a" />
 
 * Local storage: leaderboard, protocols, profile
+<img width="432" height="235" alt="image" src="https://github.com/user-attachments/assets/bd0557d5-0400-430f-84b4-239198b77de8" />
+
+---
+
+<img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/2ca49c3b-acd3-4d67-b3bd-f386dcb22663" />
+
+
 * Caching: open ai responses, emergency reports, leaderboard
+
+<img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/4af09c5d-1b7b-413e-8414-eef790ec4de4" />
+
+
+
 * Multithreading: open ai requests, trainings load
 
+1. when you press the voice instructions an isolate is used:
+<img width="438" height="201" alt="image" src="https://github.com/user-attachments/assets/2f93df13-a2ae-428c-97e9-025155d72c5b" />
 
 ### Multithreading - concurrency
 
