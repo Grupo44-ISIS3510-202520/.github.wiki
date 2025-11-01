@@ -147,28 +147,36 @@ https://appdistribution.firebase.dev/i/b5073ac68d248f10
 
 ### Multithreading - concurrency
 
-* Voice feature using Isolate for OpenAI and TTS 
+* **Voice feature using Isolate for OpenAI and TTS**
 When the user presses “Voice instructions,” Isolate is used to handle the heavy OpenAI API call and text processing.
 ``` dart
+ final receivePort = ReceivePort();
+ final apiKey = dotenv.env['OPENAI_API_KEY'] ?? '';
+ final typeName = type.isEmpty ? 'Emergency' : type;
+
  await Isolate.spawn(
         openAIIsolateEntry,
         OpenAIIsolateMessage(receivePort.sendPort, typeName, apiKey),
       );
 ```
 
-* Emergency report saving (background)
+Isolate.spawn(entry, message) creates a new isolate that executes entry with message. 
+
+We use ReceivePort in the UI to wait for the result: await receivePort.first. When the worker finishes, it performs sendPort.send(text) and then terminates.
+
+* **Emergency report saving (background)**
 send emergency reports asynchronously so the user doesn’t wait (with an isolate).
 
-* PDF rendering will be done through Isolate, to optimize perfrmance and avoid blocking the main thread
+* **PDF rendering will be done through Isolate, to optimize perfrmance and avoid blocking the main thread**
 
 ### Local storage
-* Emergency report local saving
+* **Emergency report local saving**
 allow offline report submission (it's also related to connectivity).
 When the user submits a report:
 
-* If online, save directly to Firestore and return the generated ID.
-* If offline, save the report locally (Hive box) under a “pending queue”.
-* Later, when the device reconnects, automatically push the pending items to Firestore.
+ - If online, save directly to Firestore and return the generated ID.
+ - If offline, save the report locally (Hive box) under a “pending queue”.
+ - Later, when the device reconnects, automatically push the pending items to Firestore.
 
 ``` dart
 class ReportLocalDao {
@@ -210,13 +218,14 @@ The methods with Hive overall help to:
 3. Removes the successfully synced items from Hive.
 
 
-* The app uses SharedPreferences to store the last version of the protocol PDFs seen by the user, so that it may compare the last viewed version with the last version of the PDF in FireStore, so that when the protocols are updated, the user is notfied accordingly through the "NEW" badge. 
+* **The app uses SharedPreferences to store the last version of the protocol PDFs seen by the user** , so that it may compare the last viewed version with the last version of the PDF in FireStore, so that when the protocols are updated, the user is notfied accordingly through the "NEW" badge. 
 
-* Profile screen and medals awarded storage to save a new medal locally.
+* **Profile screen and medals awarded storage to save a new medal locally.**
 
 
 ### Eventual connectivity
-* Offline first emergency reports
+* **Offline first emergency reports**
+
 send locally saved reports once network returns.
 
 When the user goes offline, connectivity changes, then the a banner shows: “Hey Uniandino, you’re offline”. In the view whe show the OfflineBanner widget only when vm.offline is true.
@@ -263,7 +272,7 @@ class OfflineBanner extends StatelessWidget {
 ```
 
 
-* Voice fallback: 
+* ** Voice fallback:** 
 maintain smart voice feedback even without connectivity.
 
 ``` dart
@@ -287,20 +296,22 @@ maintain smart voice feedback even without connectivity.
   }
 ```
 
-* auth retry
+Before spawning, we ask connectivity.isOnline(). If there is no Internet connection, we do not create the isolate. TTS plays the offline message and we exit via finally, ensuring that generatingVoice returns to false.
+
+* **auth retry**
 automatically retry login or registration if the network drops during authentication.
 
-* The protocol PDFs will be available offline through the use of the caching strategy. In case they aren't currently on the app's cache, the app will correctly display a non-conectivity message without causing an error. 
+* **The protocol PDFs will be available offline through the use of the caching strategy. In case they aren't currently on the app's cache, the app will correctly display a non-conectivity message without causing an error.** 
 
 
 ### Caching
 
-* Cache last OpenAI response: 
+* **Cache last OpenAI response:**
 Hive box voice_cache storing { type: string, text: string, timestamp: int }
 
-* The protocol PDFs can be stored on cache, so that they can be viewed, even when there is no conection. 
+* **The protocol PDFs can be stored on cache, so that they can be viewed, even when there is no conection.**
 
-* Cache for the trainings info: Hive box storing (id, title, subtitle, progress label and progress %)
+* **Cache for the trainings info: Hive box storing (id, title, subtitle, progress label and progress %)**
 
 ### Summary
 
