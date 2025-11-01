@@ -264,7 +264,7 @@ class MyViewModel : ViewModel(){
 <li>Reports: This feature will use multi-thread to upload the photos and audios of the reports while the user can continue using the app, avoiding to block the main thread. </li>
 <li>Calls: This feature will not be using multi-thread. This because it does not exist a reson why to do it, or not will be programmed by us, because actually while the user is making the call the app will be on background, so, it is a way of use multi-thread. </li>
 <li>Alerts: </li>
-<li>Protocols:  </li>
+<li>Protocols:This feature uses multi-threading to download and cache protocol files without blocking the main thread. While the user navigates through the app, network and file operations run in the background, improving responsiveness and allowing offline access. The asynchronous execution also handles version checks and cache updates concurrently.  </li>
 <li>Courses: </li>
 <li>Profile: </li>
 <li>CPR: This feature will use multi-threading, so assistance will work even if the user is not on the screen for this service. This is done to avoid possible interactive touches that could stop or affect assistance. </li>
@@ -426,6 +426,11 @@ fun isExternalStorageReadable(): Boolean {
 | Decide to call number | Eventual Connectivity | David Cepeda |
 | Save reports to upload after | Eventual Connectivity | David Cepeda |
 | Decide to use an external API for CPR | Eventual Connectivity | David Cepeda |
+| HTTP cache for protocols | Cache | Ivan Avila |
+| Check interactions with protocols and alerts while offline | Eventual connectivity | Ivan Avila |
+| HTTP cache for protocols | Eventual co | Ivan Avila |
+| Store version protocols to check updates | local storage | Ivan Avila |
+| Store version protocols to check updates | local storage | Ivan Avila |
 
 
 # Ethics-video
