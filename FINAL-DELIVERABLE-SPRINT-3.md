@@ -330,6 +330,10 @@ Hive box voice_cache storing { type: string, text: string, timestamp: int }
 | Protocol PDFs stored in cache | Caching | Maria Luisa |
 | Trainings info (title, description and progress) stored in cache | Caching | Karen |
 | Profile and medals stored in local storage | Caching | Karen |
+| Training progress updates when online | Eventual connectivity | Karen |
+| cached_network_image for images on the trainings  | Caching| Karen |
+| leaderboard updates using Isolate | Multithreading| Karen |
+| Avatar profile picture local saving | Local storage | Karen |
 
 
 
