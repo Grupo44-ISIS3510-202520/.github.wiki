@@ -427,6 +427,36 @@ All read/write operations run on the IO dispatcher, ensuring the UI thread stays
 <li>Firebase</li>
 </ol>
 <details>
+#### Protocols Caching using okHttp y DispatcherIO
+
+```kotlin
+@Singleton
+class CachedFileDownloader @Inject constructor(
+  @ApplicationContext private val context: Context,
+  private val okHttpClient: OkHttpClient
+) {
+  suspend fun downloadFile(url: String, fileName: String): Result<File> =
+    withContext(Dispatchers.IO) {
+      val file = File(context.cacheDir, fileName)
+      if (file.exists()) return@withContext Result.success(file)
+
+      val request = Request.Builder()
+        .url(url)
+        .cacheControl(CacheControl.FORCE_NETWORK)
+        .build()
+
+      val response = okHttpClient.newCall(request).execute()
+      if (!response.isSuccessful) return@withContext Result.failure(Exception("Download failed"))
+
+      response.body?.byteStream()?.use { input ->
+        FileOutputStream(file).use { output -> input.copyTo(output) }
+      }
+
+      Result.success(file)
+    }
+}
+
+```
 <summary>Functionalities: </summary>
 <ul>
 <li>Reports: Will use cache to store localy the images and audios before upload them to external storage, or to store the localy when an eventual connectivity scenario happens.
@@ -437,8 +467,7 @@ All read/write operations run on the IO dispatcher, ensuring the UI thread stays
 <img width="313" height="133" alt="image" src="https://github.com/user-attachments/assets/f7d6fa76-6af9-4f14-a9c3-8a39010a2213" />
 </center>
 <li>Calls: This feature will be not usign cache.</li>
-<li>Alerts: </li>
-<li>Protocols:  </li>
+<li>Protocols:This feature uses OkHttp and coroutines to handle protocol downloads efficiently. Files are first checked in local storage, and if not found, downloaded asynchronously from the network and cached for offline use. This approach reduces redundant requests, improves load times, and ensures a responsive user experience even with limited connectivity. </li>
 <li>Courses: </li>
 <li>Profile: </li>
 <li>CPR: This feature will use cache to save the most recently used assitance obtained by the external API to send it to evaluate if the answers are accurate.</li>
