@@ -167,6 +167,8 @@ allow offline report submission (it's also related to connectivity).
 
 * The app uses SharedPreferences to store the last version of the protocol PDFs seen by the user, so that it may compare the last viewed version with the last version of the PDF in FireStore, so that when the protocols are updated, the user is notfied accordingly through the "NEW" badge. 
 
+* Profile screen and medals awarded storage to save a new medal locally.
+
 
 ### Eventual connectivity
 * Offline first emergency reports
