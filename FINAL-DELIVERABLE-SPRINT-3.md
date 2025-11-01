@@ -229,6 +229,7 @@ Hive box voice_cache storing { type: string, text: string, timestamp: int }
 | Cache last OpenAI response | Caching | Jenn |
 | Protocol PDFs stored in cache | Caching | Maria Luisa |
 | Trainings info (title, description and progress) stored in cache | Caching | Karen |
+| Profile and medals stored in local storage | Caching | Karen |
 
 
 
