@@ -42,9 +42,29 @@ Type 3: New feature validation
 # SPRINT 3 
 ## Implemented Features
 * One tap emergency button
-* Manuals and checklists to do in different cases
-* Guides for CPR
+<img width="367" height="276" alt="image" src="https://github.com/user-attachments/assets/5025126f-50f0-47e5-8dee-024700c7430a" />
+
+* Manuals and checklists to do in different cases & Guides and protocols
+
+<img width="362" height="481" alt="image" src="https://github.com/user-attachments/assets/e3a13ef0-7075-4945-977a-caeaf989c34e" />
+
+
 * Emergency report
+<img width="361" height="800" alt="image" src="https://github.com/user-attachments/assets/2995d390-bf41-4cfc-a4d8-3202a81a3cf2" />
+
+
+* Enhacements for all the previous features
+
+<img width="378" height="410" alt="image" src="https://github.com/user-attachments/assets/d529c659-4b7b-4032-af9b-92223fd88632" />
+
+* Connectivity stategies for emergency report, auth, register, profile, protocols, training, smart feature
+
+-> the banner appears when you are offline
+<img width="381" height="347" alt="image" src="https://github.com/user-attachments/assets/9e1489cb-1582-48be-ab1c-85ac3f0e089a" />
+
+* Local storage: leaderboard, protocols, profile
+* Caching: open ai responses, emergency reports, leaderboard
+* Multithreading: open ai requests, trainings load
 ## Implemented Business Questions
 
 | # | Question | Type | Rationale| Responsible |
