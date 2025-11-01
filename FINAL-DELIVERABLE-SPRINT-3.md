@@ -209,6 +209,8 @@ Hive box voice_cache storing { type: string, text: string, timestamp: int }
 
 * The protocol PDFs can be stored on cache, so that they can be viewed, even when there is no conection. 
 
+* Cache for the trainings info: Hive box storing (id, title, subtitle, progress label and progress %)
+
 ### Summary
 
 | Feature | Category | Person |
