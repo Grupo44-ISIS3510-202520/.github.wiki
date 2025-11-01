@@ -248,4 +248,16 @@ Using the phones location, the user will be notified of the meeting point that's
 
 # Smart Feature:
 
+## Karen questions:
+
+
+How many people finish the courses? | Type 3 – New or updated features | Evaluates the effectiveness of the educational component of the app and measures user commitment to training, which is crucial for validating the learning features.
+-- | -- | --
+
+
+Process
+The user completes a training, their user gets awarded with a medal as soon as it is completed and also it is connected to firebase in a collection called user-trainings where the id is the user id and it stores the progress of that user on each of our available trainings, with a timestamp that appears when the training has been completed. Then, this process collects trainings completion data from Firestore, stores and transforms it in BigQuery, and finally visualizes it with charts and maps in Google Sheets so we can observe how many users have completed each training.
+
+<img width="643" height="412" alt="Screenshot 2025-11-01 at 3 43 12 AM" src="https://github.com/user-attachments/assets/60c7319a-450f-4411-b281-d226ba4b1517" />
+
 
