@@ -470,6 +470,9 @@ class CachedFileDownloader @Inject constructor(
 </center>
 <li>Calls: This feature will be not usign cache.</li>
 <li>Protocols:This feature uses OkHttp and coroutines to handle protocol downloads efficiently. Files are first checked in local storage, and if not found, downloaded asynchronously from the network and cached for offline use. This approach reduces redundant requests, improves load times, and ensures a responsive user experience even with limited connectivity. </li>
+
+<img width="688" height="277" alt="image" src="https://github.com/user-attachments/assets/b7f960c1-bb15-4075-8cb4-c02d8e0b5ea6" />
+
 <li>Courses: </li>
 <li>Profile: </li>
 <li>CPR: This feature will use cache to save the most recently used assitance obtained by the external API to send it to evaluate if the answers are accurate.</li>
