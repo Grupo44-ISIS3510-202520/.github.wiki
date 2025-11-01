@@ -240,6 +240,35 @@ https://appdistribution.firebase.dev/i/b5073ac68d248f10
 
 ### Enhacements sprint 2:
 ### Business questions and analytic pipeline:
+#### How often do users access emergency protocols or alerts in offline mode? - Type3
+The app uses Offline Event Logging through Firebase Analytics.
+When users access Protocols or Alerts, events are recorded even without internet connectivity.
+These events —such as protocol_access, alert_access, and connectivity_change— are stored locally and automatically synced when the device reconnects.
+
+```kotlin
+object AnalyticsLogger {
+  fun logProtocolAccess(id: String, title: String, isOffline: Boolean) {
+    val bundle = Bundle().apply {
+      putString("protocol_id", id)
+      putString("protocol_title", title)
+      putBoolean("is_offline", isOffline)
+      putLong("timestamp", System.currentTimeMillis())
+    }
+    Firebase.analytics.logEvent("protocol_access", bundle)
+  }
+
+  fun logConnectivityChange(isOnline: Boolean) {
+    val bundle = Bundle().apply {
+      putBoolean("is_online", isOnline)
+      Firebase.analytics.logEvent("connectivity_change", bundle)
+    }
+  }
+}
+
+```
+
+<img width="733" height="340" alt="image" src="https://github.com/user-attachments/assets/8145b9fc-a66f-4510-b853-be51afe5ca67" />
+
 ### Multithreading - concurrency: 
 In general we will made use of the Concurrence Design Patter fon Android using Kotlin: 
 ```kotlin
