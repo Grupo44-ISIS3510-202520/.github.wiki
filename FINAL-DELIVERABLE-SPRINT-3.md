@@ -488,9 +488,9 @@ class CachedFileDownloader @Inject constructor(
 | Decide to use an external API for CPR | Eventual Connectivity | David Cepeda |
 | HTTP cache for protocols | Cache | Ivan Avila |
 | Check interactions with protocols and alerts while offline | Eventual connectivity | Ivan Avila |
-| HTTP cache for protocols | Eventual co | Ivan Avila |
+| HTTP cache for protocols | Eventual connectivity | Ivan Avila |
 | Store version protocols to check updates | local storage | Ivan Avila |
-| Store version protocols to check updates | local storage | Ivan Avila |
+
 
 
 # Ethics-video
