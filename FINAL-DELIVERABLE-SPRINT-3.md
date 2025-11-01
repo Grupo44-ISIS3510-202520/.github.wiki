@@ -417,7 +417,13 @@ fun isExternalStorageReadable(): Boolean {
 
 | Feature | Category | Person |
 |----------|-----------|--------|
-||||
+| Upload photos and audios | Multi-thread | David Cepeda |
+| Save photos and audio locally | Local Storage | David Cepeda |
+| Take photos and record audios | Cache | David Cepeda |
+| Decide to call number | Eventual Connectivity | David Cepeda |
+| Save reports to upload after | Eventual Connectivity | David Cepeda |
+| Decide to use an external API for CPR | Eventual Connectivity | David Cepeda |
+
 
 # Ethics-video
 
