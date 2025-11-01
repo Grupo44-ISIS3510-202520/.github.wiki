@@ -309,6 +309,80 @@ automatically retry login or registration if the network drops during authentica
 * **Cache last OpenAI response:**
 Hive box voice_cache storing { type: string, text: string, timestamp: int }
 
+``` dart
+Future<String> getInstructionText({required String emergencyType}) async {
+    final box = await Hive.openBox<String>('ai_cache');
+    final key = emergencyType.toLowerCase().trim();
+
+    // check cache first
+    final cached = box.get(key);
+    if (cached != null) {
+      return cached;
+    }
+
+    if (_apiKey.isEmpty) {
+      throw Exception('missing OPENAI_API_KEY');
+    }
+
+    final res = await http.post(
+      Uri.parse(_endpoint),
+      headers: {
+        'Authorization': 'Bearer $_apiKey',
+        'Content-Type': 'application/json',
+      },
+      body: jsonEncode({
+        'model': _model,
+        'temperature': 0.2,
+        'messages': [
+          {
+            'role': 'system',
+            'content': 'You are a safety assistant. Give clear, short steps.',
+          },
+          {
+            'role': 'user',
+            'content':
+                'Give 2-4 numbered steps for emergency: "$emergencyType". Keep it concise.',
+          },
+        ],
+      }),
+    );
+
+    if (res.statusCode != 200) {
+      throw Exception('OpenAI ${res.statusCode}: ${res.body}');
+    }
+    final data = json.decode(res.body) as Map<String, dynamic>;
+
+    final text = (data['choices']?[0]?['message']?['content'] ?? '')
+        .toString()
+        .trim();
+
+    // cache result
+    await box.put(
+      key,
+      jsonEncode({
+        'text': text,
+        'timestamp': DateTime.now().millisecondsSinceEpoch,
+      }),
+    );
+    return text;
+  }
+```
+The app caches AI-generated voice instructions locally using Hive. If the same emergency type is requested again, the cached version is reused instead of calling the OpenAI API. This reduces network calls, improves performance, and ensures usability during intermittent connectivity (for now we only have a call for a generic emergency in the report emergency). It's also related to eventual connectivity, since there is an automatic resync of Hive and the responses of openai when network returns.
+
+To initiliaze hive we edit the main, to register the local store:
+``` dart
+await Hive.openBox<String>('ai_cache'); //register box for openai cache
+``` 
+
+And we also initilize in the worker of the thread because we are using an isolate. So we also initialize in the openai_isolate.dart
+
+``` dart
+Future<void> openAIIsolateEntry(OpenAIIsolateMessage message) async {
+    try {
+    Hive.init(message.appDocPath);
+  } catch ......
+``` 
+
 * **The protocol PDFs can be stored on cache, so that they can be viewed, even when there is no conection.**
 
 * **Cache for the trainings info: Hive box storing (id, title, subtitle, progress label and progress %)**
