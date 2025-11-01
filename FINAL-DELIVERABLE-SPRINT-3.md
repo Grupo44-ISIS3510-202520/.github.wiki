@@ -239,6 +239,7 @@ Hive box voice_cache storing { type: string, text: string, timestamp: int }
 https://appdistribution.firebase.dev/i/b5073ac68d248f10
 
 ### Enhacements sprint 2:
+#### Versioning for Bussines Question What has changed about the protocols since my last session? - Type 2
 ### Business questions and analytic pipeline:
 #### How often do users access emergency protocols or alerts in offline mode? - Type3
 The app uses Offline Event Logging through Firebase Analytics.
