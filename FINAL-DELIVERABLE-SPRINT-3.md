@@ -323,6 +323,35 @@ fun isExternalStorageReadable(): Boolean {
 }
 ```
 
+#### Protocols Versioning
+
+```kotlin
+@Singleton
+class ProtocolVersionDataStore @Inject constructor(
+  @ApplicationContext private val context: Context
+) {
+  private val dataStore = context.dataStore
+  private val gson = Gson()
+
+  // Save versions locally (async)
+  suspend fun saveLocalVersions(versions: Map<String, String>) = 
+    withContext(Dispatchers.IO) {
+      val json = gson.toJson(versions)
+      dataStore.edit { it[stringPreferencesKey("protocol_versions_map")] = json }
+    }
+
+  // Read saved versions (async)
+  suspend fun readLocalVersions(): Map<String, String> = 
+    withContext(Dispatchers.IO) {
+      val json = dataStore.data.map { it[stringPreferencesKey("protocol_versions_map")] }
+        .firstOrNull() ?: return@withContext emptyMap()
+      gson.fromJson(json, object : TypeToken<Map<String, String>>() {}.type)
+    }
+}
+
+
+```
+
 <details>
 <summary>Functionalities: </summary>
 <ul>
@@ -334,8 +363,8 @@ fun isExternalStorageReadable(): Boolean {
 </center>
 
 <li>Calls: This feature will use local storage (shared preferences) to save data related with the telemetry during eventual connectivity scenarios. </li>
-<li>Alerts: </li>
-<li>Protocols:  </li>
+<li>Protocols:  This module uses Kotlin coroutines and DataStore to manage protocol versions asynchronouslyhe UI thread stays free whil.
+All read/write operations run on the IO dispatcher, ensuring the UI thread stays free while versioning.</li>
 <li>Courses: </li>
 <li>Profile: </li>
 <li>CPR: This feature will use local storage (shared preferences) to save data related with the telemetry during eventual connectivity scenarios.
