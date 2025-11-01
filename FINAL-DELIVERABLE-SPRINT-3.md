@@ -527,6 +527,15 @@ class CachedFileDownloader @Inject constructor(
 | Check interactions with protocols and alerts while offline | Eventual connectivity | Ivan Avila |
 | HTTP cache for protocols | Eventual connectivity | Ivan Avila |
 | Store version protocols to check updates | local storage | Ivan Avila |
+| Fan-out load (polygon + markers in parallel) | Multithreading | Mario |
+| Count fetch IO→Main with cache fallback | Multithreading | Mario |
+| Room (markers cache + presence outbox) | Local storage | Mario |
+| OkHttp HTTP cache (60s TTL) | Caching | Mario |
+| Coil image cache (avatar) | Caching | Mario |
+
+
+
+
 
 
 
