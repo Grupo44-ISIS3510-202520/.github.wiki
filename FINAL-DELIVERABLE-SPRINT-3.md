@@ -487,8 +487,6 @@ class MyViewModel : ViewModel(){
 <li>Calls: This feature will not be using multi-thread. This because it does not exist a reson why to do it, or not will be programmed by us, because actually while the user is making the call the app will be on background, so, it is a way of use multi-thread. </li>
 <li>Alerts: </li>
 <li>Protocols:This feature uses multi-threading to download and cache protocol files without blocking the main thread. While the user navigates through the app, network and file operations run in the background, improving responsiveness and allowing offline access. The asynchronous execution also handles version checks and cache updates concurrently.  </li>
-<li>Courses: </li>
-<li>Profile: </li>
 <li>CPR: This feature will use multi-threading, so assistance will work even if the user is not on the screen for this service. This is done to avoid possible interactive touches that could stop or affect assistance. </li>
 </ul>
 </details>
@@ -619,8 +617,6 @@ class ProtocolVersionDataStore @Inject constructor(
 <li>Calls: This feature will use local storage (shared preferences) to save data related with the telemetry during eventual connectivity scenarios. </li>
 <li>Protocols:  This module uses Kotlin coroutines and DataStore to manage protocol versions asynchronouslyhe UI thread stays free whil.
 All read/write operations run on the IO dispatcher, ensuring the UI thread stays free while versioning.</li>
-<li>Courses: </li>
-<li>Profile: </li>
 <li>CPR: This feature will use local storage (shared preferences) to save data related with the telemetry during eventual connectivity scenarios.
 </li>
 <center>
@@ -690,9 +686,6 @@ class TokenStore @Inject constructor(@ApplicationContext ctx: Context) {
 <li>Protocols and Alerts: This component implements an eventual connectivity strategy by logging all user interactions —such as accessing protocols or alerts— When the device is offline, events like protocol_access or alert_access are still captured locally by Firebase Analytics and automatically synchronized once connectivity is restored. This ensures that user behavior data remains consistent and complete even under intermittent network conditions, providing reliable offline tracking and analytics continuity. </li>
 <img width="788" height="377" alt="image" src="https://github.com/user-attachments/assets/8562b2aa-2d18-495f-b821-0946d2b47959" />
 
-
-<li>Courses: </li>
-<li>Profile: </li>
 <li>CPR: This is a smart feature. Then, it will consume an external API of OpenAI to obtain the instructions and the way of act while a situation that could require the assistance. But, if the used doesn't have connection then it will be used a setted assistance, so the feature could be used even in cases of eventual connectivity. </li>
 
 <center>
@@ -759,8 +752,6 @@ class CachedFileDownloader @Inject constructor(
 
 <img width="688" height="277" alt="image" src="https://github.com/user-attachments/assets/b7f960c1-bb15-4075-8cb4-c02d8e0b5ea6" />
 
-<li>Courses: </li>
-<li>Profile: </li>
 <li>CPR: This feature will use cache to save the most recently used assitance obtained by the external API to send it to evaluate if the answers are accurate.</li>
 </ul>
 </details>
