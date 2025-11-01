@@ -1,4 +1,9 @@
-## Table of Contents
+# Final deliverable sprint 3
+
+This is the final deliverable for sprint 3. It begins with the **Enhancements from Sprint 2**, which include separate sections for Flutter and Kotlin, detailing the improvements made during that phase. The main focus is on the **Final Deliverable for Sprint 3**, presented in two parallel parts (Flutter and Kotlin) each covering the same key aspects: Implemented Features, Multithreading - concurrency, Local storage, Caching, and Summary. At the end of the page, the **video on ethics** is included to reflect on the ethical considerations addressed during sprint 3.
+
+
+## Table of Contents 
 - [Enhacements sprint 2](#Enhacements-sprint-2)
 - [Final deliverable sprint 3: Flutter](#Flutter)
    - [Implemented Features](#Implemented-Features)
@@ -12,6 +17,7 @@
    - [Local storage](#Local-storage)
    - [Caching](#Caching)
    - [Summary](#Summary)
+- [Ethics video](#Ethics-video)
  
 
 # Enhacements sprint 2:
@@ -383,3 +389,6 @@ fun isExternalStorageReadable(): Boolean {
 | Feature | Category | Person |
 |----------|-----------|--------|
 ||||
+
+#Ethics-video
+https://youtu.be/mtEdvMInCfM
