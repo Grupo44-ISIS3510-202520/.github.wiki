@@ -1,4 +1,20 @@
-## Enhacements sprint 2:
+## Table of Contents
+- [Enhacements sprint 2](#Enhacements-sprint-2)
+- [Flutter](#Flutter)
+   - [Implemented Features](#Implemented-Features)
+   - [Multithreading - concurrency](#Multithreading---concurrency)
+   - [Local storage](#Local-storage)
+   - [Caching](#Caching)
+   - [Summary](#Summary)
+- [Kotlin](#Kotlin)
+   - [Implemented Features](#Implemented-Features)
+   - [Multithreading - concurrency](#Multithreading---concurrency)
+   - [Local storage](#Local-storage)
+   - [Caching](#Caching)
+   - [Summary](#Summary)
+ 
+
+# Enhacements sprint 2:
 
 We made the necessary adjustments based on Mario's feedback:
 * Adjustments to the architecture
@@ -8,6 +24,7 @@ We made the necessary adjustments based on Mario's feedback:
 * Portait mode only (DeviceOrientation.portraitUp)
 
 [Enhancements flutter wiki github](https://github.com/Grupo44-ISIS3510-202520/.github/wiki/SPRINT-2%3A-Improvements-flutter)
+[Enhancements kotlin wiki github](https://github.com/Grupo44-ISIS3510-202520/.github/wiki/SPRINT-2%3A-Improvements-kotlin)
 
 ### Implemented Features sprint 2:
 * One tap emergency button: to phone #0000
