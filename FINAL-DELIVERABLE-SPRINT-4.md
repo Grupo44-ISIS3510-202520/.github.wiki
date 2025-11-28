@@ -67,6 +67,9 @@ The revenue model is based on donations, which aligns with the mission of keepin
 - Firestore emergency report submission with repository pattern (Flutter + Kotlin)
 - Multimedia upload (photos/audio) to Firebase Storage (only in Kotlin)
 - Firebase storage for the protocols (Flutter + Kotlin)
+- Open AI API for different features (Flutter + Kotlin)
+- Firebase notifications (Flutter + Kotlin)
+- Flutter functions (Flutter + Kotlin)
 
 ## Sprint 3
 
@@ -81,7 +84,7 @@ The revenue model is based on donations, which aligns with the mission of keepin
 
 ### Connectivity Strategies
 - Global offline/onine icon across all screens (Flutter + Kotlin)
-- Eventual connectivity pipeline (Flutter + Kotlin)
+- Eventual connectivity banners in all the app (Flutter + Kotlin)
 - Offline-first analytics logging (only in Kotlin)
 
 ### Local Storage
@@ -95,7 +98,7 @@ The revenue model is based on donations, which aligns with the mission of keepin
 
 ### Caching
 - OpenAI response caching (only in Flutter)
-- Trainings + profile images cached (Flutter)
+- Trainings - banner images cached (Flutter)
 - OkHttp HTTP cache for protocols (only in Kotlin)
 - Coil + LRU image caching (only in Kotlin)
 - SparseArray-based caches (only in Kotlin)
@@ -107,9 +110,8 @@ The revenue model is based on donations, which aligns with the mission of keepin
 - Leaderboard processing in Isolate (only in Flutter)
 - Kotlin coroutines (IO/Main/async) for concurrent tasks (only in Kotlin)
 - Fan-out map load using coroutines (only in Kotlin)
-
-### Voice Features
 - Voice instructions with isolate + offline fallback (only in Flutter)
+- Meeting point calculation with isolate (Only in flutter)
 
 
 ### Sprint 4
@@ -123,8 +125,6 @@ TODO
 
 ## 4. Design, Implement & Justify Micro-optimizations
 ### Flutter
-# Flutter
-Microptimizations:
 1. Linter: we use the default options used by the flutter repo (https://github.com/flutter/flutter/blob/master/analysis_options.yaml). With this analysis we found more than 753 fixes that were applicable (the first time that we installed the linter we found >100fixes):
 <img width="1527" height="1079" alt="image" src="https://github.com/user-attachments/assets/6f74df38-277d-47b6-95eb-99f8fdc0696b" />
 
