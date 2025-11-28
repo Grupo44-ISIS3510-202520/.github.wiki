@@ -1,3 +1,7 @@
+# Final Deliverable Sprint 4
+
+This is the final deliverable for **Sprint 4**, consolidating all remaining functional, architectural, and reliability requirements for both the Flutter and Kotlin applications. The deliverable is organized into two major sections (Flutter and Kotlin), each detailing the implemented features, multithreading and concurrency improvements, local storage extensions, caching mechanisms, and a summary of contributions for this sprint. At the end of the wiki, the **Ethics Video** is included to reflect on the ethical considerations addressed throughout Sprint 4 and all the semester.
+
 ## Table of Contents
 - [1. Value Proposition](#1-value-proposition)
 - [2. Implemented Features](#2-implemented-features)
@@ -38,6 +42,8 @@ The revenue model is based on donations, which aligns with the mission of keepin
 - Microphone audio recording for emergency reports (only in Kotlin)
 - On-campus brigadist presence detector using GPS + polygon geofence (only in Kotlin)
 - Ambient light detection for reading mode (only in Kotlin)
+- Nearest meeting point - gps based (Flutter)
+- Map of online brigadist: realtime gps location (Kotlin)
 
 ### Business Questions (Type 2 + Type 3)
 - Training progress view with analytics (Flutter)
@@ -48,6 +54,7 @@ The revenue model is based on donations, which aligns with the mission of keepin
 ### Context-Aware Features
 - Auto availability toggling based on campus location (Flutter)
 - Light-sensor-driven reading mode (only in Kotlin)
+- Map of online brigadist: realtime gps location (Kotlin)
 
 ### Smart Features
 - AI-generated emergency instructions + text-to-speech (Flutter)
@@ -59,7 +66,7 @@ The revenue model is based on donations, which aligns with the mission of keepin
 ### External Services
 - Firestore emergency report submission with repository pattern (Flutter + Kotlin)
 - Multimedia upload (photos/audio) to Firebase Storage (only in Kotlin)
-
+- Firebase storage for the protocols (Flutter + Kotlin)
 
 ## Sprint 3
 
