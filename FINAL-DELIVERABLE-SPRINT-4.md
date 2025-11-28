@@ -115,7 +115,12 @@ The revenue model is based on donations, which aligns with the mission of keepin
 
 
 ### Sprint 4
-TODO
+**1. RAG Feature:**
+The RAG (Retrieval-Augmented Generation) feature provides an intelligent assistant capable of answering user questions based strictly on the official emergency protocols of the Universidad de los Andes brigade. The system retrieves the most relevant protocol sections from a vector store and combines them with a lightweight LLM to generate accurate responses. This ensures users receive consistent, trustworthy, and up to date guidance that aligns with institutional procedures.
+
+**2. Enable users to view their submitted reports:**
+The “Past Reports” feature allows users to view all emergency reports they have previously submitted, enabling better tracking, validation, and personal record-keeping of past incidents. In past sprints, users can file new reports but they couldn't review their history, which limits. This new feature introduces a dedicated screen that retrieves all reports associated with the authenticated user from Firestore and displays them in a list.
+
 
 
 ## 3. Implemented Business Questions
