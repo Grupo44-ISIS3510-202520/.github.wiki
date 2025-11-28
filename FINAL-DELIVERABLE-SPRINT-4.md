@@ -7,9 +7,87 @@ The revenue model is based on donations, which aligns with the mission of keepin
 
 
 ## 2. Implemented Features
-### Sprint 2
-### Sprint 3
+
+# Features by Sprint
+
+## Sprint 2
+
+### Phone Sensor Features
+- GPS-based emergency report location capture
+- Automatic “Available now” geofence toggle (Flutter)
+- Microphone audio recording for emergency reports (only in Kotlin)
+- On-campus brigadist presence detector using GPS + polygon geofence (only in Kotlin)
+- Ambient light detection for reading mode (only in Kotlin)
+
+### Business Questions (Type 2 + Type 3)
+- Training progress view with analytics (Flutter)
+- Protocol version comparison + “NEW” badge (Flutter + Kotlin)
+- Analytics on “Use current location” usage and time-to-file report (Flutter)
+- Offline protocol/alert access analytics (only in Kotlin)
+
+### Context-Aware Features
+- Auto availability toggling based on campus location (Flutter)
+- Light-sensor-driven reading mode (only in Kotlin)
+
+### Smart Features
+- AI-generated emergency instructions + text-to-speech (Flutter)
+- CPR external API fallback (only in Kotlin)
+
+### Authentication
+- Email/password authentication with Firebase (Flutter + Kotlin)
+
+### External Services
+- Firestore emergency report submission with repository pattern (Flutter + Kotlin)
+- Multimedia upload (photos/audio) to Firebase Storage (only in Kotlin)
+
+
+## Sprint 3
+
+### Emergency Reporting
+- Offline-first emergency reporting with pending queue (Flutter)
+- Offline-first report upload pipeline using Room outbox (only in Kotlin)
+
+### Manuals, Protocols, Checklists
+- Full manual/protocol viewer (Flutter)
+- Protocol PDF caching for offline reading (Flutter + Kotlin)
+- Protocol version tracking (SharedPreferences / DataStore) (Flutter + Kotlin)
+
+### Connectivity Strategies
+- Global offline/onine icon across all screens (Flutter + Kotlin)
+- Eventual connectivity pipeline (Flutter + Kotlin)
+- Offline-first analytics logging (only in Kotlin)
+
+### Local Storage
+- Leaderboard stored locally (only in Flutter)
+- Profile data + medals stored locally (only in Flutter)
+- Trainings stored in cache (only in Flutter)
+- SharedPreferences for protocol version tracking (Flutter)
+- DataStore for protocol versions + brigadist count (only in Kotlin)
+- EncryptedSharedPreferences for tokens (only in Kotlin)
+- Local photo/audio caching (only in Kotlin)
+
+### Caching
+- OpenAI response caching (only in Flutter)
+- Trainings + profile images cached (Flutter)
+- OkHttp HTTP cache for protocols (only in Kotlin)
+- Coil + LRU image caching (only in Kotlin)
+- SparseArray-based caches (only in Kotlin)
+
+### Multithreading / Concurrency
+- OpenAI + TTS isolate workflow (only in Flutter)
+- Background emergency report saving (only in Flutter)
+- PDF rendering through Isolate (only in Flutter)
+- Leaderboard processing in Isolate (only in Flutter)
+- Kotlin coroutines (IO/Main/async) for concurrent tasks (only in Kotlin)
+- Fan-out map load using coroutines (only in Kotlin)
+
+### Voice Features
+- Voice instructions with isolate + offline fallback (only in Flutter)
+
+
 ### Sprint 4
+TODO
+
 
 ## 3. Implemented Business Questions
 ### Sprint 2
