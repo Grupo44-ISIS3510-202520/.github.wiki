@@ -1,3 +1,23 @@
+## Table of Contents
+- [1. Value Proposition](#1-value-proposition)
+- [2. Implemented Features](#2-implemented-features)
+  - [Features by Sprint](#features-by-sprint)
+    - [Sprint 2](#sprint-2)
+    - [Sprint 3](#sprint-3)
+    - [Sprint 4](#sprint-4)
+- [3. Implemented Business Questions](#3-implemented-business-questions)
+  - [Sprint 2](#sprint-2-1)
+  - [Sprint 3](#sprint-3-1)
+  - [Sprint 4](#sprint-4-1)
+- [4. Design, Implement & Justify Micro-optimizations](#4-design-implement--justify-micro-optimizations)
+  - [Flutter](#flutter)
+  - [Kotlin](#kotlin)
+- [5. Eventual connectivity strategies](#5-eventual-connectivity-strategies)
+- [6. Local Storage Strategies](#6-local-storage-strategies)
+- [7. Multi-threading strategies](#7-multi-threading-strategies)
+- [8. Caching strategies](#8-caching-strategies)
+- [9. Ethics video](#9-ethics-video)
+
 ## 1. Value Proposition
 Our app delivers a focused value proposition for the Universidad de los Andes community by providing fast, reliable, and guided support during emergency situations on campus. Implemented features such as real-time emergency reporting, offline operation, local caching, and connectivity-aware workflows ensure that users can request help even under unstable network conditions. Additional tools such as TTS guidance, automated location capture, and IA features are very useful and reliable for emergency situations.
 
