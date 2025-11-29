@@ -117,7 +117,7 @@ The RAG (Retrieval-Augmented Generation) feature provides an intelligent assista
 **2. Enable users to view their submitted reports:**
 The “Past Reports” feature allows users to view all emergency reports they have previously submitted, enabling better tracking, validation, and personal record-keeping of past incidents. In past sprints, users can file new reports but they couldn't review their history, which limits. This new feature introduces a dedicated screen that retrieves all reports associated with the authenticated user from Firestore and displays them in a list.
 
-**3. Leaderboards in Training
+**3. Leaderboards in Training**
 
 
 ## 3. Implemented Business Questions
