@@ -891,6 +891,44 @@ Rationale | The leaderboard must remain usable even when the network is not avai
 
 ## 6. Local Storage Strategies
 
+**Hive (Local Database) — Used for storing user reports offline fallback**
+Files: report_cache_dao.dart
+Integrated in: report_repository_impl.dart, reports_list_viewmodel.dart
+
+Persist a local copy of the user's reports list so the app can display past reports when offline. This prevents the #1 Blocked Application antipattern while maintaining data integrity by showing a clear "cached data" indicator.
+
+```dart
+ /// Save list for a specific user
+  Future<void> cacheUserReports(String userId, List<ReportModel> reports) async {
+    final Box<dynamic> box = Hive.box(_boxName);
+    final Map<String, dynamic> data = <String, dynamic>{
+      'userId': userId,
+      'reports': reports.map((ReportModel r) => r.toJson()).toList(),
+      'cachedAt': DateTime.now().millisecondsSinceEpoch,
+    };
+    await box.put('user_$userId', data);
+    await box.put(_lastSyncKey, DateTime.now().millisecondsSinceEpoch);
+  }
+  
+  /// Retrieve reports for a specific user
+  Future<List<ReportModel>?> getCachedUserReports(String userId) async {
+    final Box<dynamic> box = Hive.box(_boxName);
+    final dynamic data = box.get('user_$userId');
+    
+    if (data == null) return null;
+    
+    final Map<dynamic, dynamic> dataMap = data as Map<dynamic, dynamic>;
+    final List<dynamic>? reportsList = dataMap['reports'] as List<dynamic>?;
+    if (reportsList == null) return null;
+    
+    return reportsList
+        .map((dynamic json) => ReportModel.fromJson(Map<String, dynamic>.from(json as Map)))
+        .toList();
+  }
+
+```
+
+
 ### Kotlin
 - DataStore (preferences) — used for protocol version mapping.
   - File: `ProtocolVersionDataStore.kt`
@@ -1014,6 +1052,8 @@ The Firestore fetch is split into two asynchronous branches using async (all-tim
 Each coroutine is tied to the ViewModel lifecycle, ensuring that long-running Firestore listeners and jobs are cancelled in onCleared(). This keeps the Training screen responsive, avoids blocking the UI during heavy aggregations, and prevents leaks when navigating between training, profile, and report screens.
 
 ## 8. Caching strategies
+
+
 
 ### Kotlin
 The app uses a two-layer caching approach for remote files (protocol PDFs):
