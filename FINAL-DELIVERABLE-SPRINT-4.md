@@ -891,6 +891,8 @@ Rationale | The leaderboard must remain usable even when the network is not avai
 
 ## 6. Local Storage Strategies
 
+### Flutter
+
 **Hive (Local Database) — Used for storing user reports offline fallback**
 
 Files: report_cache_dao.dart
@@ -900,35 +902,41 @@ Integrated in: report_repository_impl.dart, reports_list_viewmodel.dart
 Persist a local copy of the user's reports list so the app can display past reports when offline. This prevents the #1 Blocked Application antipattern while maintaining data integrity by showing a clear "cached data" indicator.
 
 ```dart
- /// Save list for a specific user
+  /// Save reports list to both cache and persistent storage
+  /// HYBRID STRATEGY:
+  /// 1. flutter_cache_manager: Fast access, auto-expires in 7 days
+  /// 2. Hive: Persistent storage, never expires (offline-first)
   Future<void> cacheUserReports(String userId, List<ReportModel> reports) async {
-    final Box<dynamic> box = Hive.box(_boxName);
+    final String cacheKey = _getCacheKey(userId);
+    final int now = DateTime.now().millisecondsSinceEpoch;
+    
     final Map<String, dynamic> data = <String, dynamic>{
       'userId': userId,
       'reports': reports.map((ReportModel r) => r.toJson()).toList(),
-      'cachedAt': DateTime.now().millisecondsSinceEpoch,
+      'cachedAt': now,
     };
-    await box.put('user_$userId', data);
-    await box.put(_lastSyncKey, DateTime.now().millisecondsSinceEpoch);
-  }
-  
-  /// Retrieve reports for a specific user
-  Future<List<ReportModel>?> getCachedUserReports(String userId) async {
-    final Box<dynamic> box = Hive.box(_boxName);
-    final dynamic data = box.get('user_$userId');
     
-    if (data == null) return null;
+    // STRATEGY 1: Save to flutter_cache_manager (temporary, fast)
+    final String jsonString = jsonEncode(data);
+    final Uint8List bytes = Uint8List.fromList(utf8.encode(jsonString));
     
-    final Map<dynamic, dynamic> dataMap = data as Map<dynamic, dynamic>;
-    final List<dynamic>? reportsList = dataMap['reports'] as List<dynamic>?;
-    if (reportsList == null) return null;
+    await _cacheManager.putFile(
+      cacheKey,
+      bytes,
+      maxAge: _maxAge,
+      fileExtension: 'json',
+    );
     
-    return reportsList
-        .map((dynamic json) => ReportModel.fromJson(Map<String, dynamic>.from(json as Map)))
-        .toList();
+    // STRATEGY 2: Save to Hive (persistent, never expires)
+    await _hiveBox.put('user_$userId', data);
+    await _hiveBox.put(_lastSyncKey, now);
   }
 
 ```
+
+Image:
+<img src="https://github.com/user-attachments/assets/aeb0c07b-c311-470a-be7d-38bd09e9ea05" style="width:50%; height:auto;" alt="image" />
+
 
 
 ### Kotlin
@@ -1003,6 +1011,26 @@ This approach reuses the local storage patterns already present in the Kotlin ap
 
 ## 7. Multi-threading strategies
 
+
+### Flutter
+
+```dart
+// Execute both operations in parallel using Future.wait
+      await Future.wait<void>([
+        // Thread 1: Fetch from Firestore
+        remoteDao.queryByUserId(userId).then((models) {
+          firestoreModels = models;
+        }).catchError((Object e) {
+          firestoreError = e;
+        }),
+        // Thread 2: Check cache simultaneously (for instant fallback if Firestore fails)
+        cacheDao.getCachedUserReports(userId).then((cached) {
+          cachedModels = cached;
+        }),
+      ]);
+```
+
+
 ### Kotlin
 The project standard is Kotlin Coroutines with structured concurrency. Examples below show how coroutines are used in both long-lived services and ViewModels.
 
@@ -1056,6 +1084,24 @@ Each coroutine is tied to the ViewModel lifecycle, ensuring that long-running Fi
 ## 8. Caching strategies
 
 
+### Flutter
+
+```dart
+// STRATEGY 1: Try cache manager first (fastest access)
+final FileInfo? fileInfo = await _cacheManager.getFileFromCache(cacheKey);
+      
+      if (fileInfo != null && fileInfo.validTill.isAfter(DateTime.now())) {
+        // Cache hit and still valid
+        final String jsonString = await fileInfo.file.readAsString();
+        final Map<String, dynamic> data = jsonDecode(jsonString) as Map<String, dynamic>;
+        
+        final List<dynamic>? reportsList = data['reports'] as List<dynamic>?;
+        if (reportsList != null) {
+          return reportsList
+              .map((dynamic json) => ReportModel.fromJson(json as Map<String, dynamic>))
+              .toList();
+        }
+```
 
 ### Kotlin
 The app uses a two-layer caching approach for remote files (protocol PDFs):
