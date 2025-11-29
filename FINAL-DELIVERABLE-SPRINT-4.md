@@ -294,7 +294,7 @@ After:
 
 **After - Profiling photos and analysis:**
 
-#### 4. Microoptimization #3 (YYYY):
+#### 4. Microoptimization #3 (improvements of for):
 
 * COSA BLA BLA
  
@@ -302,6 +302,17 @@ After:
 Before: 
 
 ```dart
+   // remove blocked sequences
+    for (final RegExp r in kBlockedSequences) {
+      txt = txt.replaceAll(r, '');
+    }
+
+    // keep only safe chars
+    final StringBuffer buf = StringBuffer();
+    for (final int rune in txt.runes) {
+      final String ch = String.fromCharCode(rune);
+      if (kSafeChars.hasMatch(ch)) buf.write(ch);
+    }
 
 ```
 
