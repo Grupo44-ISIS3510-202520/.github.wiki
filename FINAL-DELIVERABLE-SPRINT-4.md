@@ -121,7 +121,7 @@ The RAG (Retrieval-Augmented Generation) feature provides an intelligent assista
 The “Past Reports” feature allows users to view all emergency reports they have previously submitted, enabling better tracking, validation, and personal record-keeping of past incidents. In past sprints, users can file new reports but they couldn't review their history, which limits. This new feature introduces a dedicated screen that retrieves all reports associated with the authenticated user from Firestore and displays them in a list.
 
 Flutter views:
-<img src="https://github.com/user-attachments/assets/5a913227-a484-4cc8-9f67-2b853f71af6c" style="width:100%; height:auto;" alt="image" />
+<img src="https://github.com/user-attachments/assets/5a913227-a484-4cc8-9f67-2b853f71af6c" style="width:60%; height:auto;" alt="image" />
 
 
 
@@ -866,7 +866,7 @@ Compose Layout Inspector and the CPU profiler were used while repeatedly navigat
 |-------------------|---------------------------------------------------------------------------|
 | **System Response** | The system displays the cached AI explanation if it exists. If no cached explanation is available, the system shows a brief offline message stating that the guidance cannot be loaded without internet. |
 | **Possible Antipatterns** | #3 Non-informative message with exception trace |
-| **Caching + Retrieving Strategy** | Cache fallback: show cached AI guidance when available |
+| **Caching + Retrieving Strategy** | Cache fallback: show cached AI guidance when available on what to do in that type of emergency |
 | **Storage Type** | Hive or SharedPreferences |
 | **Stored Data Type** | Cached AI guidance text (if previously generated) |
 | **Rationale** | Users should still receive helpful information when offline if the guidance was already generated before. If not, the system avoids silent failures by showing a clear offline message. This preserves UX quality and prevents the illusion that the feature is broken. |
