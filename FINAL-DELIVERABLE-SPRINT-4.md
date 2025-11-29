@@ -121,6 +121,9 @@ The “Past Reports” feature allows users to view all emergency reports they h
 
 
 ## 3. Implemented Business Questions
+This section compiles all the Business Questions designed and implemented across Sprints 2, 3, and 4. Each question is mapped to its corresponding type, rationale, and responsible team member. We follow the same pipeline from sprint 3, the pipeline is here ([wiki sprint 3](https://github.com/Grupo44-ISIS3510-202520/.github/wiki/FINAL-DELIVERABLE-SPRINT-3#business-questions-and-analytic-pipeline)).
+
+
 ### Sprint 2
 
 | # | Question | Type | Rationale |
