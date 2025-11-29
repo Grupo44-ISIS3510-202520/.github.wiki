@@ -114,6 +114,9 @@ The revenue model is based on donations, which aligns with the mission of keepin
 **1. RAG Feature:**
 The RAG (Retrieval-Augmented Generation) feature provides an intelligent assistant capable of answering user questions based strictly on the official emergency protocols of the Universidad de los Andes brigade. The system retrieves the most relevant protocol sections from a vector store and combines them with a lightweight LLM to generate accurate responses. This ensures users receive consistent, trustworthy, and up to date guidance that aligns with institutional procedures.
 
+![WhatsApp Image 2025-11-28 at 11 46 27 PM](https://github.com/user-attachments/assets/d5166063-da3e-4482-9975-6470aa13b323)
+
+
 **2. Enable users to view their submitted reports:**
 The “Past Reports” feature allows users to view all emergency reports they have previously submitted, enabling better tracking, validation, and personal record-keeping of past incidents. In past sprints, users can file new reports but they couldn't review their history, which limits. This new feature introduces a dedicated screen that retrieves all reports associated with the authenticated user from Firestore and displays them in a list.
 
@@ -485,6 +488,12 @@ The battery graph shows a stable 100% capacity and a consistent charge level of 
 <img src="https://github.com/user-attachments/assets/ef998cc9-e55e-4c8b-9b5c-caaf8809e986" style="width:100%; height:auto;" alt="image" />
 
 The profiler shows no CPU bottlenecks, as utilization remains steady without sharp peaks. However, memory allocation is significant at 209.9 MB, with Graphics (58.7 MB) and Native (43.9 MB) being major contributors. This pattern indicates that rendering operations and native components are key drivers of resource usage. Additionally, the thread count of 159 is unusually high, signaling potential inefficiencies in concurrency management. Although performance appears stable, these factors highlight opportunities for optimization in UI rendering and thread lifecycle control.
+
+##### Linter analisis:
+
+![WhatsApp Image 2025-11-29 at 12 05 37 AM](https://github.com/user-attachments/assets/40f80d15-47bd-43e6-8719-068d3cb30d52)
+![WhatsApp Image 2025-11-29 at 12 30 40 AM](https://github.com/user-attachments/assets/632ffd34-c3dd-4e58-8ec7-015e30f377f9)
+
 
 
 #### Micro-optimizations
