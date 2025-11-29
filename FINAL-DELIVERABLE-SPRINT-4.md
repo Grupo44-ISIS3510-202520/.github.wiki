@@ -166,7 +166,7 @@ This section compiles all the Business Questions designed and implemented across
 
 ####1. Linter: 
 We use the default options used by the flutter repo (https://github.com/flutter/flutter/blob/master/analysis_options.yaml). With this analysis we found more than 753 fixes that were applicable (the first time that we installed the linter we found >100fixes):
-<img width="1527" height="1079" alt="image" src="https://github.com/user-attachments/assets/6f74df38-277d-47b6-95eb-99f8fdc0696b" />
+<img src="https://github.com/user-attachments/assets/6f74df38-277d-47b6-95eb-99f8fdc0696b"  style="width:100%; height:auto;" alt="image"  />
 
 #### 2. Microoptimization #1 (Notifications fix to avoid memory leaks):
 
@@ -251,6 +251,8 @@ final NotificationService _service;
 **After - Profiling photos and analysis:**
 
 <img width="1866" height="719" alt="image" src="https://github.com/user-attachments/assets/80682da6-f771-4347-afc4-b0f2edac448b" />
+
+
 
 There was a decrease in the Garbage Collection events, which is an improvement as too many of these events may signify poor memory management. With this decrease, the main thread will be blocked less often by the Garbage Collector. 
 
