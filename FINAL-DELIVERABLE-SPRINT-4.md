@@ -150,6 +150,22 @@ The “Past Reports” feature allows users to view all emergency reports they h
 | Stored Data Type  | Text embeddings of emergency protocols; metadata for source tracing |
 | Rationale         | RAG ensures authoritative, protocol-based answers. Using retrieval + LLM minimizes hallucinations, guarantees alignment with institutional procedures, and provides trustworthy, up-to-date guidance for emergency contexts |
 
+# RAG System Architecture
+
+| **Component**              | **Technology**                          | **Description / Purpose** |
+|----------------------------|------------------------------------------|-----------------------------|
+| **Backend Framework**      | FastAPI                                  | Exposes REST endpoints and orchestrates the RAG pipeline. |
+| **Vector Database**        | ChromaDB                                 | Stores embeddings and performs similarity search. |
+| **Embeddings Model**       | Sentence Transformers                    | Converts document text into numerical vector representations. |
+| **LLM**                    | Groq API (Llama 3.3 70B)                 | Generates the final answers using retrieved context. |
+| **Document Processing**    | LangChain                                | Handles PDF loading, chunking, and QA chain logic. |
+| **Document Loader**        | PyPDFLoader                              | Extracts raw text from protocol PDFs. |
+| **Text Splitter**          | RecursiveCharacterTextSplitter           | Splits documents into smaller chunks for better embedding and retrieval. |
+| **Cloud Storage**          | Firebase Storage                         | Stores the original protocol PDFs used by the RAG system. |
+| **Deployment**             | Google Cloud Run                         | Hosts the backend as a scalable, low-cost serverless container. |
+
+
+
 ### Past Reports
 
 | Event Description | The user tries to view their past reports but has no internet connection |
