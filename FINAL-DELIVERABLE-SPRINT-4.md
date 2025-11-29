@@ -122,6 +122,19 @@ The “Past Reports” feature allows users to view all emergency reports they h
 
 ## 3. Implemented Business Questions
 ### Sprint 2
+
+| # | Question | Type | Rationale |
+|---|-----------|------|-----------|
+| 1 | What is the average response time of the app when loading emergency reports? | Type 1 – App’s telemetry | Monitors app performance by tracking how fast critical features (like emergency reports) load. This helps detect latency issues, optimize user experience, and ensure reliability under stress conditions. |
+| 2 | Where do most crashes or app errors occur? | Type 1 – App’s telemetry | Identifies technical issues during the pilot phase, enabling the team to prioritize fixes and improve stability before broader deployment. |
+| 3 | What certificates have I not completed yet? | Type 2 – Direct user experience improvement | Enhances user experience by giving brigadists a clear view of their progress and pending certifications, encouraging continuous engagement. |
+| 4 | What has changed about the protocols since my last session? | Type 2 – Direct user experience improvement | Keeps brigadists updated with the latest procedures, reducing mistakes due to outdated information and improving readiness during emergencies. |
+| 5 | How many people finish the courses? | Type 3 – New or updated features | Evaluates the effectiveness of the educational component of the app and measures user commitment to training, which is crucial for validating the learning features. |
+| 6 | How often do users use the Use current location button, and how long does it take them to fill out the report? | Type 2 – Direct user experience improvement | This question helps evaluate the efficiency and usability of the emergency reporting process. By analyzing how often users use the “Use current location” button and the time it takes to complete a report, we can identify if the feature is intuitive and effective during stressful situations. If users rarely use it or take too long, it may indicate design or accessibility issues that delay response times, which is critical in emergencies. |
+| 6 | How often do users use the Use current location button, and how long does it take them to fill out the report? | Type 2 – Direct user experience improvement | This question helps evaluate the efficiency and usability of the emergency reporting process. By analyzing how often users use the “Use current location” button and the time it takes to complete a report, we can identify if the feature is intuitive and effective during stressful situations. If users rarely use it or take too long, it may indicate design or accessibility issues that delay response times, which is critical in emergencies. |
+| EXTRA | What are the most common times when emergencies occur?  | Type 4 - Benefits from data | Makes easiest the task of assign brigade members and resources in critical moments. |
+| EXTRA | What are the most common places where emergencies occur? | Type 4 - Benefits from data |  Helps to identify geographical patterns that are useful to planificate and prevent. |
+
 ### Sprint 3
 ### Sprint 4
 
