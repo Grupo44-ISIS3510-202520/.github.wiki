@@ -611,7 +611,7 @@ The project standard is Kotlin Coroutines with structured concurrency. Examples 
 
 - `GuidanceService` uses explicit coroutine scopes with `SupervisorJob()` and `Dispatchers` for background processing and cancellation.
 
-Excerpt:
+Example:
 
 ```kotlin
 // startGuidance launches a background job tied to SupervisorJob + Default
