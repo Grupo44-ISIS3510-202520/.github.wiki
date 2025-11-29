@@ -1,6 +1,6 @@
 # Final Deliverable Sprint 4
 
-This is the final deliverable for **Sprint 4**, consolidating all remaining functional, architectural, and reliability requirements for both the Flutter and Kotlin applications. The deliverable is organized into two major sections (Flutter and Kotlin), each detailing the implemented features, multithreading and concurrency improvements, local storage extensions, caching mechanisms, and a summary of contributions for this sprint. At the end of the wiki, the **Ethics Video** is included to reflect on the ethical considerations addressed throughout Sprint 4 and all the semester.
+This is the final deliverable for **Sprint 4**, consolidating all remaining functional, architectural, and reliability requirements for both the Flutter and Kotlin applications. The deliverable is organized into two major sections (Flutter and Kotlin), each detailing the implemented features, multithreading and concurrency improvements, local storage extensions, caching mechanisms. At the end of the wiki, the **Ethics Video** is included to reflect on the ethical considerations addressed throughout Sprint 4 and all the semester.
 
 ## Table of Contents
 - [1. Value Proposition](#1-value-proposition)
@@ -163,12 +163,12 @@ This section compiles all the Business Questions designed and implemented across
 
 | #  | Question | Type | Rationale | Responsible |
 |----|----------|------|-----------|-------------|
-|13 |  |  |  | Maria Luisa |
-|14 |  |  |  | Ivan |
+|13 | What are the five most frequently asked medical queries in the RAG system? | Type 3 – Features analysis | Identifies the real information needs of users by analyzing query frequency, helping prioritize improvements in content, embeddings, and retrieval quality. | Maria Luisa |
+|14 | Which protocols should be prioritized for better indexing based on this demand? | TType 3 – Features analysis | Uses aggregated RAG usage patterns to determine which protocols require improved vectorization or content restructuring to boost accuracy. | Ivan |
 |15 |  What is the number of users open the courses leaderboard when it is uploaded every week?  | Type 1 – App telemetry | Measures how relevant and how interested are the users in comparing their performance and being more competitive. | Karen |
 |16 | How often and how successfully do users complete training courses? | Type 3 – Feature validation | This question combines frequency (how often brigadists start and finish trainings) with success rate (how many complete all lessons and pass quizzes). Using completion and score events from the Training module plus aggregates from the new Training Leaderboard, we can identify which trainings are underused or too difficult, tune course difficulty and quiz thresholds, and adjust incentives (badges, ordering, reminders) to improve engagement and completion. | Mario |
 |17 | How many times do users access the CPR module? | Type 3 – Feature validation | It is important to know and understand the impact of the feature on the brigade, this will help us identify opportunities to improve or clean up unused features. | David |
-|18 |  |  |  | Jenn |
+|18 | Which are the users that send the most reports? | Type 3 – Features analysis | Provides visibility to the brigade about which members submit the most emergency reports, helping understand reporting habits and identify highly active participants. | Jenn |
 
 
 ## 4. Design, Implement & Justify Micro-optimizations
