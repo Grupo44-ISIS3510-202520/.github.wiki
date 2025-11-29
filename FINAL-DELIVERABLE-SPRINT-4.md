@@ -98,11 +98,10 @@ The revenue model is based on donations, which aligns with the mission of keepin
 - Trainings - banner images cached (Flutter)
 - OkHttp HTTP cache for protocols (only in Kotlin)
 - Coil + LRU image caching (only in Kotlin)
-- SparseArray-based caches (only in Kotlin)
 
 ### Multithreading / Concurrency
-- OpenAI + TTS isolate workflow (only in Flutter)
-- Background emergency report saving (only in Flutter)
+- OpenAI + TTS isolate workflow (Flutter + Kotlin)
+- Background emergency report saving (Flutter + Kotlin)
 - PDF rendering through Isolate (only in Flutter)
 - Leaderboard processing in Isolate (only in Flutter)
 - Kotlin coroutines (IO/Main/async) for concurrent tasks (only in Kotlin)
