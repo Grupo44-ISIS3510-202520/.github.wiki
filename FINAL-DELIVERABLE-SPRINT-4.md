@@ -576,7 +576,7 @@ suspend fun saveLocalVersions(versions: Map<String, String>) {
   - Files: `AppDatabase.kt`, `ReportDao.kt`, `ReportLocalService.kt`.
   - The project uses a single `AppDatabase` with a `ReportDao` and accesses it via a `ReportLocalService` that wraps DAO calls.
 
-Example (existing pattern):
+Example:
 
 ```kotlin
 // AppDatabase singleton (used by ReportLocalService)
@@ -611,7 +611,7 @@ The project standard is Kotlin Coroutines with structured concurrency. Examples 
 
 - `GuidanceService` uses explicit coroutine scopes with `SupervisorJob()` and `Dispatchers` for background processing and cancellation.
 
-Excerpt (existing):
+Excerpt:
 
 ```kotlin
 // startGuidance launches a background job tied to SupervisorJob + Default
@@ -628,7 +628,7 @@ currentJob = CoroutineScope(SupervisorJob() + Dispatchers.Default).launch {
 
 - ViewModel usage: `ProtocolsViewModel` uses `viewModelScope` for lifecycle-tied coroutines.
 
-Excerpt (existing):
+Excerpt:
 
 ```kotlin
 // observeLightSensor tied to viewModelScope
@@ -655,7 +655,7 @@ The app uses a two-layer caching approach for remote files (protocol PDFs):
 - L1: local file cache in `context.cacheDir` (first-level, file existence check)
 - L2: OkHttp cache (configured elsewhere via the injected `OkHttpClient`) for HTTP-level responses
 
-Implementation (existing): `CachedFileDownloader.kt`
+Implementation: `CachedFileDownloader.kt`
 
 ```kotlin
 suspend fun downloadFile(url: String, fileName: String): Result<File> = withContext(Dispatchers.IO) {
