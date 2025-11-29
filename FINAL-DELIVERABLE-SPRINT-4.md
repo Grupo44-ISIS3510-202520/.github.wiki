@@ -228,5 +228,5 @@ This section compiles all the Business Questions designed and implemented across
 ## 7. Multi-threading strategies
 ## 8. Caching strategies
 ## 9. Ethics video
-
+https://youtu.be/5jw44PdJbZM
 
