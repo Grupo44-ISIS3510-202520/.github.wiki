@@ -363,6 +363,13 @@ There is a slight decrease on the garbage collection events, which shows a sligh
 
 #### 4. Microoptimization #3 (improvements of for-each to indexed for):
 
+
+**The steps performed for this specific scenario were:**
+* The user enters the emergency report screen
+* The user attempted to input emojis, which was prohibited by the app
+* The user wrote random letters on the input fields for 15 seconds. 
+
+
 * Iterating kBlockedSequences (for-each to indexed for)
 
 **Why this affects performance**
@@ -392,6 +399,14 @@ Before:
 
 **Before - Profiling photos and analysis:**
 
+<img src="https://github.com/user-attachments/assets/c351d43f-74bc-405d-bf3d-4469d2d73689" style="width:100%; height:auto;" alt="image" />
+
+When analyzing the CPU Profiler, it can be evidenced that about half of the total time is being spent on the SafeTextFormatter.formatEditUpdate method, which is used to prevent the user from writing unexpected or potentially dangerous inputs. 
+
+<img src="https://github.com/user-attachments/assets/1ba11379-2080-4f95-93c8-59d0b73d75ed" style="width:100%; height:auto;" alt="image" />
+
+The performance of this scenario is heavily inconsistent, with some frames that go over the acceptable limit and others that last less than 5ms. This means that different user behaviors on the screen 
+
 After: 
 
 **Performance Improvement**
@@ -417,6 +432,13 @@ After:
 
 **After - Profiling photos and analysis:**
 
+<img src="https://github.com/user-attachments/assets/ac3b54b7-510c-4e60-bb68-9ce9ad6f85ed" style="width:100%; height:auto;" alt="image" />
+
+The performance after the microoptimization is slightly more consistent, and it decreased the time spent on each frame, which signifies an improvement. No frame exceeded the limit. 
+
+<img src="https://github.com/user-attachments/assets/2c48226c-aa36-43a6-8ab4-7b28c42f7a06" style="width:100%; height:auto;" alt="image" />
+
+There is no longer a huge evidence for frame jank and allocation churn as it used to, as the SafeTextFormatter.formatEditUpdate was generating a heavy workflow for the validation of each character, as seen by its elevated percentage that is now much lower, showing a decrease from 50% to 17.65%, which is more than half. 
 
 
 
