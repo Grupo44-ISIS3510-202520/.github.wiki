@@ -294,11 +294,18 @@ After:
 
 **After - Profiling photos and analysis:**
 
-#### 4. Microoptimization #3 (improvements of for):
+#### 4. Microoptimization #3 (improvements of for-each to indexed for):
 
-* COSA BLA BLA
- 
+* Iterating kBlockedSequences (for-each to indexed for)
 
+**Why this affects performance**
+* The original for-each creates an implicit iterator/closure for each iteration, adding small allocation and call overhead per loop.
+* When this code runs very often (per keystroke / many inputs), the repeated iterator overhead accumulates and contributes to CPU time
+
+* Per-rune loop with RegExp.hasMatch (runes.toList())
+
+**Why this affects performance**
+* Converting txt.runes.toList() allocates a List<int> sized to the string length a non-trivial allocation every call.
 Before: 
 
 ```dart
@@ -319,6 +326,11 @@ Before:
 **Before - Profiling photos and analysis:**
 
 After: 
+
+**Performance Improvement**
+* Replaced for-each with an indexed for (for (int i = 0; i < n; i++)) to avoid iterator allocation and reduce per-iteration overhead.
+* Result: small but measurable reduction in CPU overhead per call, predictable loop cost, and fewer short-lived objects.
+
 
 ```dart
     // remove blocked sequences
