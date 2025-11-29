@@ -162,10 +162,12 @@ This section compiles all the Business Questions designed and implemented across
 
 ## 4. Design, Implement & Justify Micro-optimizations
 ### Flutter
-1. Linter: we use the default options used by the flutter repo (https://github.com/flutter/flutter/blob/master/analysis_options.yaml). With this analysis we found more than 753 fixes that were applicable (the first time that we installed the linter we found >100fixes):
+
+####1. Linter: 
+We use the default options used by the flutter repo (https://github.com/flutter/flutter/blob/master/analysis_options.yaml). With this analysis we found more than 753 fixes that were applicable (the first time that we installed the linter we found >100fixes):
 <img width="1527" height="1079" alt="image" src="https://github.com/user-attachments/assets/6f74df38-277d-47b6-95eb-99f8fdc0696b" />
 
-2. Microoptimization #1 (Protocols - View lookup and widget reuse):
+####2. Microoptimization #1 (Protocols - View lookup and widget reuse):
 
 FutureBuilder in ListView ItemBuilder 
 * Creates async operation for every list item on every build
@@ -192,6 +194,39 @@ Before:
         isLoading = false;
         notifyListeners();
       },
+```
+
+####2. Microoptimization #2 (YYYY):
+
+COSA BLA BLA
+* 
+
+Before: 
+
+```dart
+
+```
+
+####3. Microoptimization #3 (YYYY):
+
+COSA BLA BLA
+* 
+
+Before: 
+
+```dart
+
+```
+
+####4. Microoptimization #4 (YYYY):
+
+COSA BLA BLA
+* 
+
+Before: 
+
+```dart
+
 ```
 
 
