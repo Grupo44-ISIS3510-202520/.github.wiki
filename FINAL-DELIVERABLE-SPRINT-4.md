@@ -165,7 +165,7 @@ This section compiles all the Business Questions designed and implemented across
 |----|----------|------|-----------|-------------|
 |13 |  |  |  | Maria Luisa |
 |14 |  |  |  | Ivan |
-|15 |  |  |  | Karen |
+|15 |  What is the number of users open the courses leaderboard when it is uploaded every week?  | Type 1 – App telemetry | Measures how relevant and how interested are the users in comparing their performance and being more competitive. | Karen |
 |16 | How often and how successfully do users complete training courses? | Type 3 – Feature validation | This question combines frequency (how often brigadists start and finish trainings) with success rate (how many complete all lessons and pass quizzes). Using completion and score events from the Training module plus aggregates from the new Training Leaderboard, we can identify which trainings are underused or too difficult, tune course difficulty and quiz thresholds, and adjust incentives (badges, ordering, reminders) to improve engagement and completion. | Mario |
 |17 | How many times do users access the CPR module? | Type 3 – Feature validation | It is important to know and understand the impact of the feature on the brigade, this will help us identify opportunities to improve or clean up unused features. | David |
 |18 |  |  |  | Jenn |
