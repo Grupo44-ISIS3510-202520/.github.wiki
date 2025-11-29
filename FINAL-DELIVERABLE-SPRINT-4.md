@@ -857,6 +857,21 @@ Compose Layout Inspector and the CPU profiler were used while repeatedly navigat
 | **Rationale** | Users should still receive helpful information when offline if the guidance was already generated before. If not, the system avoids silent failures by showing a clear offline message. This preserves UX quality and prevents the illusion that the feature is broken. |
 
 
+### Training Leaderboard
+
+Field | Value
+-- | --
+Event Description | The user opens the Training Leaderboard while offline or with an unstable connection
+System Response | The screen immediately loads the last cached leaderboard from local storage (Room/DataStore) and renders it in a LazyColumn. A banner is shown at the top: “You are offline. Showing cached leaderboard data (last updated X min ago).” Pull-to-refresh is disabled or visually greyed out while offline. When connectivity returns (global isOnline observer), the ViewModel triggers a background refresh from Firestore and updates both the UI and the “last updated” timestamp.
+Possible Antipatterns | #1 Blocked application, #2 Stuck progress notification, #3 Non-informative message, #4 Lost content
+Caching + Retrieving Strategy | On leaderboard open, the ViewModel first reads from the local leaderboard table, emits cached entries via StateFlow, and only then checks whether a remote refresh is needed (simple TTL-based debounce, e.g., skip if last refresh < 60s). When online and TTL expired, it fetches from Firestore (trainingProgress), diffs results, updates the UI state, and persists the new snapshot on disk.
+Storage Type | Room or Proto/DataStore (Kotlin)
+Stored Data Type | leaderboard_entries records: brigadistId, displayName, totalCompleted, weeklyCompleted, timeframe (ALL_TIME / LAST_7_DAYS), lastUpdatedMillis
+Rationale | The leaderboard must remain usable even when the network is not available, because brigadists may want to check their progress while on campus with poor connectivity. By always showing a cached version and clearly labelling it as “last updated … ago”, we avoid a blank or blocked screen, respect eventual connectivity principles, and prevent users from misinterpreting slightly stale rankings as errors.
+
+
+
+
 
 
 ## 6. Local Storage Strategies
@@ -921,6 +936,14 @@ override suspend fun saveReport(report: Report): Result<Unit> {
     catch (e: Exception) { Result.failure(e) }
 }
 ```
+
+#### Training & leaderboard)
+
+We store leaderboard entries on disk using a dedicated table backed by Room or DataStore. Each row contains: userId, displayName, totalCompleted, weeklyCompleted, timeframe, and lastUpdatedMillis.
+
+On Training screen start, the TrainingLeaderboardRepository loads both the training cards and the cached leaderboard snapshot. Cached data is emitted immediately to the UI so that brigadists see rankings even on cold start or with flaky connectivity.
+
+This approach reuses the local storage patterns already present in the Kotlin app (DataStore for protocol versions / brigadist count, EncryptedSharedPreferences for tokens, and Room for the offline report outbox), keeping the design consistent and making the leaderboard another disk-backed, offline-aware feature.
 
 
 ## 7. Multi-threading strategies
