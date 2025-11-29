@@ -362,7 +362,8 @@ After:
 
 ### Kotlin
 #### Profiling Pre-Micro Optimizations
-<img width="850" height="400" alt="image" src="https://github.com/user-attachments/assets/dca9c5b7-2e8c-4c22-b6af-0fa65d89e134" />
+
+<img width="850" height="425" alt="image" src="https://github.com/user-attachments/assets/dca9c5b7-2e8c-4c22-b6af-0fa65d89e134" />
 The Android Studio profiler graph shows a noticeable CPU spike around 03:05, where usage rises sharply before stabilizing, indicating a resource-intensive operation such as screen transition or heavy processing. At that same point, memory consumption drops significantly, likely due to garbage collection or context switching. Overall memory usage is approximately 164.9 MB, distributed as Java: 43.6 MB, Native: 36.5 MB, Graphics: 15.3 MB, Stack: 1.9 MB, Code: 39.4 MB, and Others: 28.1 MB. The thread count is high at 112, including ConnectivityThr and multiple DefaultDispatch threads, suggesting extensive use of coroutines or dispatchers. While memory remains stable after the drop, the CPU spike and large thread pool indicate potential optimization opportunities in thread management and reducing heavy operations during UI transitions.
 
 ## 5. Eventual connectivity strategies
