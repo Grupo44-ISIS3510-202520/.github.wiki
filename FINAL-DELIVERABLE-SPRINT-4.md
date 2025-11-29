@@ -147,6 +147,16 @@ The “Past Reports” feature allows users to view all emergency reports they h
 
 ### Sprint 4
 
+| #  | Question | Type | Rationale | Responsible |
+|----|----------|------|-----------|-------------|
+|13 |  |  |  | Maria Luisa |
+|14 |  |  |  | Ivan |
+|15 |  |  |  | Karen |
+|16 |  |  |  | Mario |
+|17 |  |  |  | David |
+|18 |  |  |  | Jenn |
+
+
 ## 4. Design, Implement & Justify Micro-optimizations
 ### Flutter
 1. Linter: we use the default options used by the flutter repo (https://github.com/flutter/flutter/blob/master/analysis_options.yaml). With this analysis we found more than 753 fixes that were applicable (the first time that we installed the linter we found >100fixes):
