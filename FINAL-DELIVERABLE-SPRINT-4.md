@@ -321,6 +321,18 @@ Before:
 After: 
 
 ```dart
+    // remove blocked sequences
+    for (int i = 0, n = kBlockedSequences.length; i < n; i++) {
+      txt = txt.replaceAll(kBlockedSequences[i], '');
+    }
+
+    // keep only safe chars
+    final StringBuffer buf = StringBuffer();
+    final List<int> runes = txt.runes.toList();
+    for (int i = 0, n = runes.length; i < n; i++) {
+      final String ch = String.fromCharCode(runes[i]);
+      if (kSafeChars.hasMatch(ch)) buf.write(ch);
+    }
 
 ```
 
