@@ -1016,8 +1016,18 @@ This approach reuses the local storage patterns already present in the Kotlin ap
 
 ### Flutter
 
+- File: report_repository_impl
+  - Future.wait runs Firestore fetch and cache read at the same time
+  - compute() used for transforming `List<ReportModel>` to `List<Report>`
+
 ```dart
-// Execute both operations in parallel using Future.wait
+    if (isOnline) {
+      // MULTITHREADING STRATEGY 1: Parallel Operations
+      // Run Firestore fetch and cache check concurrently to reduce total wait time
+      List<ReportModel>? firestoreModels;
+      Object? firestoreError;
+      List<ReportModel>? cachedModels;.
+       // Execute both operations in parallel using Future.wait
       await Future.wait<void>([
         // Thread 1: Fetch from Firestore
         remoteDao.queryByUserId(userId).then((models) {
@@ -1030,7 +1040,17 @@ This approach reuses the local storage patterns already present in the Kotlin ap
           cachedModels = cached;
         }),
       ]);
+
+      if (firestoreModels != null) {
+        // MULTITHREADING STRATEGY 2: Isolate for CPU-intensive transformation
+        // Use compute() to run transformation in separate isolate
+        // This prevents blocking the main thread for large datasets
+        final List<Report> reports = await compute(
+          _transformModelsToEntitiesIsolate,
+          firestoreModels!,
+        );
 ```
+
 
 
 ### Kotlin
@@ -1087,38 +1107,22 @@ Each coroutine is tied to the ViewModel lifecycle, ensuring that long-running Fi
 
 
 ### Flutter
-- File: report_repository_impl
-  - `Future.wait` runs Firestore fetch and cache read at the same time
 
 ```dart
-    if (isOnline) {
-      // MULTITHREADING STRATEGY 1: Parallel Operations
-      // Run Firestore fetch and cache check concurrently to reduce total wait time
-      List<ReportModel>? firestoreModels;
-      Object? firestoreError;
-      List<ReportModel>? cachedModels;.
-       // Execute both operations in parallel using Future.wait
-      await Future.wait<void>([
-        // Thread 1: Fetch from Firestore
-        remoteDao.queryByUserId(userId).then((models) {
-          firestoreModels = models;
-        }).catchError((Object e) {
-          firestoreError = e;
-        }),
-        // Thread 2: Check cache simultaneously (for instant fallback if Firestore fails)
-        cacheDao.getCachedUserReports(userId).then((cached) {
-          cachedModels = cached;
-        }),
-      ]);
-
-      if (firestoreModels != null) {
-        // MULTITHREADING STRATEGY 2: Isolate for CPU-intensive transformation
-        // Use compute() to run transformation in separate isolate
-        // This prevents blocking the main thread for large datasets
-        final List<Report> reports = await compute(
-          _transformModelsToEntitiesIsolate,
-          firestoreModels!,
-        );
+// STRATEGY 1: Try cache manager first (fastest access)
+final FileInfo? fileInfo = await _cacheManager.getFileFromCache(cacheKey);
+      
+      if (fileInfo != null && fileInfo.validTill.isAfter(DateTime.now())) {
+        // Cache hit and still valid
+        final String jsonString = await fileInfo.file.readAsString();
+        final Map<String, dynamic> data = jsonDecode(jsonString) as Map<String, dynamic>;
+        
+        final List<dynamic>? reportsList = data['reports'] as List<dynamic>?;
+        if (reportsList != null) {
+          return reportsList
+              .map((dynamic json) => ReportModel.fromJson(json as Map<String, dynamic>))
+              .toList();
+        }
 ```
 
 ### Kotlin
