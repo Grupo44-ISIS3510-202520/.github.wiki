@@ -1119,6 +1119,7 @@ Each coroutine is tied to the ViewModel lifecycle, ensuring that long-running Fi
   - UI banner shows data source (Firestore / Cache / Hive), data age, auto-cleanup countdown, and last sync timestamp
   - <img width="330" height="59" alt="image" src="https://github.com/user-attachments/assets/2cc89b25-6277-4cbb-a99f-72565a1e5ba2" />
 
+File: report_cache_dao.dart
 
 ```dart
 // STRATEGY 1: Try cache manager first (fastest access)
