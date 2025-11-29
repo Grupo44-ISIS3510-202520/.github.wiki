@@ -846,6 +846,12 @@ Compose Layout Inspector and the CPU profiler were used while repeatedly navigat
 | **Cloud Storage**          | Firebase Storage                         | Stores the original protocol PDFs used by the RAG system. |
 | **Deployment**             | Google Cloud Run                         | Hosts the backend as a scalable, low-cost serverless container. |
 
+This feature also has a descriptive error in case of failure to ensure the best implementation for eventual connectivity. When the user types the query, the send button is enabled. Once the user taps Send, the app calls askQuestion() method, disables the button and TextField, and shows a spinner. if there is no in-flight request and no cached answer, it makes the first POST request (15-second timeout)If it fails with a 500 error, the failure is recorded and it waits 1 second. The second attempt times out, raising the failure count again and triggering a 2-second wait. If the third attempt were to be successful, the request returns a successful 200 OK, so the failure counter resets and the response is cached. The state then updates to RagSuccess with the fresh answer and sources. The UI re-enables the button and TextField, displays the answer card, and shows no “from cache” badge because the data came from a successful live request.
+
+![thumbnail_image](https://github.com/user-attachments/assets/f64f282b-ceed-4976-ad14-034fee8f364b)
+
+![thumbnail_image](https://github.com/user-attachments/assets/d2e23d7e-2951-4a51-b459-38debfc63aaf)
+
 
 
 ### Past Reports
