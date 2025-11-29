@@ -138,6 +138,44 @@ The “Past Reports” feature allows users to view all emergency reports they h
 ### Kotlin
 
 ## 5. Eventual connectivity strategies
+
+### RAG
+
+| Event Description | RAG Feature: The system retrieves relevant emergency-protocol sections from a vector store and uses an LLM to provide accurate, protocol-aligned answers |
+|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| System Response   | The system fetches the most relevant protocol fragments, feeds them to the LLM, and returns an answer strictly aligned with official emergency procedures |
+| Possible Antipatterns |  |
+| Caching + Retrieving Strategy | Vector-store retrieval with similarity search; optional in-memory caching for repeated queries |
+| Storage Type      | Vector database (e.g., embeddings store) |
+| Stored Data Type  | Text embeddings of emergency protocols; metadata for source tracing |
+| Rationale         | RAG ensures authoritative, protocol-based answers. Using retrieval + LLM minimizes hallucinations, guarantees alignment with institutional procedures, and provides trustworthy, up-to-date guidance for emergency contexts |
+
+### Past Reports
+
+| Event Description | The user tries to view their past reports but has no internet connection |
+|-------------------|---------------------------------------------------------------------------|
+| **System Response** | The system will notify the user that past reports require an internet connection and cannot be displayed offline. The list will remain empty, and an offline banner will be shown. |
+| **Possible Antipatterns** | #1 Blocked Application, #3 Non-informative message |
+| **Caching + Retrieving Strategy** | Not applicable/Not used |
+| **Storage Type** | Not applicable/Not used |
+| **Stored Data Type** | Not applicable/Not used |
+| **Rationale** | Past reports are stored in Firestore and must remain consistent with server data. Showing cached or partial reports may mislead the user or display outdated information. Blocking access when offline ensures data integrity, prevents user confusion, and avoids security risks associated with locally caching sensitive report history. |
+
+<br>
+
+
+| Event Description | The user opens a specific past report while offline |
+|-------------------|---------------------------------------------------------------------------|
+| **System Response** | The system displays the cached AI explanation if it exists. If no cached explanation is available, the system shows a brief offline message stating that the guidance cannot be loaded without internet. |
+| **Possible Antipatterns** | #3 Non-informative message with exception trace |
+| **Caching + Retrieving Strategy** | Cache fallback: show cached AI guidance when available |
+| **Storage Type** | Hive or SharedPreferences |
+| **Stored Data Type** | Cached AI guidance text (if previously generated) |
+| **Rationale** | Users should still receive helpful information when offline if the guidance was already generated before. If not, the system avoids silent failures by showing a clear offline message. This preserves UX quality and prevents the illusion that the feature is broken. |
+
+
+
+
 ## 6. Local Storage Strategies
 ## 7. Multi-threading strategies
 ## 8. Caching strategies
