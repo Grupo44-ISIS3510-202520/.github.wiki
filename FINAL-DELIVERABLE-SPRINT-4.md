@@ -264,7 +264,29 @@ final NotificationService _service;
               ),
 ```
 
+
+
+**The steps performed for this specific scenario were:**
+* The user opened the app
+* The user navigated to the training screen
+* The images were loaded automatically
+* The user switched repeatedly between the main screen (emergency dashboard) and the training screen. 
+
 **Before - Profiling photos and analysis:**
+
+<img width="1527" height="862" alt="image" src="https://github.com/user-attachments/assets/72e7a988-0458-411d-b034-49c1e2517e96" />
+
+There is little to no CPU usage while the user is merely opening the training screen. The threads show little activity, evidencing a low workload overall.  There is an initial spike approximately 2 seconds into the recording, which was caused by the user switching into the training screen for the first time since opening the app. 
+
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/fb79b18d-803b-4e8b-8063-81751707b981" />
+
+In this screenshot, it is evident that the app doesn’t use an excessive amount of memory, and that the Garbage Collection has been called multiple times. The usage, however, seems to be getting close to the full capacity. There is relatively high number of Garbage Collection events, but this is because of the scenario that is being currently studied, as every time the user switches screens, Flutter disposes of the widgets and associated objects it no longer needed.
+
+<img width="1899" height="299" alt="image" src="https://github.com/user-attachments/assets/391ee087-503d-4a42-abba-9d6761b80445" />
+
+
+During this scenario, the seconds per frame remained in the acceptable range of less than 16 ms. It came close to the limit, however, when switching repeatedly between the home screen and the training screen. 
+
 
 After: 
 
@@ -300,6 +322,19 @@ This significantly improves performance, especially in scrollable views where im
 ```
 
 **After - Profiling photos and analysis:**
+
+<img width="1882" height="516" alt="image" src="https://github.com/user-attachments/assets/7fdb2f78-44c7-494e-8af3-69682bbd0555" />
+
+There is a significant decrease in the time per frame, showing a definite improvement on the performance. The peaks on the start of the recording, which are a result of the user switching screens, are still within the acceptable limit. 
+
+<img width="1450" height="779" alt="image" src="https://github.com/user-attachments/assets/1b99ffcf-8a02-4c6a-b7b1-5ad4ad8ba001" />
+
+There is not much difference on the CPU usage. However, there is an improvement when it comes to the threads listed in the dashboard, as in the original screenshot showed a total of 113 threads instead of 98. 
+
+
+<img width="1705" height="665" alt="image" src="https://github.com/user-attachments/assets/f39c0bab-c7d2-4689-ade9-f21516a46877" />
+
+There is a slight decrease on the garbage collection events, which shows a slight improvement on the memory management of the scenario. 
 
 #### 4. Microoptimization #3 (improvements of for-each to indexed for):
 
