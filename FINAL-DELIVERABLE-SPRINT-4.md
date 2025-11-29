@@ -1087,22 +1087,25 @@ Each coroutine is tied to the ViewModel lifecycle, ensuring that long-running Fi
 
 
 ### Flutter
+- File: report_repository_impl
+  - `Future.wait` runs Firestore fetch and cache read at the same time
+  - Only uses isolates for lists with more than 50 items
+  - Cache writes handled asynchronously with `unawaited()` so it doesn’t delay UI response
 
 ```dart
-// STRATEGY 1: Try cache manager first (fastest access)
-final FileInfo? fileInfo = await _cacheManager.getFileFromCache(cacheKey);
-      
-      if (fileInfo != null && fileInfo.validTill.isAfter(DateTime.now())) {
-        // Cache hit and still valid
-        final String jsonString = await fileInfo.file.readAsString();
-        final Map<String, dynamic> data = jsonDecode(jsonString) as Map<String, dynamic>;
-        
-        final List<dynamic>? reportsList = data['reports'] as List<dynamic>?;
-        if (reportsList != null) {
-          return reportsList
-              .map((dynamic json) => ReportModel.fromJson(json as Map<String, dynamic>))
-              .toList();
-        }
+// Execute both operations in parallel using Future.wait
+      await Future.wait<void>([
+        // Thread 1: Fetch from Firestore
+        remoteDao.queryByUserId(userId).then((models) {
+          firestoreModels = models;
+        }).catchError((Object e) {
+          firestoreError = e;
+        }),
+        // Thread 2: Check cache simultaneously (for instant fallback if Firestore fails)
+        cacheDao.getCachedUserReports(userId).then((cached) {
+          cachedModels = cached;
+        }),
+      ]);
 ```
 
 ### Kotlin
