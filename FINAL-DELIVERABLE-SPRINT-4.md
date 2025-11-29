@@ -450,6 +450,42 @@ There is no longer a huge evidence for frame jank and allocation churn as it use
 
 The Android Studio profiler graph shows a noticeable CPU spike around 03:05, where usage rises sharply before stabilizing, indicating a resource-intensive operation such as screen transition or heavy processing. At that same point, memory consumption drops significantly, likely due to garbage collection or context switching. Overall memory usage is approximately 164.9 MB, distributed as Java: 43.6 MB, Native: 36.5 MB, Graphics: 15.3 MB, Stack: 1.9 MB, Code: 39.4 MB, and Others: 28.1 MB. The thread count is high at 112, including ConnectivityThr and multiple DefaultDispatch threads, suggesting extensive use of coroutines or dispatchers. While memory remains stable after the drop, the CPU spike and large thread pool indicate potential optimization opportunities in thread management and reducing heavy operations during UI transitions.
 
+<img src="https://github.com/user-attachments/assets/9c79e451-dcc1-414a-b715-6994878a2e7c" style="width:100%; height:auto;" alt="image" />
+
+When you change applications (open the camera or the application to view the pdf) there is a valley in memory usage, while it is evident that processor usage decreases significantly. The Android Studio profiler graph shows stable CPU usage with minor fluctuations, indicating moderate operations without heavy processing spikes. Memory consumption is higher at approximately 198.8 MB, distributed as Java: 52.8 MB, Native: 39.6 MB, Graphics: 35.1 MB, Stack: 2 MB, Code: 44.8 MB, and Others: 24.4 MB. The Graphics memory increase suggests intensive UI rendering or image-related tasks. Thread count is notably high at 133, including ConnectivityThr and multiple DefaultDispatch threads, pointing to extensive coroutine or dispatcher usage. Unlike the previous scenario, memory remains consistently high with no sharp garbage collection drops, highlighting potential optimization opportunities in graphics handling and thread management.
+
+<img src="https://github.com/user-attachments/assets/e1c286fa-f5ba-4ef8-bf41-4b7da39da799" style="width:100%; height:auto;" alt="image" />
+
+When you enter the profile screen, there are quite obvious changes in the change in resource consumption. The profiler shows no CPU bottlenecks, as utilization remains steady without sharp peaks. However, memory allocation is significant at 209.9 MB, with Graphics (58.7 MB) and Native (43.9 MB) being major contributors. This pattern indicates that rendering operations and native components are key drivers of resource usage. Additionally, the thread count of 159 is unusually high, signaling potential inefficiencies in concurrency management. Although performance appears stable, these factors highlight opportunities for optimization in UI rendering and thread lifecycle control.
+
+<img src="https://github.com/user-attachments/assets/630e678f-352e-4b95-989b-01ce4bec4679" style="width:100%; height:auto;" alt="image" />
+
+Complete visualization of the performance shot for the application.
+
+<img src="https://github.com/user-attachments/assets/e2d57bb3-291c-4c06-9ddd-a1f66b4006dc" style="width:100%; height:auto;" alt="image" />
+
+This shows a considerable increase in the use of resources when these types of actions are carried out. A high load can be seen in the Render thread.
+
+<img src="https://github.com/user-attachments/assets/c6804c44-6d74-43f3-9718-a15f7fcb4b0e" style="width:100%; height:auto;" alt="image" />
+<img src="https://github.com/user-attachments/assets/5cf424b8-ba9a-4e8f-b55d-b485a771cc10" style="width:100%; height:auto;" alt="image" />
+<img src="https://github.com/user-attachments/assets/4a566b46-5b11-4e2b-83cc-9e2ca5b13234" style="width:100%; height:auto;" alt="image" />
+
+
+The last images are from the Android Studio Profiler visualizes memory allocation across threads and functions, helping identify performance bottlenecks and inefficient memory usage. The x-axis represents cumulative memory allocation, reaching up to 384 MB, while the y-axis shows call stack depth. Key functions like pthread_start(void), android::Thread::threadLoop(void), and CanvasContext::draw(bool) dominate the graph, indicating intensive rendering and thread activity. The presence of operator new(unsigned long) suggests frequent dynamic memory allocations, possibly contributing to memory pressure.
+
+
+<img src="https://github.com/user-attachments/assets/228bfedc-62b4-4193-9a93-e1b56da27cc1" style="width:100%; height:auto;" alt="image" />
+
+The graph reveals uneven CPU frequency scaling across the 8 cores, with several cores—particularly CPU 0 and CPU 1—reaching peaks of 2.2 GHz while others remain idle or underutilized. This suggests a workload distribution favoring specific threads, likely tied to foreground tasks or rendering operations. The frequency bars show dynamic adjustments, indicating active power management, but the lack of uniform engagement across cores may point to missed parallelization opportunities or thread affinity constraints. The timestamped tooltip confirms a moment of high demand, possibly during a UI interaction or compute-intensive task.
+
+<img src="https://github.com/user-attachments/assets/90fdb165-8540-42ae-abfb-0f0748f096fe" style="width:100%; height:auto;" alt="image" />
+
+The battery graph shows a stable 100% capacity and a consistent charge level of 1,000,000 µAh throughout the observed period, indicating no significant drain or fluctuation. However, the current line exhibits noticeable oscillations around the 1,000,000 µA mark, suggesting active power consumption likely tied to background processes or intermittent hardware usage. These fluctuations may reflect short bursts of activity such as rendering, sensor polling, or network operations, even though the overall battery health appears uncompromised.
+
+<img src="https://github.com/user-attachments/assets/ef998cc9-e55e-4c8b-9b5c-caaf8809e986" style="width:100%; height:auto;" alt="image" />
+
+The profiler shows no CPU bottlenecks, as utilization remains steady without sharp peaks. However, memory allocation is significant at 209.9 MB, with Graphics (58.7 MB) and Native (43.9 MB) being major contributors. This pattern indicates that rendering operations and native components are key drivers of resource usage. Additionally, the thread count of 159 is unusually high, signaling potential inefficiencies in concurrency management. Although performance appears stable, these factors highlight opportunities for optimization in UI rendering and thread lifecycle control.
+
 ## 5. Eventual connectivity strategies
 
 ### RAG
