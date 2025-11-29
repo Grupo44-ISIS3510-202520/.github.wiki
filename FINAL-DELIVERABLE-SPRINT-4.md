@@ -935,7 +935,9 @@ Persist a local copy of the user's reports list so the app can display past repo
 ```
 
 Image:
-<img src="https://github.com/user-attachments/assets/aeb0c07b-c311-470a-be7d-38bd09e9ea05" style="width:50%; height:auto;" alt="image" />
+
+
+<img src="https://github.com/user-attachments/assets/aeb0c07b-c311-470a-be7d-38bd09e9ea05" style="width:30%; height:auto;" alt="image" />
 
 
 
