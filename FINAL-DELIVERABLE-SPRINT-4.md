@@ -892,7 +892,9 @@ Rationale | The leaderboard must remain usable even when the network is not avai
 ## 6. Local Storage Strategies
 
 **Hive (Local Database) — Used for storing user reports offline fallback**
+
 Files: report_cache_dao.dart
+
 Integrated in: report_repository_impl.dart, reports_list_viewmodel.dart
 
 Persist a local copy of the user's reports list so the app can display past reports when offline. This prevents the #1 Blocked Application antipattern while maintaining data integrity by showing a clear "cached data" indicator.
