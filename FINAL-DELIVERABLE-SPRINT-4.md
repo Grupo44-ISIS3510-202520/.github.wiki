@@ -177,6 +177,12 @@ We use the default options used by the flutter repo (https://github.com/flutter/
 * If the ViewModel is created multiple times, this can slowly increase memory usage.
 * The listener might try to call notifyListeners() after the ViewModel has been disposed, which could cause unexpected behavior or errors.
 
+**The steps performed for this specific scenario were:**
+* Open the app
+* Go to the notifications screen
+* Then scroll all the notifications
+* Open 10 notifications cards
+
 
 **Before:**
 
@@ -197,7 +203,16 @@ We use the default options used by the flutter repo (https://github.com/flutter/
 ```
 
 **Before - Profiling photos and analysis:**
-TODO
+
+<img width="1879" height="724" alt="image" src="https://github.com/user-attachments/assets/b88176d2-7bbe-49e1-b2ea-a7f3850ec85b" />
+
+There is a very high number of Garbage Collection events, and the usage is eding close to the capacity limit. 
+
+<img width="1863" height="337" alt="image" src="https://github.com/user-attachments/assets/a4eb9cc2-747c-4717-b8bd-b01d64175df5" />
+
+
+There is a significant issue in performance, as all the frames are consistently hitting the time limits. This constant approach to the limit shows that there is no specific event triggering this issue, but rather, it is embedded in the nature of the features related to this scenario. 
+
 
 **Performance Improvement**
 
@@ -235,12 +250,28 @@ final NotificationService _service;
 
 **After - Profiling photos and analysis:**
 
+<img width="1866" height="719" alt="image" src="https://github.com/user-attachments/assets/80682da6-f771-4347-afc4-b0f2edac448b" />
+
+There was a decrease in the Garbage Collection events, which is an improvement as too many of these events may signify poor memory management. With this decrease, the main thread will be blocked less often by the Garbage Collector. 
+
+<img width="1885" height="354" alt="image" src="https://github.com/user-attachments/assets/6e917966-c4b5-469d-8252-ffcb4166a691" />
+
+After the microoptimization, there is a clear improvement. Even if some frames get close to the limit, they no longer surpass it on any frame and there are new recorded lows that couldn’t be previously reached. 
+
+
+
 #### 3. Microoptimization #2 (Cached network image in trainings):
 
 **Why it affects performance**
 * Image.network fetches the image again each time it is rebuilt (e.g., during scrolling). This causes unnecessary network requests and bandwidth consumption.
 * Repeated image downloads can block the UI thread, leading to visible lag or jank.
- 
+
+**The steps performed for this specific scenario were:**
+* The user opened the app
+* The user navigated to the training screen
+* The images were loaded automatically
+* The user switched repeatedly between the main screen (emergency dashboard) and the training screen. 
+
 
 **Before:**
 
@@ -264,13 +295,6 @@ final NotificationService _service;
               ),
 ```
 
-
-
-**The steps performed for this specific scenario were:**
-* The user opened the app
-* The user navigated to the training screen
-* The images were loaded automatically
-* The user switched repeatedly between the main screen (emergency dashboard) and the training screen. 
 
 **Before - Profiling photos and analysis:**
 
