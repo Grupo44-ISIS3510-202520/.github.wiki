@@ -145,8 +145,9 @@ This section compiles all the Business Questions designed and implemented across
 |8 | How often do users access emergency protocols or alerts in offline mode? | Type 3 – New feature validation | Validates if offline mode is actually useful during connectivity loss and ensures critical data is reachable.| Ivan |
 |9 | What percentage of users open the courses leaderboard when it is uploaded every week? | Type 1 – App telemetry | Measures how relevant and how interested are the users in comparing their performance and being more competitive.| Karen |
 |10 | What is the avarage brigadist availability distribution on a week? | Type 4 – Benefit from data | It allows the safety department at the campus management office to know how many student brigadists are available in a moment and plan accordingly| Mario |
-|11 | How many times do users access the CPR module? | Type 3 – Feature validation | It is important to know and understand the impact of the feature on the brigade, this will help us identify opportunities to improve or clean up unused features. | David |
+|11 | What is the percentage of use of the photos in reports feature? | Type 3 – Feature validation | It is important to know and understand the impact of the feature on the brigade, this will help us identify opportunities to improve or clean up unused features. | David |
 |12 | How many emergency logs or feedback reports are submitted after drills or real emergencies? | Type 2 – User experience improvement | Tracks continuous improvement culture by measuring participation and feedback submission rates after incidents.| Jenn|
+|EXTRA | What is the percentage of use of the audio records in reports feature? | Type 3 – Feature validation | It is important to know and understand the impact of the feature on the brigade, this will help us identify opportunities to improve or clean up unused features. | David |
 
 ### Sprint 4
 
@@ -156,7 +157,7 @@ This section compiles all the Business Questions designed and implemented across
 |14 |  |  |  | Ivan |
 |15 |  |  |  | Karen |
 |16 |  |  |  | Mario |
-|17 |  |  |  | David |
+|17 | How many times do users access the CPR module? | Type 3 – Feature validation | It is important to know and understand the impact of the feature on the brigade, this will help us identify opportunities to improve or clean up unused features. | David |
 |18 |  |  |  | Jenn |
 
 
