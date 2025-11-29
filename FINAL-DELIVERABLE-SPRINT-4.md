@@ -31,8 +31,6 @@ The revenue model is based on donations, which aligns with the mission of keepin
 
 ## 2. Implemented Features
 
-# Features by Sprint
-
 ## Sprint 2
 
 ### Phone Sensor Features
