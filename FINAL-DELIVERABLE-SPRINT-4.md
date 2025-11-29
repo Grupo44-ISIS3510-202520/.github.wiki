@@ -237,7 +237,9 @@ final NotificationService _service;
 
 #### 3. Microoptimization #2 (Cached network image in trainings):
 
-* COSA BLA BLA
+**Why it affects performance**
+* Image.network fetches the image again each time it is rebuilt (e.g., during scrolling). This causes unnecessary network requests and bandwidth consumption.
+* Repeated image downloads can block the UI thread, leading to visible lag or jank.
  
 
 **Before:**
@@ -265,6 +267,11 @@ final NotificationService _service;
 **Before - Profiling photos and analysis:**
 
 After: 
+
+**Performance Improvement**
+We replaced Image.network with CachedNetworkImage for image loading. The previous implementation downloaded the image from the network every time it was displayed, without using any cache. The new solution stores images locally (disk/memory cache) and reuses them instead of re-downloading.
+
+This significantly improves performance, especially in scrollable views where images rebuild often. By enabling caching, network usage is reduced, images load faster, and scrolling becomes smoother.
 
 ```dart
 // Performance optimization: Use CachedNetworkImage to cache images
@@ -350,26 +357,7 @@ After:
 
 **After - Profiling photos and analysis:**
 
-#### 5. Microoptimization #4 (YYYY):
 
-* COSA BLA BLA
- 
-
-Before: 
-
-```dart
-
-```
-
-**Before - Profiling photos and analysis:**
-
-After: 
-
-```dart
-
-```
-
-**After - Profiling photos and analysis:**
 
 
 ### Kotlin
