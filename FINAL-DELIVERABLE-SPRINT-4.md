@@ -168,36 +168,74 @@ This section compiles all the Business Questions designed and implemented across
 We use the default options used by the flutter repo (https://github.com/flutter/flutter/blob/master/analysis_options.yaml). With this analysis we found more than 753 fixes that were applicable (the first time that we installed the linter we found >100fixes):
 <img width="1527" height="1079" alt="image" src="https://github.com/user-attachments/assets/6f74df38-277d-47b6-95eb-99f8fdc0696b" />
 
-#### 2. Microoptimization #1 (Protocols - View lookup and widget reuse):
+#### 2. Microoptimization #1 (Notifications fix to avoid memory leaks):
 
-FutureBuilder in ListView ItemBuilder 
-* Creates async operation for every list item on every build
-* If there are 20 protocols, builds 20 FutureBuilders on every frame
-* Each FutureBuilder reads from SharedPreferences (I/O operation)
-* During scrolling: Hundreds of disk reads per second
 
-Before: 
+**Why this affects performance**
+
+* The Firebase listener keeps running even after the ViewModel is no longer in use.
+* If the ViewModel is created multiple times, this can slowly increase memory usage.
+* The listener might try to call notifyListeners() after the ViewModel has been disposed, which could cause unexpected behavior or errors.
+
+
+**Before:**
 
 ```dart
- StreamSubscription<List<ProtocolModel>>? _subscription;
+  final NotificationService _service;
+  String? _lastMessage;
+  String? get lastMessage => _lastMessage;
 
-  void init() {
-    _subscription?.cancel();
-    isLoading = true;
+  Future<void> init() async {
+    await _service.init();
 
-    _subscription = getProtocolsStream().listen(
-      (List<ProtocolModel> list) {
-        _all = list;
-        isLoading = false;
-        notifyListeners();
-      },
-      onError: (_) {
-        isLoading = false;
-        notifyListeners();
-      },
+    // escucha mensajes cuando app está abierta
+    _service.listenForeground((RemoteMessage message) {
+      _lastMessage = message.notification?.title ?? 'Mensaje sin título';
+      notifyListeners();
+    });
+  }
 ```
 
-#### 3. Microoptimization #2 (YYYY):
+**Before - Profiling photos and analysis:**
+TODO
+
+**Performance Improvement**
+
+* The listener is now properly cancelled when the ViewModel is disposed.
+* This prevents it from continuing to receive messages after the ViewModel is no longer active, avoiding: unnecessary memory usage, multiple listener instances being created over time, and callbacks being triggered on a disposed object.
+* By adding the dispose() method and cancelling the subscription, the ViewModel now cleans up resources correctly and avoids potential leaks.
+
+After: 
+
+```dart
+final NotificationService _service;
+  String? _lastMessage;
+  StreamSubscription<RemoteMessage>? _foregroundSub;
+  
+  String? get lastMessage => _lastMessage;
+
+  Future<void> init() async {
+    await _service.init();
+
+    // escucha mensajes cuando app está abierta
+    _service.listenForeground((RemoteMessage message) {
+      _lastMessage = message.notification?.title ?? 'Mensaje sin título';
+      notifyListeners();
+    });
+  }
+
+    @override
+  void dispose() {
+    _foregroundSub?.cancel();
+    super.dispose();
+  }
+}
+
+```
+
+**After - Profiling photos and analysis:**
+
+#### 3. Microoptimization #2 (Cached network image in trainings):
 
 * COSA BLA BLA
  
