@@ -55,7 +55,7 @@ The revenue model is based on donations, which aligns with the mission of keepin
 
 ### Smart Features
 - AI-generated emergency instructions + text-to-speech (Flutter)
-- CPR external API fallback (only in Kotlin)
+- CPR external API fallback + text-to-speech (only in Kotlin)
 
 ### Authentication
 - Email/password authentication with Firebase (Flutter + Kotlin)
