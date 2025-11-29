@@ -198,36 +198,66 @@ Before:
 
 #### 3. Microoptimization #2 (YYYY):
 
-COSA BLA BLA
-* 
+* COSA BLA BLA
+ 
 
-Before: 
+**Before:**
 
 ```dart
 
 ```
+
+**Before - Profiling photos and analysis:**
+
+After: 
+
+```dart
+
+```
+
+**After - Profiling photos and analysis:**
 
 #### 4. Microoptimization #3 (YYYY):
 
-COSA BLA BLA
-* 
+* COSA BLA BLA
+ 
 
 Before: 
 
 ```dart
 
 ```
+
+**Before - Profiling photos and analysis:**
+
+After: 
+
+```dart
+
+```
+
+**After - Profiling photos and analysis:**
 
 #### 5. Microoptimization #4 (YYYY):
 
-COSA BLA BLA
-* 
+* COSA BLA BLA
+ 
 
 Before: 
 
 ```dart
 
 ```
+
+**Before - Profiling photos and analysis:**
+
+After: 
+
+```dart
+
+```
+
+**After - Profiling photos and analysis:**
 
 
 ### Kotlin
