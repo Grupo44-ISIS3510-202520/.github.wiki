@@ -5,10 +5,9 @@ This is the final deliverable for **Sprint 4**, consolidating all remaining func
 ## Table of Contents
 - [1. Value Proposition](#1-value-proposition)
 - [2. Implemented Features](#2-implemented-features)
-  - [Features by Sprint](#features-by-sprint)
-    - [Sprint 2](#sprint-2)
-    - [Sprint 3](#sprint-3)
-    - [Sprint 4](#sprint-4)
+  - [Sprint 2](#sprint-2)
+  - [Sprint 3](#sprint-3)
+  - [Sprint 4](#sprint-4)
 - [3. Implemented Business Questions](#3-implemented-business-questions)
   - [Sprint 2](#sprint-2-1)
   - [Sprint 3](#sprint-3-1)
