@@ -118,6 +118,7 @@ The RAG (Retrieval-Augmented Generation) feature provides an intelligent assista
 The “Past Reports” feature allows users to view all emergency reports they have previously submitted, enabling better tracking, validation, and personal record-keeping of past incidents. In past sprints, users can file new reports but they couldn't review their history, which limits. This new feature introduces a dedicated screen that retrieves all reports associated with the authenticated user from Firestore and displays them in a list.
 
 **3. Leaderboards in Training**
+We extended the Kotlin Training module with a leaderboard that ranks brigadists by completed trainings. The leaderboard lives inside the Training section and exposes two timeframes: All time (total trainings completed) and Last 7 days (weekly completions). Each row shows the brigadist’s display name, total completed trainings, weekly completions, and a small medal/badge for the top positions, allowing brigadists to quickly compare their progress and stay motivated to finish courses and quizzes.
 
 
 ## 3. Implemented Business Questions
