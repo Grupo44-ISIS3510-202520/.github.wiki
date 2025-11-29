@@ -204,7 +204,23 @@ Before:
 **Before:**
 
 ```dart
-
+              SizedBox(
+                width: 70,
+                height: 70,
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(12),
+                  child: Image.network(
+                    card.imageUrl,
+                    fit: BoxFit.cover,
+                    errorBuilder: (BuildContext context, Object error, StackTrace? stackTrace) {
+                      return Container(
+                        color: Colors.grey[200],
+                        child: const Icon(Icons.error),
+                      );
+                    },
+                  ),
+                ),
+              ),
 ```
 
 **Before - Profiling photos and analysis:**
@@ -212,6 +228,28 @@ Before:
 After: 
 
 ```dart
+// Performance optimization: Use CachedNetworkImage to cache images
+              SizedBox(
+                width: 70,
+                height: 70,
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(12),
+                  child: CachedNetworkImage(
+                    imageUrl: card.imageUrl,
+                    fit: BoxFit.cover,
+                    placeholder: (BuildContext context, String url) => Container(
+                      color: Colors.grey[200],
+                      child: const Center(child: CircularProgressIndicator(strokeWidth: 2)),
+                    ),
+                    errorWidget: (BuildContext context, String url, dynamic error) {
+                      return Container(
+                        color: Colors.grey[200],
+                        child: const Icon(Icons.error),
+                      );
+                    },
+                  ),
+                ),
+              ),
 
 ```
 
