@@ -937,7 +937,7 @@ override suspend fun saveReport(report: Report): Result<Unit> {
 }
 ```
 
-#### Training & leaderboard)
+#### Training & leaderboard
 
 We store leaderboard entries on disk using a dedicated table backed by Room or DataStore. Each row contains: userId, displayName, totalCompleted, weeklyCompleted, timeframe, and lastUpdatedMillis.
 
@@ -990,6 +990,14 @@ viewModelScope.launch {
 }
 ```
 
+#### Training & leaderboard
+
+The TrainingLeaderboardViewModel uses viewModelScope with Dispatchers.IO to perform leaderboard work off the main thread. On screen load, we launch a coroutine that first reads cached entries from Room/DataStore and then, in parallel, calls Firestore for fresh data.
+
+The Firestore fetch is split into two asynchronous branches using async (all-time and last-7-days aggregations). Once both complete, the ViewModel merges and sorts the results, computes medals, and updates a single StateFlow<LeaderboardUiState> consumed by the composable leaderboard screen.
+
+Each coroutine is tied to the ViewModel lifecycle, ensuring that long-running Firestore listeners and jobs are cancelled in onCleared(). This keeps the Training screen responsive, avoids blocking the UI during heavy aggregations, and prevents leaks when navigating between training, profile, and report screens.
+
 ## 8. Caching strategies
 
 ### Kotlin
@@ -1033,6 +1041,18 @@ suspend fun clearCache() = withContext(Dispatchers.IO) {
 How the app uses the cache:
 - `ProtocolsViewModel.downloadProtocolForViewing` calls `CachedFileDownloader.downloadFile(...)` and opens the local file if present.
 - The app shows cache size (`getCacheSize`) and allows clearing with `clearCache()` which evicts both OkHttp and file caches.
+
+#### Training & leaderboard:
+
+The Training Leaderboard uses a two-level cache:
+
+Disk cache: Room/DataStore for leaderboard_entries, providing fast cold starts and offline access.
+
+In-memory cache: an in-memory map or small LruCache keyed by timeframe (ALL_TIME, LAST_7_DAYS) to reuse parsed lists across recompositions and configuration changes.
+
+A simple time-based TTL (e.g., 60 seconds) is applied before hitting Firestore again. If the last refresh is recent, the repository serves from in-memory + disk cache only, reducing read costs and avoiding unnecessary network work.
+
+Training images continue to rely on Coil’s memory + disk cache, so leaderboard rows that embed the training card thumbnail benefit from the same optimized image pipeline used in the Training module. Together, these caches minimize latency and network usage while keeping rankings and training visuals fresh for brigadists.
 
 ## 9. Ethics video
 https://youtu.be/5jw44PdJbZM
