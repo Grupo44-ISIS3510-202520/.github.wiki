@@ -130,12 +130,21 @@ The “Past Reports” feature allows users to view all emergency reports they h
 | 3 | What certificates have I not completed yet? | Type 2 – Direct user experience improvement | Enhances user experience by giving brigadists a clear view of their progress and pending certifications, encouraging continuous engagement. |
 | 4 | What has changed about the protocols since my last session? | Type 2 – Direct user experience improvement | Keeps brigadists updated with the latest procedures, reducing mistakes due to outdated information and improving readiness during emergencies. |
 | 5 | How many people finish the courses? | Type 3 – New or updated features | Evaluates the effectiveness of the educational component of the app and measures user commitment to training, which is crucial for validating the learning features. |
-| 6 | How often do users use the Use current location button, and how long does it take them to fill out the report? | Type 2 – Direct user experience improvement | This question helps evaluate the efficiency and usability of the emergency reporting process. By analyzing how often users use the “Use current location” button and the time it takes to complete a report, we can identify if the feature is intuitive and effective during stressful situations. If users rarely use it or take too long, it may indicate design or accessibility issues that delay response times, which is critical in emergencies. |
-| 6 | How often do users use the Use current location button, and how long does it take them to fill out the report? | Type 2 – Direct user experience improvement | This question helps evaluate the efficiency and usability of the emergency reporting process. By analyzing how often users use the “Use current location” button and the time it takes to complete a report, we can identify if the feature is intuitive and effective during stressful situations. If users rarely use it or take too long, it may indicate design or accessibility issues that delay response times, which is critical in emergencies. |
+| 6 | How often do users use the Use current location button? | Type 2 – Direct user experience improvement | This question helps evaluate the efficiency and usability of the emergency reporting process. By analyzing how often users use the “Use current location” button, we can identify if the feature is intuitive and effective during stressful situations. |
 | EXTRA | What are the most common times when emergencies occur?  | Type 4 - Benefits from data | Makes easiest the task of assign brigade members and resources in critical moments. |
 | EXTRA | What are the most common places where emergencies occur? | Type 4 - Benefits from data |  Helps to identify geographical patterns that are useful to planificate and prevent. |
 
 ### Sprint 3
+
+| # | Question | Type | Rationale| Responsible |
+|-- | -- | -- | --| --|
+|7 | How long does it take for brigade members to receive and acknowledge an emergency alert? | Type 1 – App telemetry | Measures the effectiveness and delay of real-time notifications during emergencies, ensuring faster coordination between users and brigade members.| Maria Luisa |
+|8 | How often do users access emergency protocols or alerts in offline mode? | Type 3 – New feature validation | Validates if offline mode is actually useful during connectivity loss and ensures critical data is reachable.| Ivan |
+|9 | What percentage of users open the courses leaderboard when it is uploaded every week? | Type 1 – App telemetry | Measures how relevant and how interested are the users in comparing their performance and being more competitive.| Karen |
+|10 | What is the avarage brigadist availability distribution on a week? | Type 4 – Benefit from data | It allows the safety department at the campus management office to know how many student brigadists are available in a moment and plan accordingly| Mario |
+|11 | How many times do users access the CPR module? | Type 3 – Feature validation | It is important to know and understand the impact of the feature on the brigade, this will help us identify opportunities to improve or clean up unused features. | David |
+|12 | How many emergency logs or feedback reports are submitted after drills or real emergencies? | Type 2 – User experience improvement | Tracks continuous improvement culture by measuring participation and feedback submission rates after incidents.| Jenn|
+
 ### Sprint 4
 
 ## 4. Design, Implement & Justify Micro-optimizations
