@@ -542,8 +542,156 @@ The profiler shows no CPU bottlenecks, as utilization remains steady without sha
 
 
 ## 6. Local Storage Strategies
+
+### Kotlin
+- DataStore (preferences) — used for protocol version mapping.
+  - File: `ProtocolVersionDataStore.kt`
+  - Purpose: persist a small JSON map of protocol names → versions so the app can detect updates.
+  - Key functions (already implemented):
+
+```kotlin
+// readLocalVersions(): Map<String,String>
+suspend fun readLocalVersions(): Map<String, String> {
+    val jsonString = dataStore.data.map { preferences ->
+        preferences[PROTOCOL_VERSIONS_KEY]
+    }.first()
+
+    if (jsonString.isNullOrEmpty()) return emptyMap()
+    return try {
+        val type = object : TypeToken<Map<String, String>>() {}.type
+        gson.fromJson(jsonString, type)
+    } catch (e: Exception) { emptyMap() }
+}
+
+// saveLocalVersions(versions: Map<String,String>)
+suspend fun saveLocalVersions(versions: Map<String, String>) {
+    val jsonString = gson.toJson(versions)
+    dataStore.edit { preferences ->
+        preferences[PROTOCOL_VERSIONS_KEY] = jsonString
+    }
+}
+```
+
+- Room (SQLite) — used for persistent domain entities (reports).
+  - Files: `AppDatabase.kt`, `ReportDao.kt`, `ReportLocalService.kt`.
+  - The project uses a single `AppDatabase` with a `ReportDao` and accesses it via a `ReportLocalService` that wraps DAO calls.
+
+Example (existing pattern):
+
+```kotlin
+// AppDatabase singleton (used by ReportLocalService)
+fun getInstance(context: Context): AppDatabase {
+    return INSTANCE ?: synchronized(this) {
+        val instance = Room.databaseBuilder(
+            context.applicationContext,
+            AppDatabase::class.java,
+            DB_NAME
+        ).build()
+        INSTANCE = instance
+        instance
+    }
+}
+```
+
+```kotlin
+// ReportLocalService delegates to DAO
+private val db by lazy { AppDatabase.getInstance(context) }
+private val dao by lazy { db.reportDao() }
+
+override suspend fun saveReport(report: Report): Result<Unit> {
+    return try { dao.insert(report); Result.success(Unit) }
+    catch (e: Exception) { Result.failure(e) }
+}
+```
+
 ## 7. Multi-threading strategies
+
+### Kotlin
+The project standard is Kotlin Coroutines with structured concurrency. Examples below show how coroutines are used in both long-lived services and ViewModels.
+
+- `GuidanceService` uses explicit coroutine scopes with `SupervisorJob()` and `Dispatchers` for background processing and cancellation.
+
+Excerpt (existing):
+
+```kotlin
+// startGuidance launches a background job tied to SupervisorJob + Default
+currentJob = CoroutineScope(SupervisorJob() + Dispatchers.Default).launch {
+    // occasionally spawn IO child to refresh remote instructions
+    CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
+        try { getInstructions.invoke(prompt) } catch (e: Exception) { Log.e("GuidanceService", "Background fetch failed") }
+    }
+
+    // use delay(...) for timing and handle CancellationException
+    delay(7000)
+}
+```
+
+- ViewModel usage: `ProtocolsViewModel` uses `viewModelScope` for lifecycle-tied coroutines.
+
+Excerpt (existing):
+
+```kotlin
+// observeLightSensor tied to viewModelScope
+viewModelScope.launch {
+    getLightLevel().collect { value ->
+        _lux.value = value
+        _readingMode.value = value < 25f
+    }
+}
+
+// downloadProtocolForViewing uses viewModelScope and calls CachedFileDownloader
+viewModelScope.launch {
+    _isLoadingPdf.value = true
+    val result = cachedFileDownloader.downloadFile(protocol.url, fileName)
+    result.fold(onSuccess = { file -> /* open file */ }, onFailure = { /* handle */ })
+    _isLoadingPdf.value = false
+}
+```
+
 ## 8. Caching strategies
+
+### Kotlin
+The app uses a two-layer caching approach for remote files (protocol PDFs):
+- L1: local file cache in `context.cacheDir` (first-level, file existence check)
+- L2: OkHttp cache (configured elsewhere via the injected `OkHttpClient`) for HTTP-level responses
+
+Implementation (existing): `CachedFileDownloader.kt`
+
+```kotlin
+suspend fun downloadFile(url: String, fileName: String): Result<File> = withContext(Dispatchers.IO) {
+    val localFile = File(context.cacheDir, fileName)
+    if (localFile.exists()) {
+        Log.d(TAG, "Cache HIT (L1 File): $fileName")
+        return@withContext Result.success(localFile)
+    }
+
+    // Cache MISS -> download via OkHttp forced to network
+    val request = Request.Builder()
+        .url(url)
+        .cacheControl(CacheControl.FORCE_NETWORK)
+        .build()
+
+    val response = okHttpClient.newCall(request).execute()
+    // write response to localFile
+}
+
+fun getCacheSize(): Long {
+    return context.cacheDir.listFiles { file -> file.isFile && (file.name.endsWith(".pdf") || file.name.contains("_v")) }
+        ?.sumOf { it.length() } ?: 0L
+}
+
+suspend fun clearCache() = withContext(Dispatchers.IO) {
+    try {
+        okHttpClient.cache?.evictAll() // clear OkHttp (L2)
+        // delete files from context.cacheDir that match naming pattern (L1)
+    } catch (e: Exception) { Log.e(TAG, "Error clearing cache", e) }
+}
+```
+
+How the app uses the cache:
+- `ProtocolsViewModel.downloadProtocolForViewing` calls `CachedFileDownloader.downloadFile(...)` and opens the local file if present.
+- The app shows cache size (`getCacheSize`) and allows clearing with `clearCache()` which evicts both OkHttp and file caches.
+
 ## 9. Ethics video
 https://youtu.be/5jw44PdJbZM
 
