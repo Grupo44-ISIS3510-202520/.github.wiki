@@ -314,7 +314,7 @@ After:
 | Stored Data Type  | Text embeddings of emergency protocols; metadata for source tracing |
 | Rationale         | RAG ensures authoritative, protocol-based answers. Using retrieval + LLM minimizes hallucinations, guarantees alignment with institutional procedures, and provides trustworthy, up-to-date guidance for emergency contexts |
 
-# RAG System Architecture
+### RAG System Architecture
 
 | **Component**              | **Technology**                          | **Description / Purpose** |
 |----------------------------|------------------------------------------|-----------------------------|
