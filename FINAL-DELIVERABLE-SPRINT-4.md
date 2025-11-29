@@ -1108,6 +1108,18 @@ Each coroutine is tied to the ViewModel lifecycle, ensuring that long-running Fi
 
 ### Flutter
 
+- Hybrid two-layer architecture:
+  - **L1 (fast cache):** flutter_cache_manager temporary cache (7-day)
+  - **L2 (persistent storage):** Hive because it has no expiration, supports offline-first
+- Smart cache fallback:
+  - Try cache manager first
+  - If expired or unavailable use Hiv
+  - Guarantees offline access even after cache expiration
+- Full transparency:
+  - UI banner shows data source (Firestore / Cache / Hive), data age, auto-cleanup countdown, and last sync timestamp
+  - <img width="330" height="59" alt="image" src="https://github.com/user-attachments/assets/2cc89b25-6277-4cbb-a99f-72565a1e5ba2" />
+
+
 ```dart
 // STRATEGY 1: Try cache manager first (fastest access)
 final FileInfo? fileInfo = await _cacheManager.getFileFromCache(cacheKey);
