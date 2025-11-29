@@ -204,11 +204,11 @@ We use the default options used by the flutter repo (https://github.com/flutter/
 
 **Before - Profiling photos and analysis:**
 
-<img width="1879" height="724" alt="image" src="https://github.com/user-attachments/assets/b88176d2-7bbe-49e1-b2ea-a7f3850ec85b" />
+<img src="https://github.com/user-attachments/assets/b88176d2-7bbe-49e1-b2ea-a7f3850ec85b" style="width:100%; height:auto;" alt="image" />
 
 There is a very high number of Garbage Collection events, and the usage is eding close to the capacity limit. 
 
-<img width="1863" height="337" alt="image" src="https://github.com/user-attachments/assets/a4eb9cc2-747c-4717-b8bd-b01d64175df5" />
+<img src="https://github.com/user-attachments/assets/a4eb9cc2-747c-4717-b8bd-b01d64175df5" style="width:100%; height:auto;" alt="image" />
 
 
 There is a significant issue in performance, as all the frames are consistently hitting the time limits. This constant approach to the limit shows that there is no specific event triggering this issue, but rather, it is embedded in the nature of the features related to this scenario. 
@@ -250,13 +250,12 @@ final NotificationService _service;
 
 **After - Profiling photos and analysis:**
 
-<img width="1866" height="719" alt="image" src="https://github.com/user-attachments/assets/80682da6-f771-4347-afc4-b0f2edac448b" />
-
+<img src="https://github.com/user-attachments/assets/80682da6-f771-4347-afc4-b0f2edac448b" style="width:100%; height:auto;" alt="image" />
 
 
 There was a decrease in the Garbage Collection events, which is an improvement as too many of these events may signify poor memory management. With this decrease, the main thread will be blocked less often by the Garbage Collector. 
 
-<img width="1885" height="354" alt="image" src="https://github.com/user-attachments/assets/6e917966-c4b5-469d-8252-ffcb4166a691" />
+<img src="https://github.com/user-attachments/assets/6e917966-c4b5-469d-8252-ffcb4166a691" style="width:100%; height:auto;" alt="image" />
 
 After the microoptimization, there is a clear improvement. Even if some frames get close to the limit, they no longer surpass it on any frame and there are new recorded lows that couldn’t be previously reached. 
 
@@ -300,15 +299,15 @@ After the microoptimization, there is a clear improvement. Even if some frames g
 
 **Before - Profiling photos and analysis:**
 
-<img width="1527" height="862" alt="image" src="https://github.com/user-attachments/assets/72e7a988-0458-411d-b034-49c1e2517e96" />
+<img src="https://github.com/user-attachments/assets/72e7a988-0458-411d-b034-49c1e2517e96" style="width:100%; height:auto;" alt="image" />
 
 There is little to no CPU usage while the user is merely opening the training screen. The threads show little activity, evidencing a low workload overall.  There is an initial spike approximately 2 seconds into the recording, which was caused by the user switching into the training screen for the first time since opening the app. 
 
-<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/fb79b18d-803b-4e8b-8063-81751707b981" />
+<img src="https://github.com/user-attachments/assets/fb79b18d-803b-4e8b-8063-81751707b981" style="width:100%; height:auto;" alt="image" />
 
 In this screenshot, it is evident that the app doesn’t use an excessive amount of memory, and that the Garbage Collection has been called multiple times. The usage, however, seems to be getting close to the full capacity. There is relatively high number of Garbage Collection events, but this is because of the scenario that is being currently studied, as every time the user switches screens, Flutter disposes of the widgets and associated objects it no longer needed.
 
-<img width="1899" height="299" alt="image" src="https://github.com/user-attachments/assets/391ee087-503d-4a42-abba-9d6761b80445" />
+<img src="https://github.com/user-attachments/assets/391ee087-503d-4a42-abba-9d6761b80445" style="width:100%; height:auto;" alt="image" />
 
 
 During this scenario, the seconds per frame remained in the acceptable range of less than 16 ms. It came close to the limit, however, when switching repeatedly between the home screen and the training screen. 
@@ -349,16 +348,16 @@ This significantly improves performance, especially in scrollable views where im
 
 **After - Profiling photos and analysis:**
 
-<img width="1882" height="516" alt="image" src="https://github.com/user-attachments/assets/7fdb2f78-44c7-494e-8af3-69682bbd0555" />
+<img src="https://github.com/user-attachments/assets/7fdb2f78-44c7-494e-8af3-69682bbd0555" style="width:100%; height:auto;" alt="image" />
 
 There is a significant decrease in the time per frame, showing a definite improvement on the performance. The peaks on the start of the recording, which are a result of the user switching screens, are still within the acceptable limit. 
 
-<img width="1450" height="779" alt="image" src="https://github.com/user-attachments/assets/1b99ffcf-8a02-4c6a-b7b1-5ad4ad8ba001" />
+<img src="https://github.com/user-attachments/assets/1b99ffcf-8a02-4c6a-b7b1-5ad4ad8ba001" style="width:100%; height:auto;" alt="image" />
 
 There is not much difference on the CPU usage. However, there is an improvement when it comes to the threads listed in the dashboard, as in the original screenshot showed a total of 113 threads instead of 98. 
 
 
-<img width="1705" height="665" alt="image" src="https://github.com/user-attachments/assets/f39c0bab-c7d2-4689-ade9-f21516a46877" />
+<img src="https://github.com/user-attachments/assets/f39c0bab-c7d2-4689-ade9-f21516a46877" style="width:100%; height:auto;" alt="image" />
 
 There is a slight decrease on the garbage collection events, which shows a slight improvement on the memory management of the scenario. 
 
@@ -424,7 +423,8 @@ After:
 ### Kotlin
 #### Profiling Pre-Micro Optimizations
 
-<img width="850" height="425" alt="image" src="https://github.com/user-attachments/assets/dca9c5b7-2e8c-4c22-b6af-0fa65d89e134" />
+<img src="https://github.com/user-attachments/assets/dca9c5b7-2e8c-4c22-b6af-0fa65d89e134" style="width:100%; height:auto;" alt="image" />
+
 The Android Studio profiler graph shows a noticeable CPU spike around 03:05, where usage rises sharply before stabilizing, indicating a resource-intensive operation such as screen transition or heavy processing. At that same point, memory consumption drops significantly, likely due to garbage collection or context switching. Overall memory usage is approximately 164.9 MB, distributed as Java: 43.6 MB, Native: 36.5 MB, Graphics: 15.3 MB, Stack: 1.9 MB, Code: 39.4 MB, and Others: 28.1 MB. The thread count is high at 112, including ConnectivityThr and multiple DefaultDispatch threads, suggesting extensive use of coroutines or dispatchers. While memory remains stable after the drop, the CPU spike and large thread pool indicate potential optimization opportunities in thread management and reducing heavy operations during UI transitions.
 
 ## 5. Eventual connectivity strategies
